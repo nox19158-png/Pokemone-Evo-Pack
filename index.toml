@@ -515,11 +515,6 @@ hash = "32119930e8274ba62b295988a1fd478ce4e9518cb2e812474b5fc486a689ca34"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-pokenav.pw.toml"
-hash = "1966a59b4fde9bb31250f35518df9b447cfa4809b7a392901e5f07aebe90c3b8"
-metafile = true
-
-[[files]]
 file = "mods/cobblemon-type-table.pw.toml"
 hash = "18124dd648dab6b528575266f3b4411d5e21e2ad2e2566e5e79c54daa73f4980"
 metafile = true
