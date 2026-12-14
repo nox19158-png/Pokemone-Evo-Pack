@@ -1,0 +1,57 @@
+{
+  "normal": {
+    "chance3Types": 0.12,
+    "chance4Types": 0.03
+  },
+  "alpha": {
+    "enabled": true,
+    "spawnChance": 0.005,
+    "revision": 3,
+    "maxPerMinute": 2,
+    "timer": true,
+    "intervalMinutes": 30,
+    "randomMinutes": 5,
+    "maxAlive": 2,
+    "onlyTimer": true,
+    "chance3Types": 0.6,
+    "chance4Types": 0.15,
+    "levelBonus": 10,
+    "maxLevel": 100,
+    "maxIVs": true
+  },
+  "raid": {
+    "chance3Types": 0.5,
+    "chance4Types": 0.15
+  },
+  "resistBonus": 0.5,
+  "immuneBonus": 0.75,
+  "quadWeaknessMalus": 1.0,
+  "possibleTypesPerSpecies": 3,
+  "minimumTypeScore": 2.0,
+  "rareExtraTypes": {
+    "LIGHT": 0.25,
+    "DARK": 0.25
+  },
+  "incompatibles": [
+    [
+      "FIRE",
+      "WATER"
+    ],
+    [
+      "FIRE",
+      "ICE"
+    ],
+    [
+      "FIRE",
+      "GRASS"
+    ],
+    [
+      "LIGHT",
+      "DARK"
+    ],
+    [
+      "LIGHT",
+      "GHOST"
+    ]
+  ]
+}

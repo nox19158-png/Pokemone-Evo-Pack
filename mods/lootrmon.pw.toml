@@ -1,0 +1,13 @@
+name = "lootrmon"
+filename = "lootrmon-neoforge-1.21.1-0.0.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ywwXJDli/versions/mWCP4NVW/lootrmon-neoforge-1.21.1-0.0.0.3.jar"
+hash-format = "sha1"
+hash = "6aaea2de5eedb7cb1a3aab39136fed78265b8c6b"
+
+[update]
+[update.modrinth]
+mod-id = "ywwXJDli"
+version = "mWCP4NVW"

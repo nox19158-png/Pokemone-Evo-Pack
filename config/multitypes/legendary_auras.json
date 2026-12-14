@@ -1,0 +1,329 @@
+{
+  "species": {
+    "Mewtwo": {
+      "name": "Pression psychique",
+      "turns": 5,
+      "allyEffects": [
+        {
+          "kind": "statStage",
+          "stat": "SPECIAL_ATTACK",
+          "stages": 1
+        }
+      ],
+      "enemyEffects": [
+        {
+          "kind": "statStage",
+          "stat": "SPECIAL_DEFENSE",
+          "stages": -1
+        }
+      ]
+    },
+    "Groudon": {
+      "name": "Terre brûlante",
+      "turns": 5,
+      "allyEffects": [
+        {
+          "kind": "weather",
+          "weather": "SUN"
+        },
+        {
+          "kind": "damageBoostType",
+          "type": "FIRE",
+          "percent": 20.0
+        },
+        {
+          "kind": "damageBoostType",
+          "type": "GROUND",
+          "percent": 20.0
+        }
+      ],
+      "enemyEffects": []
+    },
+    "Kyogre": {
+      "name": "Océan primordial",
+      "turns": 5,
+      "allyEffects": [
+        {
+          "kind": "weather",
+          "weather": "RAIN"
+        },
+        {
+          "kind": "damageBoostType",
+          "type": "WATER",
+          "percent": 20.0
+        }
+      ],
+      "enemyEffects": []
+    },
+    "Rayquaza": {
+      "name": "Ciel apaisé",
+      "turns": 5,
+      "allyEffects": [
+        {
+          "kind": "weather",
+          "weather": "NONE"
+        },
+        {
+          "kind": "statStage",
+          "stat": "SPEED",
+          "stages": 1
+        }
+      ],
+      "enemyEffects": []
+    },
+    "Lugia": {
+      "name": "Plongée protectrice",
+      "turns": 5,
+      "allyEffects": [
+        {
+          "kind": "damageReduction",
+          "percent": 25.0
+        }
+      ],
+      "enemyEffects": []
+    },
+    "Ho-Oh": {
+      "name": "Flamme sacrée",
+      "turns": 5,
+      "allyEffects": [
+        {
+          "kind": "healPerTurn",
+          "fraction": 0.0625
+        }
+      ],
+      "enemyEffects": []
+    },
+    "Arceus": {
+      "name": "Jugement",
+      "turns": 3,
+      "allyEffects": [
+        {
+          "kind": "statStage",
+          "stat": "ATTACK",
+          "stages": 1
+        },
+        {
+          "kind": "statStage",
+          "stat": "SPECIAL_ATTACK",
+          "stages": 1
+        }
+      ],
+      "enemyEffects": []
+    }
+  },
+  "types": {
+    "FIRE": {
+      "name": "Fournaise",
+      "turns": 0,
+      "allyEffects": [
+        {
+          "kind": "statusChance",
+          "percent": 10.0,
+          "status": "BURN"
+        }
+      ],
+      "enemyEffects": []
+    },
+    "ICE": {
+      "name": "Souffle glacial",
+      "turns": 0,
+      "allyEffects": [],
+      "enemyEffects": [
+        {
+          "kind": "statStage",
+          "stat": "SPEED",
+          "stages": -1
+        }
+      ]
+    },
+    "ELECTRIC": {
+      "name": "Champ foudroyant",
+      "turns": 0,
+      "allyEffects": [
+        {
+          "kind": "statusChance",
+          "percent": 10.0,
+          "status": "PARALYSIS"
+        }
+      ],
+      "enemyEffects": []
+    },
+    "PSYCHIC": {
+      "name": "Pression mentale",
+      "turns": 0,
+      "allyEffects": [],
+      "enemyEffects": [
+        {
+          "kind": "statStage",
+          "stat": "SPECIAL_DEFENSE",
+          "stages": -1
+        }
+      ]
+    },
+    "DRAGON": {
+      "name": "Majesté draconique",
+      "turns": 0,
+      "allyEffects": [
+        {
+          "kind": "statStage",
+          "stat": "ATTACK",
+          "stages": 1
+        }
+      ],
+      "enemyEffects": []
+    },
+    "STEEL": {
+      "name": "Rempart d'acier",
+      "turns": 0,
+      "allyEffects": [
+        {
+          "kind": "damageReduction",
+          "percent": 15.0
+        }
+      ],
+      "enemyEffects": []
+    },
+    "WATER": {
+      "name": "Marée montante",
+      "turns": 0,
+      "allyEffects": [
+        {
+          "kind": "damageBoostType",
+          "type": "WATER",
+          "percent": 15.0
+        }
+      ],
+      "enemyEffects": []
+    },
+    "GRASS": {
+      "name": "Sève bienfaisante",
+      "turns": 0,
+      "allyEffects": [
+        {
+          "kind": "healPerTurn",
+          "fraction": 0.0625
+        }
+      ],
+      "enemyEffects": []
+    },
+    "DARK": {
+      "name": "Ombre oppressante",
+      "turns": 0,
+      "allyEffects": [],
+      "enemyEffects": [
+        {
+          "kind": "statStage",
+          "stat": "ATTACK",
+          "stages": -1
+        }
+      ]
+    },
+    "GHOST": {
+      "name": "Voile spectral",
+      "turns": 0,
+      "allyEffects": [],
+      "enemyEffects": [
+        {
+          "kind": "statStage",
+          "stat": "SPECIAL_ATTACK",
+          "stages": -1
+        }
+      ]
+    },
+    "FAIRY": {
+      "name": "Bénédiction féerique",
+      "turns": 0,
+      "allyEffects": [
+        {
+          "kind": "damageReduction",
+          "percent": 10.0
+        }
+      ],
+      "enemyEffects": []
+    },
+    "FIGHTING": {
+      "name": "Esprit combatif",
+      "turns": 0,
+      "allyEffects": [
+        {
+          "kind": "statStage",
+          "stat": "ATTACK",
+          "stages": 1
+        }
+      ],
+      "enemyEffects": []
+    },
+    "GROUND": {
+      "name": "Terre mouvante",
+      "turns": 0,
+      "allyEffects": [],
+      "enemyEffects": [
+        {
+          "kind": "statStage",
+          "stat": "SPEED",
+          "stages": -1
+        }
+      ]
+    },
+    "ROCK": {
+      "name": "Peau de roche",
+      "turns": 0,
+      "allyEffects": [
+        {
+          "kind": "statStage",
+          "stat": "DEFENSE",
+          "stages": 1
+        }
+      ],
+      "enemyEffects": []
+    },
+    "FLYING": {
+      "name": "Vent porteur",
+      "turns": 0,
+      "allyEffects": [
+        {
+          "kind": "statStage",
+          "stat": "SPEED",
+          "stages": 1
+        }
+      ],
+      "enemyEffects": []
+    },
+    "POISON": {
+      "name": "Vapeurs toxiques",
+      "turns": 0,
+      "allyEffects": [
+        {
+          "kind": "statusChance",
+          "percent": 10.0,
+          "status": "POISON"
+        }
+      ],
+      "enemyEffects": []
+    },
+    "BUG": {
+      "name": "Bourdonnement",
+      "turns": 0,
+      "allyEffects": [],
+      "enemyEffects": [
+        {
+          "kind": "statStage",
+          "stat": "SPECIAL_ATTACK",
+          "stages": -1
+        }
+      ]
+    },
+    "NORMAL": {
+      "name": "Présence imposante",
+      "turns": 0,
+      "allyEffects": [
+        {
+          "kind": "statStage",
+          "stat": "DEFENSE",
+          "stages": 1
+        }
+      ],
+      "enemyEffects": []
+    }
+  }
+}

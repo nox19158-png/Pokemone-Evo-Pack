@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "shinyRate": 4096.0,
+  "ticksBetweenSpawnAttempts": 20.0,
+  "pokemonPerChunk": 1.0,
+  "worldBuckets": {
+    "common": 94.0,
+    "ultra-rare": 0.25,
+    "rare": 0.625,
+    "uncommon": 5.0,
+    "boss": 0.3
+  }
+}

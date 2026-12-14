@@ -1,0 +1,27 @@
+{
+  "enabled": true,
+  "name": "Lumière",
+  "color": "FFF6B0",
+  "moves": [
+    "Flash",
+    "Dazzling Gleam",
+    "Light of Ruin",
+    "Prismatic Laser",
+    "Photon Geyser",
+    "Luster Purge"
+  ],
+  "attack": {
+    "DARK": 2.0,
+    "GHOST": 2.0,
+    "FIRE": 0.5,
+    "STEEL": 0.5,
+    "LIGHT": 0.5
+  },
+  "defense": {
+    "DARK": 2.0,
+    "BUG": 2.0,
+    "GHOST": 0.5,
+    "PSYCHIC": 0.5,
+    "FAIRY": 0.5
+  }
+}

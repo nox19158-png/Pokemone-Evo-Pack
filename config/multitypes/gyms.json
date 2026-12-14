@@ -1,0 +1,458 @@
+{
+  "enabled": true,
+  "requirePreviousBadge": true,
+  "firstDistance": 300,
+  "distanceStep": 250,
+  "teleportCooldownSeconds": 60,
+  "gyms": [
+    {
+      "id": "normal",
+      "name": "Arène Normale",
+      "type": "NORMAL",
+      "leader": "Basile",
+      "skin": "gym_normal",
+      "greeting": "Les bases, il n'y a que ça de vrai. En garde !",
+      "winMessage": "Entraîne-toi encore un peu !",
+      "loseMessage": "Bravo ! Tu as de bonnes bases.",
+      "level": 15,
+      "team": [
+        {
+          "species": "Hoothoot",
+          "moves": [],
+          "extraTypes": [
+            "PSYCHIC"
+          ]
+        },
+        {
+          "species": "Zigzagoon",
+          "moves": [],
+          "extraTypes": [
+            "DARK",
+            "GROUND"
+          ]
+        },
+        {
+          "species": "Eevee",
+          "moves": [],
+          "extraTypes": [
+            "FAIRY",
+            "PSYCHIC"
+          ]
+        }
+      ],
+      "typeCrystals": 1,
+      "rewards": [
+        "cobblemon:great_ball x10",
+        "cobblemon:relic_coin x10"
+      ]
+    },
+    {
+      "id": "grass",
+      "name": "Arène Plante",
+      "type": "GRASS",
+      "leader": "Flore",
+      "skin": "gym_grass",
+      "greeting": "Mes plantes ont soif de victoire !",
+      "winMessage": "La nature est plus forte que toi.",
+      "loseMessage": "Tu as cueilli la victoire, bien joué.",
+      "level": 23,
+      "team": [
+        {
+          "species": "Skiploom",
+          "moves": [],
+          "extraTypes": [
+            "FAIRY"
+          ]
+        },
+        {
+          "species": "Gloom",
+          "moves": [],
+          "extraTypes": [
+            "FAIRY"
+          ]
+        },
+        {
+          "species": "Ferroseed",
+          "moves": [],
+          "extraTypes": [
+            "ROCK"
+          ]
+        },
+        {
+          "species": "Grovyle",
+          "moves": [],
+          "extraTypes": [
+            "DRAGON",
+            "FIGHTING"
+          ]
+        }
+      ],
+      "typeCrystals": 1,
+      "rewards": [
+        "cobblemon:great_ball x15",
+        "cobblemon:rare_candy x2",
+        "cobblemon:relic_coin x15"
+      ]
+    },
+    {
+      "id": "water",
+      "name": "Arène Eau",
+      "type": "WATER",
+      "leader": "Marin",
+      "skin": "gym_water",
+      "greeting": "La marée monte. Tu sais nager ?",
+      "winMessage": "Emporté par le courant !",
+      "loseMessage": "Tu as tenu la vague. Respect !",
+      "level": 31,
+      "team": [
+        {
+          "species": "Floatzel",
+          "moves": [],
+          "extraTypes": [
+            "ICE",
+            "FIGHTING"
+          ]
+        },
+        {
+          "species": "Quagsire",
+          "moves": [],
+          "extraTypes": [
+            "POISON"
+          ]
+        },
+        {
+          "species": "Lanturn",
+          "moves": [],
+          "extraTypes": [
+            "PSYCHIC"
+          ]
+        },
+        {
+          "species": "Gyarados",
+          "moves": [],
+          "extraTypes": [
+            "DRAGON",
+            "DARK"
+          ]
+        }
+      ],
+      "typeCrystals": 1,
+      "rewards": [
+        "cobblemon:ultra_ball x10",
+        "cobblemon:rare_candy x2",
+        "cobblemon:relic_coin x20"
+      ]
+    },
+    {
+      "id": "electric",
+      "name": "Arène Électrik",
+      "type": "ELECTRIC",
+      "leader": "Volta",
+      "skin": "gym_electric",
+      "greeting": "Attention, ça va faire des étincelles !",
+      "winMessage": "Court-circuit ! Reviens quand tu seras rechargé.",
+      "loseMessage": "Quel choc ! Tu m'as mise hors tension.",
+      "level": 39,
+      "team": [
+        {
+          "species": "Magneton",
+          "moves": [],
+          "extraTypes": [
+            "PSYCHIC"
+          ]
+        },
+        {
+          "species": "Luxray",
+          "moves": [],
+          "extraTypes": [
+            "DARK",
+            "ICE"
+          ]
+        },
+        {
+          "species": "Rotom",
+          "moves": [],
+          "extraTypes": [
+            "STEEL"
+          ]
+        },
+        {
+          "species": "Ampharos",
+          "moves": [],
+          "extraTypes": [
+            "DRAGON",
+            "LIGHT"
+          ]
+        }
+      ],
+      "typeCrystals": 2,
+      "rewards": [
+        "cobblemon:ultra_ball x15",
+        "cobblemon:rare_candy x3",
+        "cobblemon:relic_coin x25"
+      ]
+    },
+    {
+      "id": "fire",
+      "name": "Arène Feu",
+      "type": "FIRE",
+      "leader": "Braise",
+      "skin": "gym_fire",
+      "greeting": "Il fait chaud ici, non ? Ça ne fait que commencer !",
+      "winMessage": "Réduit en cendres !",
+      "loseMessage": "Tu as éteint mon feu. Bravo !",
+      "level": 47,
+      "team": [
+        {
+          "species": "Torkoal",
+          "moves": [],
+          "extraTypes": [
+            "ROCK",
+            "STEEL"
+          ]
+        },
+        {
+          "species": "Houndoom",
+          "moves": [],
+          "extraTypes": [
+            "GHOST"
+          ]
+        },
+        {
+          "species": "Camerupt",
+          "moves": [],
+          "extraTypes": [
+            "ROCK"
+          ]
+        },
+        {
+          "species": "Arcanine",
+          "moves": [],
+          "extraTypes": [
+            "FIGHTING",
+            "ELECTRIC"
+          ]
+        },
+        {
+          "species": "Charizard",
+          "moves": [],
+          "extraTypes": [
+            "DRAGON",
+            "GROUND"
+          ]
+        }
+      ],
+      "typeCrystals": 2,
+      "rewards": [
+        "cobblemon:ultra_ball x20",
+        "cobblemon:rare_candy x3",
+        "cobblemon:relic_coin x30"
+      ]
+    },
+    {
+      "id": "psychic",
+      "name": "Arène Psy",
+      "type": "PSYCHIC",
+      "leader": "Oria",
+      "skin": "gym_psychic",
+      "greeting": "Je savais que tu viendrais aujourd'hui.",
+      "winMessage": "Je l'avais prédit.",
+      "loseMessage": "Ça... je ne l'avais pas prévu.",
+      "level": 56,
+      "team": [
+        {
+          "species": "Alakazam",
+          "moves": [],
+          "extraTypes": [
+            "FAIRY",
+            "ELECTRIC"
+          ]
+        },
+        {
+          "species": "Slowking",
+          "moves": [],
+          "extraTypes": [
+            "POISON",
+            "ICE"
+          ]
+        },
+        {
+          "species": "Espeon",
+          "moves": [],
+          "extraTypes": [
+            "FAIRY",
+            "LIGHT"
+          ]
+        },
+        {
+          "species": "Gardevoir",
+          "moves": [],
+          "extraTypes": [
+            "LIGHT"
+          ]
+        },
+        {
+          "species": "Metagross",
+          "moves": [],
+          "extraTypes": [
+            "ROCK",
+            "FIGHTING"
+          ]
+        }
+      ],
+      "typeCrystals": 2,
+      "rewards": [
+        "cobblemon:ability_capsule",
+        "cobblemon:rare_candy x4",
+        "cobblemon:relic_coin x35"
+      ]
+    },
+    {
+      "id": "dragon",
+      "name": "Arène Dragon",
+      "type": "DRAGON",
+      "leader": "Drago",
+      "skin": "gym_dragon",
+      "greeting": "Peu de dresseurs arrivent jusqu'ici. Montre-moi ta force !",
+      "winMessage": "Les dragons ne s'inclinent pas si facilement.",
+      "loseMessage": "Tu as dompté mes dragons !",
+      "level": 65,
+      "team": [
+        {
+          "species": "Flygon",
+          "moves": [],
+          "extraTypes": [
+            "BUG",
+            "FLYING"
+          ]
+        },
+        {
+          "species": "Kingdra",
+          "moves": [],
+          "extraTypes": [
+            "ICE",
+            "POISON"
+          ]
+        },
+        {
+          "species": "Haxorus",
+          "moves": [],
+          "extraTypes": [
+            "STEEL",
+            "FIGHTING"
+          ]
+        },
+        {
+          "species": "Dragapult",
+          "moves": [],
+          "extraTypes": [
+            "DARK",
+            "PSYCHIC"
+          ]
+        },
+        {
+          "species": "Garchomp",
+          "moves": [],
+          "extraTypes": [
+            "STEEL",
+            "DARK"
+          ]
+        },
+        {
+          "species": "Dragonite",
+          "moves": [],
+          "extraTypes": [
+            "WATER",
+            "ELECTRIC"
+          ]
+        }
+      ],
+      "typeCrystals": 3,
+      "rewards": [
+        "cobblemon:ability_patch",
+        "cobblemon:rare_candy x5",
+        "cobblemon:relic_coin x40"
+      ]
+    },
+    {
+      "id": "light",
+      "name": "Arène Lumière",
+      "type": "LIGHT",
+      "leader": "Célestin",
+      "skin": "gym_light",
+      "greeting": "Voici la dernière arène. Ne te laisse pas éblouir !",
+      "winMessage": "La lumière révèle tes faiblesses.",
+      "loseMessage": "Tu brilles plus que nous tous. Tu as les 8 badges !",
+      "level": 75,
+      "team": [
+        {
+          "species": "Clefable",
+          "moves": [],
+          "extraTypes": [
+            "LIGHT",
+            "PSYCHIC"
+          ]
+        },
+        {
+          "species": "Milotic",
+          "moves": [],
+          "extraTypes": [
+            "LIGHT",
+            "FAIRY"
+          ]
+        },
+        {
+          "species": "Espeon",
+          "moves": [],
+          "extraTypes": [
+            "LIGHT",
+            "FAIRY"
+          ]
+        },
+        {
+          "species": "Togekiss",
+          "moves": [],
+          "extraTypes": [
+            "LIGHT",
+            "NORMAL"
+          ]
+        },
+        {
+          "species": "Florges",
+          "moves": [],
+          "extraTypes": [
+            "LIGHT",
+            "GRASS"
+          ]
+        },
+        {
+          "species": "Volcarona",
+          "moves": [],
+          "extraTypes": [
+            "LIGHT",
+            "FLYING"
+          ]
+        }
+      ],
+      "typeCrystals": 3,
+      "rewards": [
+        "cobblemon:master_ball",
+        "cobblemon:rare_candy x8",
+        "cobblemon:relic_coin x60"
+      ]
+    }
+  ],
+  "mirror": {
+    "enabled": true,
+    "badgesNeeded": 1,
+    "levelBonus": 3,
+    "rewardCooldownHours": 1.0,
+    "typeCrystals": 2,
+    "name": "Arène Miroir",
+    "leader": "Reflet",
+    "skin": "gym_mirror",
+    "greeting": "J'ai étudié ton équipe. Voyons si tu peux te battre contre ton contraire !",
+    "winMessage": "Je connais toutes tes faiblesses. Reviens avec une autre équipe !",
+    "loseMessage": "Tu es plus fort que ton reflet. La prochaine fois, mon équipe sera différente !"
+  }
+}

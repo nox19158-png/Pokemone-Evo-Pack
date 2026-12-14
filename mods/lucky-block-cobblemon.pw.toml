@@ -1,0 +1,13 @@
+name = "lucky-block-cobblemon"
+filename = "lucky-block-cobblemon-neoforge-1.21.1-0.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DAMBDZ9M/versions/gf9ofwEX/lucky-block-cobblemon-neoforge-1.21.1-0.2.1.jar"
+hash-format = "sha1"
+hash = "04c02f737c7591463b4db8d197abb55f593a2ebc"
+
+[update]
+[update.modrinth]
+mod-id = "DAMBDZ9M"
+version = "gf9ofwEX"

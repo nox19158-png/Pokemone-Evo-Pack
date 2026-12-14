@@ -1,0 +1,116 @@
+{
+  "enabled": true,
+  "minMinutes": 20,
+  "maxMinutes": 120,
+  "stayMinutes": 15,
+  "minDistance": 15,
+  "maxDistance": 40,
+  "offersMin": 3,
+  "offersMax": 5,
+  "maxPerPlayer": 3,
+  "announceRadius": 64,
+  "currency": "auto",
+  "luckyBlockAlerts": true,
+  "pool": [
+    {
+      "item": "luckblockcobblemon:luck_block_pocket",
+      "weight": 40,
+      "priceMin": 6000,
+      "priceMax": 10000,
+      "coinPriceMin": 2,
+      "coinPriceMax": 3,
+      "stockMin": 2,
+      "stockMax": 4
+    },
+    {
+      "item": "luckblockcobblemon:luck_block_pocket_grass",
+      "weight": 10,
+      "priceMin": 12000,
+      "priceMax": 18000,
+      "coinPriceMin": 3,
+      "coinPriceMax": 4,
+      "stockMin": 1,
+      "stockMax": 2
+    },
+    {
+      "item": "luckblockcobblemon:luck_block_pocket_fire",
+      "weight": 9,
+      "priceMin": 18000,
+      "priceMax": 28000,
+      "coinPriceMin": 4,
+      "coinPriceMax": 6,
+      "stockMin": 1,
+      "stockMax": 2
+    },
+    {
+      "item": "luckblockcobblemon:luck_block_pocket_water",
+      "weight": 9,
+      "priceMin": 18000,
+      "priceMax": 28000,
+      "coinPriceMin": 4,
+      "coinPriceMax": 6,
+      "stockMin": 1,
+      "stockMax": 2
+    },
+    {
+      "item": "luckblockcobblemon:luck_block_pocket_fairy",
+      "weight": 7,
+      "priceMin": 28000,
+      "priceMax": 42000,
+      "coinPriceMin": 6,
+      "coinPriceMax": 8,
+      "stockMin": 1,
+      "stockMax": 2
+    },
+    {
+      "item": "luckblockcobblemon:luck_block_pocket_ground",
+      "weight": 7,
+      "priceMin": 28000,
+      "priceMax": 42000,
+      "coinPriceMin": 6,
+      "coinPriceMax": 8,
+      "stockMin": 1,
+      "stockMax": 2
+    },
+    {
+      "item": "luckblockcobblemon:luck_block_pocket_steel",
+      "weight": 7,
+      "priceMin": 28000,
+      "priceMax": 42000,
+      "coinPriceMin": 6,
+      "coinPriceMax": 8,
+      "stockMin": 1,
+      "stockMax": 2
+    },
+    {
+      "item": "luckblockcobblemon:luck_block_pocket_eletric",
+      "weight": 6,
+      "priceMin": 40000,
+      "priceMax": 60000,
+      "coinPriceMin": 8,
+      "coinPriceMax": 12,
+      "stockMin": 1,
+      "stockMax": 2
+    },
+    {
+      "item": "luckblockcobblemon:luck_block_pocket_fly",
+      "weight": 6,
+      "priceMin": 40000,
+      "priceMax": 60000,
+      "coinPriceMin": 8,
+      "coinPriceMax": 12,
+      "stockMin": 1,
+      "stockMax": 2
+    },
+    {
+      "item": "luckblockcobblemon:luck_block_vanilla",
+      "weight": 2,
+      "priceMin": 150000,
+      "priceMax": 200000,
+      "coinPriceMin": 25,
+      "coinPriceMax": 35,
+      "stockMin": 1,
+      "stockMax": 1
+    }
+  ]
+}

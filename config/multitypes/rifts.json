@@ -1,0 +1,45 @@
+{
+  "enabled": true,
+  "minMinutes": 60,
+  "maxMinutes": 240,
+  "openMinutes": 10,
+  "minPokemon": 2,
+  "maxPokemon": 4,
+  "pokemonMinutes": 15,
+  "maxOpen": 2,
+  "level": "45-65",
+  "announceAll": true,
+  "ancient": [
+    "greattusk",
+    "roaringmoon",
+    "screamtail",
+    "fluttermane",
+    "brutebonnet",
+    "slitherwing",
+    "sandyshocks"
+  ],
+  "future": [
+    "irontreads",
+    "ironbundle",
+    "ironmoth",
+    "ironhands",
+    "ironjugulis",
+    "ironthorns",
+    "ironcrown",
+    "ironvaliant"
+  ],
+  "legendChance": 0.01,
+  "legendAncient": "koraidon",
+  "legendFuture": "miraidon",
+  "legendLevel": 70,
+  "lootChance": 0.35,
+  "loot": [
+    "cobblemon:rare_candy 2",
+    "cobblemon:ability_capsule 1",
+    "cobblemon:ultra_ball 4",
+    "cobblemon:exp_candy_l 3",
+    "cobblemon:relic_coin_pouch 1",
+    "minecraft:amethyst_shard 8",
+    "cobblemon:max_revive 1"
+  ]
+}

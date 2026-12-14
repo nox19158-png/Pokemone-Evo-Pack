@@ -1,0 +1,366 @@
+{
+  "enabled": true,
+  "autoEquipFirst": true,
+  "titles": [
+    {
+      "id": "pass_25",
+      "name": "Aventurier",
+      "color": "E0A040",
+      "earnedBy": "pass:25",
+      "bonus": "pass_xp",
+      "value": 0.05
+    },
+    {
+      "id": "pass_50",
+      "name": "Baroudeur",
+      "color": "E0A040",
+      "earnedBy": "pass:50",
+      "bonus": "pass_xp",
+      "value": 0.05
+    },
+    {
+      "id": "pass_75",
+      "name": "Vétéran",
+      "color": "E0A040",
+      "earnedBy": "pass:75",
+      "bonus": "pass_xp",
+      "value": 0.05
+    },
+    {
+      "id": "pass_100",
+      "name": "Élite",
+      "color": "E0A040",
+      "earnedBy": "pass:100",
+      "bonus": "pass_xp",
+      "value": 0.05
+    },
+    {
+      "id": "pass_125",
+      "name": "Héros",
+      "color": "E0A040",
+      "earnedBy": "pass:125",
+      "bonus": "pass_xp",
+      "value": 0.05
+    },
+    {
+      "id": "pass_150",
+      "name": "Mythe",
+      "color": "E0A040",
+      "earnedBy": "pass:150",
+      "bonus": "pass_xp",
+      "value": 0.05
+    },
+    {
+      "id": "pass_175",
+      "name": "Titan",
+      "color": "E0A040",
+      "earnedBy": "pass:175",
+      "bonus": "pass_xp",
+      "value": 0.05
+    },
+    {
+      "id": "pass_200",
+      "name": "Maître du Pass",
+      "color": "FF8C1A",
+      "earnedBy": "pass:200",
+      "bonus": "shiny",
+      "value": 0.05
+    },
+    {
+      "id": "bucheron_10",
+      "name": "Bûcheron",
+      "color": "B07A40",
+      "earnedBy": "job:bucheron:10",
+      "bonus": "job_xp:bucheron",
+      "value": 0.1
+    },
+    {
+      "id": "bucheron_25",
+      "name": "Bûcheron expert",
+      "color": "B07A40",
+      "earnedBy": "job:bucheron:25",
+      "bonus": "job_xp:bucheron",
+      "value": 0.12
+    },
+    {
+      "id": "bucheron_50",
+      "name": "Maître bûcheron",
+      "color": "B07A40",
+      "earnedBy": "job:bucheron:50",
+      "bonus": "job_xp:bucheron",
+      "value": 0.15
+    },
+    {
+      "id": "mineur_10",
+      "name": "Mineur",
+      "color": "9AA4B4",
+      "earnedBy": "job:mineur:10",
+      "bonus": "job_xp:mineur",
+      "value": 0.1
+    },
+    {
+      "id": "mineur_25",
+      "name": "Mineur expert",
+      "color": "9AA4B4",
+      "earnedBy": "job:mineur:25",
+      "bonus": "job_xp:mineur",
+      "value": 0.12
+    },
+    {
+      "id": "mineur_50",
+      "name": "Maître mineur",
+      "color": "9AA4B4",
+      "earnedBy": "job:mineur:50",
+      "bonus": "job_xp:mineur",
+      "value": 0.15
+    },
+    {
+      "id": "dresseur_10",
+      "name": "Dresseur",
+      "color": "E05050",
+      "earnedBy": "job:dresseur:10",
+      "bonus": "pokemon_xp",
+      "value": 0.05
+    },
+    {
+      "id": "dresseur_25",
+      "name": "Dresseur confirmé",
+      "color": "E05050",
+      "earnedBy": "job:dresseur:25",
+      "bonus": "pokemon_xp",
+      "value": 0.07
+    },
+    {
+      "id": "dresseur_50",
+      "name": "As dresseur",
+      "color": "E05050",
+      "earnedBy": "job:dresseur:50",
+      "bonus": "pokemon_xp",
+      "value": 0.1
+    },
+    {
+      "id": "explorateur_10",
+      "name": "Randonneur",
+      "color": "4CC48A",
+      "earnedBy": "job:explorateur:10",
+      "bonus": "walk_speed",
+      "value": 0.05
+    },
+    {
+      "id": "explorateur_25",
+      "name": "Grand voyageur",
+      "color": "4CC48A",
+      "earnedBy": "job:explorateur:25",
+      "bonus": "walk_speed",
+      "value": 0.07
+    },
+    {
+      "id": "explorateur_50",
+      "name": "Cartographe",
+      "color": "4CC48A",
+      "earnedBy": "job:explorateur:50",
+      "bonus": "walk_speed",
+      "value": 0.1
+    },
+    {
+      "id": "pecheur_10",
+      "name": "Pêcheur",
+      "color": "4A9AE0",
+      "earnedBy": "job:pecheur:10",
+      "bonus": "fish_extra",
+      "value": 0.05
+    },
+    {
+      "id": "pecheur_25",
+      "name": "Pêcheur expert",
+      "color": "4A9AE0",
+      "earnedBy": "job:pecheur:25",
+      "bonus": "fish_extra",
+      "value": 0.07
+    },
+    {
+      "id": "pecheur_50",
+      "name": "Maître pêcheur",
+      "color": "4A9AE0",
+      "earnedBy": "job:pecheur:50",
+      "bonus": "fish_extra",
+      "value": 0.1
+    },
+    {
+      "id": "dex_10",
+      "name": "Explorateur",
+      "color": "6AD0FF",
+      "earnedBy": "dex:10",
+      "bonus": "pokemon_xp",
+      "value": 0.03
+    },
+    {
+      "id": "dex_25",
+      "name": "Chercheur",
+      "color": "6AD0FF",
+      "earnedBy": "dex:25",
+      "bonus": "pokemon_xp",
+      "value": 0.04
+    },
+    {
+      "id": "dex_50",
+      "name": "Professeur",
+      "color": "6AD0FF",
+      "earnedBy": "dex:50",
+      "bonus": "pokemon_xp",
+      "value": 0.05
+    },
+    {
+      "id": "dex_75",
+      "name": "Maître du Pokédex",
+      "color": "B88AFF",
+      "earnedBy": "dex:75",
+      "bonus": "shiny",
+      "value": 0.03
+    },
+    {
+      "id": "dex_100",
+      "name": "Légende vivante",
+      "color": "FFD700",
+      "earnedBy": "dex:100",
+      "bonus": "shiny",
+      "value": 0.05
+    },
+    {
+      "id": "gym_champion",
+      "name": "Champion d'arène",
+      "color": "FFD700",
+      "earnedBy": "gym_champion:1",
+      "bonus": "pokemon_xp",
+      "value": 0.05
+    },
+    {
+      "id": "gym_master",
+      "name": "Maître des arènes",
+      "color": "FFD700",
+      "earnedBy": "gym_champion:0",
+      "bonus": "shiny",
+      "value": 0.05
+    },
+    {
+      "id": "bucheron_100",
+      "name": "Bûcheron confirmé",
+      "color": "7BC86C",
+      "earnedBy": "job:bucheron:100",
+      "bonus": "job_xp:bucheron",
+      "value": 0.2
+    },
+    {
+      "id": "bucheron_200",
+      "name": "Gardien de la forêt",
+      "color": "7BC86C",
+      "earnedBy": "job:bucheron:200",
+      "bonus": "job_xp:bucheron",
+      "value": 0.25
+    },
+    {
+      "id": "bucheron_300",
+      "name": "Esprit de la forêt",
+      "color": "7BC86C",
+      "earnedBy": "job:bucheron:300",
+      "bonus": "job_xp:bucheron",
+      "value": 0.3
+    },
+    {
+      "id": "mineur_100",
+      "name": "Mineur confirmé",
+      "color": "9AA8C0",
+      "earnedBy": "job:mineur:100",
+      "bonus": "job_xp:mineur",
+      "value": 0.2
+    },
+    {
+      "id": "mineur_200",
+      "name": "Maître des filons",
+      "color": "9AA8C0",
+      "earnedBy": "job:mineur:200",
+      "bonus": "job_xp:mineur",
+      "value": 0.25
+    },
+    {
+      "id": "mineur_300",
+      "name": "Cœur de la montagne",
+      "color": "9AA8C0",
+      "earnedBy": "job:mineur:300",
+      "bonus": "job_xp:mineur",
+      "value": 0.3
+    },
+    {
+      "id": "dresseur_100",
+      "name": "Dresseur confirmé+",
+      "color": "F0A04B",
+      "earnedBy": "job:dresseur:100",
+      "bonus": "pokemon_xp",
+      "value": 0.12
+    },
+    {
+      "id": "dresseur_200",
+      "name": "Grand mentor",
+      "color": "F0A04B",
+      "earnedBy": "job:dresseur:200",
+      "bonus": "pokemon_xp",
+      "value": 0.15
+    },
+    {
+      "id": "dresseur_300",
+      "name": "Légende des dresseurs",
+      "color": "F0A04B",
+      "earnedBy": "job:dresseur:300",
+      "bonus": "pokemon_xp",
+      "value": 0.2
+    },
+    {
+      "id": "explorateur_100",
+      "name": "Explorateur confirmé",
+      "color": "5FC7E8",
+      "earnedBy": "job:explorateur:100",
+      "bonus": "walk_speed",
+      "value": 0.12
+    },
+    {
+      "id": "explorateur_200",
+      "name": "Grand voyageur+",
+      "color": "5FC7E8",
+      "earnedBy": "job:explorateur:200",
+      "bonus": "walk_speed",
+      "value": 0.15
+    },
+    {
+      "id": "explorateur_300",
+      "name": "Cartographe légendaire",
+      "color": "5FC7E8",
+      "earnedBy": "job:explorateur:300",
+      "bonus": "walk_speed",
+      "value": 0.2
+    },
+    {
+      "id": "pecheur_100",
+      "name": "Pêcheur confirmé",
+      "color": "4D8BF0",
+      "earnedBy": "job:pecheur:100",
+      "bonus": "fish_extra",
+      "value": 0.12
+    },
+    {
+      "id": "pecheur_200",
+      "name": "Maître des eaux",
+      "color": "4D8BF0",
+      "earnedBy": "job:pecheur:200",
+      "bonus": "fish_extra",
+      "value": 0.15
+    },
+    {
+      "id": "pecheur_300",
+      "name": "Seigneur des océans",
+      "color": "4D8BF0",
+      "earnedBy": "job:pecheur:300",
+      "bonus": "fish_extra",
+      "value": 0.2
+    }
+  ]
+}

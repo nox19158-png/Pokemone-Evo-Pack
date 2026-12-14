@@ -1,0 +1,161 @@
+{
+  "maxEquipped": 3,
+  "radius": 64,
+  "values": {
+    "chromatique": [
+      1.5,
+      2.0,
+      3.0
+    ],
+    "chaine": [
+      10.0,
+      20.0,
+      30.0
+    ],
+    "legendaire": [
+      1.5,
+      2.0,
+      3.0
+    ],
+    "abondance": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "multitypes": [
+      1.5,
+      2.0,
+      2.5
+    ],
+    "alpha": [
+      1.5,
+      2.0,
+      3.0
+    ],
+    "experience": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "capture": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "amitie": [
+      0.5,
+      1.0,
+      1.5
+    ],
+    "bouclier": [
+      0.1,
+      0.15,
+      0.2
+    ],
+    "vitesse": [
+      0.1,
+      0.15,
+      0.2
+    ],
+    "soin": [
+      0.05,
+      0.1,
+      0.15
+    ],
+    "iv": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "variante": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "nature": [
+      0.25,
+      0.4,
+      0.5
+    ],
+    "raid": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "trophee": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "boss": [
+      1.5,
+      2.0,
+      3.0
+    ],
+    "type": [
+      0.1,
+      0.15,
+      0.2
+    ],
+    "arceus": [
+      0.1
+    ],
+    "mew": [
+      4.0
+    ],
+    "rayquaza": [
+      0.15
+    ],
+    "hooh": [
+      0.25
+    ]
+  },
+  "legendaryBaseChance": 0.0001,
+  "revision": 2,
+  "legendaryMinLevel": 60,
+  "chainShinyPerStep": 0.1,
+  "chainPerfectIvEvery": 10,
+  "raidCardChance": 0.1,
+  "bossTier3Chance": 0.25,
+  "chestChance": {
+    "ancient_city": 0.6,
+    "end_city": 0.55,
+    "stronghold": 0.5,
+    "trial_chambers": 0.5,
+    "bastion": 0.45,
+    "woodland_mansion": 0.45,
+    "buried_treasure": 0.4,
+    "temple": 0.4,
+    "pyramid": 0.4,
+    "shipwreck": 0.3,
+    "dungeon": 0.35,
+    "mineshaft": 0.2,
+    "pillager": 0.3,
+    "ruined_portal": 0.25,
+    "igloo": 0.3,
+    "village": 0.15,
+    "default": 0.25
+  },
+  "rarityWeights": {
+    "legendaire": 1,
+    "epique": 5,
+    "peu_commune": 30,
+    "commune": 50,
+    "rare": 14
+  },
+  "rarityWeightsHard": {
+    "legendaire": 2,
+    "epique": 15,
+    "peu_commune": 30,
+    "commune": 25,
+    "rare": 25
+  },
+  "hardChests": [
+    "ancient_city",
+    "end_city",
+    "stronghold",
+    "trial_chambers",
+    "bastion",
+    "woodland_mansion"
+  ]
+}

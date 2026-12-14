@@ -1,0 +1,319 @@
+{
+  "NORMAL": {
+    "1": [
+      "Quick Attack",
+      "Swift",
+      "Yawn",
+      "Work Up"
+    ],
+    "30": [
+      "Headbutt",
+      "Slash",
+      "Facade",
+      "Body Slam"
+    ],
+    "50": [
+      "Hyper Voice",
+      "Take Down"
+    ]
+  },
+  "FIRE": {
+    "1": [
+      "Ember",
+      "Flame Charge",
+      "Will-O-Wisp",
+      "Fire Spin"
+    ],
+    "30": [
+      "Fire Fang",
+      "Fire Punch",
+      "Lava Plume"
+    ],
+    "50": [
+      "Flamethrower",
+      "Heat Wave"
+    ]
+  },
+  "WATER": {
+    "1": [
+      "Water Gun",
+      "Aqua Jet",
+      "Water Pulse",
+      "Rain Dance"
+    ],
+    "30": [
+      "Bubble Beam",
+      "Waterfall",
+      "Scald"
+    ],
+    "50": [
+      "Surf",
+      "Aqua Tail"
+    ]
+  },
+  "ELECTRIC": {
+    "1": [
+      "Thunder Shock",
+      "Thunder Wave",
+      "Charge Beam",
+      "Shock Wave"
+    ],
+    "30": [
+      "Spark",
+      "Thunder Fang",
+      "Thunder Punch",
+      "Discharge"
+    ],
+    "50": [
+      "Thunderbolt",
+      "Wild Charge"
+    ]
+  },
+  "GRASS": {
+    "1": [
+      "Vine Whip",
+      "Razor Leaf",
+      "Magical Leaf",
+      "Leech Seed"
+    ],
+    "30": [
+      "Giga Drain",
+      "Seed Bomb"
+    ],
+    "50": [
+      "Leaf Blade",
+      "Energy Ball"
+    ]
+  },
+  "ICE": {
+    "1": [
+      "Powder Snow",
+      "Ice Shard",
+      "Icy Wind",
+      "Avalanche"
+    ],
+    "30": [
+      "Ice Fang",
+      "Aurora Beam",
+      "Ice Punch",
+      "Icicle Crash"
+    ],
+    "50": [
+      "Ice Beam"
+    ]
+  },
+  "FIGHTING": {
+    "1": [
+      "Rock Smash",
+      "Mach Punch",
+      "Force Palm",
+      "Bulk Up"
+    ],
+    "30": [
+      "Low Sweep",
+      "Brick Break",
+      "Drain Punch",
+      "Aura Sphere"
+    ],
+    "50": [
+      "Cross Chop"
+    ]
+  },
+  "POISON": {
+    "1": [
+      "Poison Sting",
+      "Acid",
+      "Poison Fang",
+      "Toxic"
+    ],
+    "30": [
+      "Sludge",
+      "Venoshock",
+      "Cross Poison",
+      "Poison Jab"
+    ],
+    "50": [
+      "Sludge Bomb",
+      "Sludge Wave"
+    ]
+  },
+  "GROUND": {
+    "1": [
+      "Mud-Slap",
+      "Mud Shot",
+      "Bulldoze",
+      "Sand Attack"
+    ],
+    "30": [
+      "Dig",
+      "Drill Run"
+    ],
+    "50": [
+      "Earth Power",
+      "Earthquake"
+    ]
+  },
+  "FLYING": {
+    "1": [
+      "Gust",
+      "Peck",
+      "Wing Attack",
+      "Aerial Ace",
+      "Roost"
+    ],
+    "30": [
+      "Air Slash",
+      "Drill Peck"
+    ],
+    "50": [
+      "Fly"
+    ]
+  },
+  "PSYCHIC": {
+    "1": [
+      "Confusion",
+      "Hypnosis",
+      "Calm Mind"
+    ],
+    "30": [
+      "Psybeam",
+      "Psycho Cut",
+      "Zen Headbutt",
+      "Psyshock"
+    ],
+    "50": [
+      "Psychic"
+    ]
+  },
+  "BUG": {
+    "1": [
+      "Fury Cutter",
+      "Struggle Bug",
+      "Bug Bite",
+      "String Shot"
+    ],
+    "30": [
+      "U-turn",
+      "Signal Beam",
+      "X-Scissor",
+      "Leech Life"
+    ],
+    "50": [
+      "Bug Buzz"
+    ]
+  },
+  "ROCK": {
+    "1": [
+      "Rock Throw",
+      "Rock Tomb",
+      "Ancient Power",
+      "Sandstorm"
+    ],
+    "30": [
+      "Rock Slide",
+      "Power Gem"
+    ],
+    "50": [
+      "Stone Edge"
+    ]
+  },
+  "GHOST": {
+    "1": [
+      "Astonish",
+      "Lick",
+      "Shadow Sneak",
+      "Confuse Ray"
+    ],
+    "30": [
+      "Hex",
+      "Shadow Claw",
+      "Shadow Ball"
+    ],
+    "50": [
+      "Phantom Force"
+    ]
+  },
+  "DRAGON": {
+    "1": [
+      "Twister",
+      "Dragon Breath",
+      "Dragon Tail",
+      "Dragon Dance"
+    ],
+    "30": [
+      "Dragon Claw",
+      "Dragon Pulse"
+    ],
+    "50": [
+      "Dragon Rush"
+    ]
+  },
+  "DARK": {
+    "1": [
+      "Bite",
+      "Thief",
+      "Snarl",
+      "Hone Claws"
+    ],
+    "30": [
+      "Night Slash",
+      "Crunch",
+      "Dark Pulse"
+    ],
+    "50": [
+      "Foul Play"
+    ]
+  },
+  "STEEL": {
+    "1": [
+      "Metal Claw",
+      "Bullet Punch",
+      "Magnet Bomb",
+      "Iron Defense"
+    ],
+    "30": [
+      "Steel Wing",
+      "Iron Head",
+      "Flash Cannon"
+    ],
+    "50": [
+      "Iron Tail"
+    ]
+  },
+  "FAIRY": {
+    "1": [
+      "Fairy Wind",
+      "Disarming Voice",
+      "Draining Kiss",
+      "Charm"
+    ],
+    "30": [
+      "Dazzling Gleam"
+    ],
+    "50": [
+      "Play Rough",
+      "Moonblast"
+    ]
+  },
+  "LIGHT": {
+    "1": [
+      "Purifying Flash",
+      "Daybreak Ray",
+      "Luminous Veil",
+      "Flash"
+    ],
+    "30": [
+      "Prism Burst",
+      "Celestial Ray",
+      "Radiant Fist",
+      "Sacred Halo",
+      "Dazzling Gleam"
+    ],
+    "50": [
+      "Light Lance",
+      "Starfall",
+      "Blinding Dawn",
+      "Luster Purge"
+    ]
+  }
+}

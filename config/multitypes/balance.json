@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "maxTypesNormal": 3,
+  "maxTypesLegendary": 4,
+  "extraWeakness": 1.5,
+  "extraResistance": 0.75,
+  "extraImmunity": 0.5,
+  "extraWeaknessOnlyIfNeutral": true,
+  "extraResistCancelsWeakness": true,
+  "minMultiplier": 0.25,
+  "maxMultiplier": 4.0,
+  "extraStab": 1.25
+}

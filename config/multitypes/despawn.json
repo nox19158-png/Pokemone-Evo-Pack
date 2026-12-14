@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "legendMinutes": 15,
+  "shinyMinutes": 10,
+  "rareMinutes": 10,
+  "alphaMinutes": 30,
+  "playerRadius": 96,
+  "awaySeconds": 60,
+  "message": true
+}

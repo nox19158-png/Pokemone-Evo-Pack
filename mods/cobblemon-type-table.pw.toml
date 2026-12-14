@@ -1,0 +1,13 @@
+name = "cobblemon-type-table"
+filename = "cobblemontypechart-1.0.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/L1VaG0BJ/versions/VjDQtm7V/cobblemontypechart-1.0.4.jar"
+hash-format = "sha1"
+hash = "05682ae1590d069a5891bfdb97766b8474527583"
+
+[update]
+[update.modrinth]
+mod-id = "L1VaG0BJ"
+version = "VjDQtm7V"

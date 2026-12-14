@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "announceRadius": 512,
+  "title": true,
+  "sound": true,
+  "chat": true,
+  "guideSeconds": 120,
+  "guideRadius": 256,
+  "glowing": true,
+  "particles": true,
+  "particleCount": 6,
+  "auraMinutes": 0
+}

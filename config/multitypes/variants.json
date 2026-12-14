@@ -1,0 +1,110 @@
+{
+  "enabled": true,
+  "chance": 0.35,
+  "statBonus": 0.05,
+  "specialStatBonus": 0.1,
+  "extraMoves": 2,
+  "specialChance": 0.1,
+  "stats": {
+    "NORMAL": [
+      "attack",
+      "speed"
+    ],
+    "FIRE": [
+      "attack",
+      "special_attack"
+    ],
+    "WATER": [
+      "special_attack",
+      "special_defence"
+    ],
+    "GRASS": [
+      "special_attack",
+      "special_defence"
+    ],
+    "ELECTRIC": [
+      "special_attack",
+      "speed"
+    ],
+    "ICE": [
+      "attack",
+      "special_attack"
+    ],
+    "FIGHTING": [
+      "attack",
+      "defence"
+    ],
+    "POISON": [
+      "special_attack",
+      "special_defence"
+    ],
+    "GROUND": [
+      "attack",
+      "defence"
+    ],
+    "FLYING": [
+      "attack",
+      "speed"
+    ],
+    "PSYCHIC": [
+      "special_attack",
+      "special_defence"
+    ],
+    "BUG": [
+      "attack",
+      "speed"
+    ],
+    "ROCK": [
+      "attack",
+      "defence"
+    ],
+    "GHOST": [
+      "special_attack",
+      "speed"
+    ],
+    "DRAGON": [
+      "attack",
+      "special_attack"
+    ],
+    "DARK": [
+      "attack",
+      "speed"
+    ],
+    "STEEL": [
+      "defence",
+      "special_defence"
+    ],
+    "FAIRY": [
+      "special_attack",
+      "special_defence"
+    ],
+    "LIGHT": [
+      "special_attack",
+      "special_defence"
+    ]
+  },
+  "specials": [
+    {
+      "id": "lucario_tenebres",
+      "species": "lucario",
+      "name": "Ténèbres",
+      "type": "DARK",
+      "moves": {
+        "30": "Shadow Aura Fist",
+        "50": "Abyssal Wave"
+      },
+      "stone": "multitypes:shadow_stone"
+    },
+    {
+      "id": "lucario_lumiere",
+      "species": "lucario",
+      "name": "Lumière",
+      "type": "LIGHT",
+      "moves": {
+        "30": "Radiant Aura Fist",
+        "50": "Sacred Aura Sphere"
+      },
+      "stone": "multitypes:light_stone"
+    }
+  ]
+}

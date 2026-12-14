@@ -1,0 +1,13 @@
+name = "asymmetric-battles-api"
+filename = "asymmetricbattles-neoforge-1.5.5+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sI88vVWl/versions/e6Siqamh/asymmetricbattles-neoforge-1.5.5%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "30b17b082ad35558f191bf04d5dff6b1b4c0c48c"
+
+[update]
+[update.modrinth]
+mod-id = "sI88vVWl"
+version = "e6Siqamh"

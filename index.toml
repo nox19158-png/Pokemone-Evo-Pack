@@ -1,0 +1,714 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/accessories.json5"
+hash = "b9f6a56acdb02a286de9aa06578dac5485656fb476adc819fb3c63dd49ad0785"
+
+[[files]]
+file = "config/appleskin-client.toml"
+hash = "7127a276c7305371397053cd8d0833e6825c828850626e4067b9fed1430ed217"
+
+[[files]]
+file = "config/asymmetricbattles-common.yaml"
+hash = "b2184f77bc88fb995eaddc5a61656342be97468a6d603fb5defd4b48e88ca929"
+
+[[files]]
+file = "config/biomesoplenty/biome_toggles.json"
+hash = "adcd92e2dd2d6ca3528b4ded3a159fce6f4a3951e815d60494dc277d12289106"
+
+[[files]]
+file = "config/biomesoplenty/gameplay.toml"
+hash = "b9abd11468b8f1a0a56024f78e27cc6d79c2cce4cce8754b1ba4f0f44289a741"
+
+[[files]]
+file = "config/biomesoplenty/generation.toml"
+hash = "428c8be557854161e82b21b5654d2865b9b0c53bba969f20398568f94d4ae030"
+
+[[files]]
+file = "config/cobbledollars/common.json"
+hash = "440c2b14c1857cef3669643058ca461846c799ed7f54446f074d25c100cf87df"
+
+[[files]]
+file = "config/cobbledollars/default_bank.json"
+hash = "fabb3a4028b6618f4fc1e1957368646920778da625141ac6c39284e879e9a894"
+
+[[files]]
+file = "config/cobbledollars/default_shop.json"
+hash = "79841608035b5d1bef1c633ca691ede254fef7f7d11ba83647b59784429b2595"
+
+[[files]]
+file = "config/cobblemon-battle-extras-server.json"
+hash = "6e3f0ed5aa64ae9843c1bb36c63f2122b726dc884d98f78d70dbbbde38c219f9"
+
+[[files]]
+file = "config/cobblemon-battle-extras.json"
+hash = "73ad10476f95480345bc06efb501bdbe5f7bf04ad6eae089b3c7ef9c3f4fedd6"
+
+[[files]]
+file = "config/cobblemon/main.json"
+hash = "1143cc21d266103956d83002619d5a87b68740fad526a15cdf457a1b6279146c"
+
+[[files]]
+file = "config/cobblemon/spawning/best-spawner-config.json"
+hash = "6b25a59aefb54c34aceb9bdc14d7c4ca31cd95ede8e539818f07c3a5d4d31881"
+
+[[files]]
+file = "config/cobblemon_party_extras.json"
+hash = "537906525a39b808a307545c625d88ced443a268870b60774d8a948bb00d2a40"
+
+[[files]]
+file = "config/cobblemonraiddens/blacklist.json5"
+hash = "194b20d13a09f7565fe09d16a78c9bcac92c0b6ce159edc7db744897ca0d3314"
+
+[[files]]
+file = "config/cobblemonraiddens/client.json5"
+hash = "94983af4333ec51dc273b0420272eed392ecd12fa9a1104772c9b9ced245f76a"
+
+[[files]]
+file = "config/cobblemonraiddens/common.json5"
+hash = "e8dbf2b28c197f41d04795f91b85810e1b08b71a7607a071c64df7b462acebb3"
+
+[[files]]
+file = "config/cobblemonraiddens/conditions.json5"
+hash = "ddc73b1a539e1f78e8daed69e4795734a19dc5fc511d5309e8b34b4585baed49"
+
+[[files]]
+file = "config/cobblemonraiddens/generator.json5"
+hash = "2b4ac03fbad6269eed8e56d359cdbd4501faaaca597a29b7d3ac0dcea5549256"
+
+[[files]]
+file = "config/cobblemonraiddens/tier_five.json5"
+hash = "0cd4a8c865028ecd4da787d2a990a99665d89d4b0c9982b4f7d2259e80b7cb11"
+
+[[files]]
+file = "config/cobblemonraiddens/tier_four.json5"
+hash = "3911f878d4d0f475d64c4a9d632c68c2eb582d11847533b02a653ce407886152"
+
+[[files]]
+file = "config/cobblemonraiddens/tier_one.json5"
+hash = "9a34aee24d643d3eae06f429b5832f44d2732d346e56f79021611238daae0d23"
+
+[[files]]
+file = "config/cobblemonraiddens/tier_seven.json5"
+hash = "7111a107046700a76dade2fa14ab9ab98ac9d56f3f9b3a80d52ce361117219a7"
+
+[[files]]
+file = "config/cobblemonraiddens/tier_six.json5"
+hash = "877531f9a5ac657360de037de4749f35f6e2aa5768fbbbd88bca72b516faec1c"
+
+[[files]]
+file = "config/cobblemonraiddens/tier_three.json5"
+hash = "c3586d2d0363d70a0074e5dc012ba292409d26f31a11c61865b05fe67554167a"
+
+[[files]]
+file = "config/cobblemonraiddens/tier_two.json5"
+hash = "41430d1105d86767e9acbffa86a1c016dc41ff01215364e9c921c136a94fccc4"
+
+[[files]]
+file = "config/cobblemontypechart-common.toml"
+hash = "ba76634f5c89089c37ad6baaab170fcc0d4dd8c8b90778e509b31bcf8ba73304"
+
+[[files]]
+file = "config/create-client.toml"
+hash = "cce3eab1a290cc1f0eada00031f0577f661f883aee3438cf1139283c65d1f319"
+
+[[files]]
+file = "config/create-common.toml"
+hash = "2e77b1d93b40ce3f381ad7eb2a9e6d7148de917518be5c2616939a4369c4b140"
+
+[[files]]
+file = "config/create-server.toml"
+hash = "36216a05f3ed63106ba587c8c24ed6315385829e7f3dae695dcf545aba41a270"
+
+[[files]]
+file = "config/decocraft-common.toml"
+hash = "4502bef407cdfb04f45ac1da3516bdc52014420e80fbc44b195ff061332cd953"
+
+[[files]]
+file = "config/fallingtree.json"
+hash = "9704d03d869a866e68c5e783025c8720df6d35e3e76c56080e08e9bf6473a341"
+
+[[files]]
+file = "config/ferritecore-mixin.toml"
+hash = "1356f9d52b2dcb2afa5a593e53c286d9c1c3778a6f8b1cf761953b185b7dce78"
+
+[[files]]
+file = "config/flywheel-client.toml"
+hash = "4f60afafe27bd7e7098605e5468e89a651b89ffeda1698a06f81bd7161cef767"
+
+[[files]]
+file = "config/ftbchunks-client.snbt"
+hash = "5f5f8ce8ac0bdef392ac4da4058c1b9a293f7eeb567a0114e264e537446a040b"
+
+[[files]]
+file = "config/ftbchunks-world.snbt"
+hash = "6a0c30dd5e5ddda743f7716c3b5df42936d542bc085ed6c67f9c9c7efe4f2008"
+
+[[files]]
+file = "config/ftbessentials.snbt"
+hash = "4bc2b18c70caf30ee27d731db813cf19f4518ce83535b88296b10ce8755626e2"
+
+[[files]]
+file = "config/ftblibrary-client.snbt"
+hash = "40ea9ba7f4a79b944dedc101dddcbf8216a8ff82bb696545e226333e02404a4e"
+
+[[files]]
+file = "config/ftbteams-server.snbt"
+hash = "61b37c30c24d841f4d993e933df0d60f198fbcf06671a87a73b9a23f8434858d"
+
+[[files]]
+file = "config/guideme.toml"
+hash = "e4f58ced20ccf200592141f4afcad54a0d33faa6b672a90e58781c1a8183a036"
+
+[[files]]
+file = "config/ironfurnaces-common.toml"
+hash = "bfb348e145fd39f5b53f94d034a6baf4bed2added70097f5ce507324adee6c3e"
+
+[[files]]
+file = "config/jade/hide-blocks.json"
+hash = "309df4ae96864c19eae41b646d58497c85a73b1fc3c584e772ef4d5822794baa"
+
+[[files]]
+file = "config/jade/hide-entities.json"
+hash = "3741bb54a4535fb5a00fb0ee1f4386f3dd17834aebdf9e89c21fcd3307109709"
+
+[[files]]
+file = "config/jade/plugins.json"
+hash = "1157fb1861e47771f24a2a67b35446a1ef38e892db0d27929c279021b175886f"
+
+[[files]]
+file = "config/journeymap-server.toml"
+hash = "914e767b44a8e0504767fa60bd1e3779259f6363afb299ed4282b9001f7db61b"
+
+[[files]]
+file = "config/justhammers.json"
+hash = "8beb976cccdb18afdf50b327cbfc109aef189a17be5b9989310353d4573edd57"
+
+[[files]]
+file = "config/lithostitched.json"
+hash = "ce8ab190281862b0554c92043c2bf8af106fbe4116bcd6dab433f6506781dbc0"
+
+[[files]]
+file = "config/lootr-client.toml"
+hash = "2e0eed967110c4fb2639f778388f5ea64a82781ccf75cdf43f44a971ed9c6b27"
+
+[[files]]
+file = "config/lootr-common.toml"
+hash = "4723a176b1e5fe7a42013245bb284ad240ba147cc8f3fac3d2d78e12b6f5eb5b"
+
+[[files]]
+file = "config/luckyblockcobblemon/pools/default.json"
+hash = "b152d953748315b770e912b24674418af298785785758f0841931881410b3d9c"
+
+[[files]]
+file = "config/luckyblockcobblemon/pools/legendary.json"
+hash = "bb6e0adfcb712ea48e155b105abb144679f856059251600eaeec98f3a412df2d"
+
+[[files]]
+file = "config/luckyblockcobblemon/pools/themed/eletric.json"
+hash = "9757d37fbd79b83828381fd40c12820447973d1eca739ef08d34995b9dda3175"
+
+[[files]]
+file = "config/luckyblockcobblemon/pools/themed/fairy.json"
+hash = "863c8ae670e9a168a4efc8d5bb1475b63f7137f495b8e36a39bee9cba7d56e10"
+
+[[files]]
+file = "config/luckyblockcobblemon/pools/themed/fire.json"
+hash = "b7a228608cf458e02f949757b00334647fd92500a2c1fab7e845c2a39eebb6e2"
+
+[[files]]
+file = "config/luckyblockcobblemon/pools/themed/fly.json"
+hash = "caa00258e881f801a7ac5831b7553e329f2be115767eefdf198b0f98c30f7db9"
+
+[[files]]
+file = "config/luckyblockcobblemon/pools/themed/grass.json"
+hash = "f9762e52cd04b2a820a21f8d490f94c0df7d8be25d0f94e203e7fc061d1a20e0"
+
+[[files]]
+file = "config/luckyblockcobblemon/pools/themed/ground.json"
+hash = "8615bb0c555d0c8ea2e374db3a0eacb669866543e924db851669865ea744b4d2"
+
+[[files]]
+file = "config/luckyblockcobblemon/pools/themed/steel.json"
+hash = "4650d0894cb7c0da706c4a3e979f757f3170ce234d4c31c5f34aae450d49b3ff"
+
+[[files]]
+file = "config/luckyblockcobblemon/pools/themed/water.json"
+hash = "377bd8ecb59a689f0f72b61a10830b425af97ab9c1ccd98bafa041980e225494"
+
+[[files]]
+file = "config/luckyblockcobblemon/settings.json"
+hash = "381574fd292caeec0cc3a5700dc7f2d1169938aefc9c0f379202dd621c86c05e"
+
+[[files]]
+file = "config/luckyblockcobblemon/tiers.json"
+hash = "9a2bd42779251fd53cf1e5f70c063cc1cfa0267f11428295f5d14426ee63489d"
+
+[[files]]
+file = "config/mega_showdown/config.json"
+hash = "d083746166802e0504d91eb68d5a63f451a8e230608724c9ef0981efbdb30840"
+
+[[files]]
+file = "config/modernfix-common.toml"
+hash = "72ca2bcea2a9946a3a54842f14eff6f7b47d8fc96ef497c1b56406643b153fd7"
+
+[[files]]
+file = "config/modernfix-mixins.properties"
+hash = "dd545602d84861d3c9bf7f23e751a44a89d43560a6d8827dd212f45cfd357863"
+
+[[files]]
+file = "config/multitypes/ascension.json"
+hash = "08f44971190f2648cf47d27a4b8579278055747fe99a847e0c8458b62e63404f"
+
+[[files]]
+file = "config/multitypes/balance.json"
+hash = "f7135ec15588ff7a2bf33e24d0e72dcc816a63e579fa86e4b687accd3b77d993"
+
+[[files]]
+file = "config/multitypes/battle_pass.json"
+hash = "7b6560f55aa6965e2e0180eacf70aa16a472ab37fcaed77eead01c9668a9bb9d"
+
+[[files]]
+file = "config/multitypes/bosses.json"
+hash = "072d6fe295073eb0bb721cd04ec040f35b5894437f48f4c91c3735d0da00882a"
+
+[[files]]
+file = "config/multitypes/cards.json"
+hash = "a251c16622590fbbfa3cb0b4c907e9a46bdd7151bbc06e9c85705ffc2cccf66c"
+
+[[files]]
+file = "config/multitypes/cobblemon.json"
+hash = "c817af592ff7d9c39e719c2c9d1e7a35955efeb3ca228fad421965cf8e6d85d4"
+
+[[files]]
+file = "config/multitypes/despawn.json"
+hash = "7af0a94b2fd474ad4fe72d94f9d17e1d11db4143864d9078a166dc87ebf67cc4"
+
+[[files]]
+file = "config/multitypes/evolutions.json"
+hash = "c1aa23f818dcdf7d540f226d5e49332ea6dc670a9b75845e8da5e90048038b81"
+
+[[files]]
+file = "config/multitypes/fusion.json"
+hash = "cc1ce512a81c07120831f53c19722c1160d3a9ae7ee93c3f37b727c623cdd732"
+
+[[files]]
+file = "config/multitypes/gyms.json"
+hash = "4837d7d8961a5dc1933f33b1bfa5999742b0a59c9116b274be3515de52730bc7"
+
+[[files]]
+file = "config/multitypes/jobs.json"
+hash = "0f430f531d0cb51c65b7b4febefce8e3a01cda1fda566e7ed52285db47b0c318"
+
+[[files]]
+file = "config/multitypes/legendaries.json"
+hash = "152a11fdcff2acb45d6f8226890a8cde5d20b644cde482f084bfbbeb4248da02"
+
+[[files]]
+file = "config/multitypes/legendary_auras.json"
+hash = "6fbb3a31576ad294b7b7cf2c26c3de8f54cc6d2343c37052a62ef18189453796"
+
+[[files]]
+file = "config/multitypes/legendary_spawns.json"
+hash = "9d99a5cc42eea082b85d7880577d1534d4fea7cc6045414b266eae4c8ca5cae5"
+
+[[files]]
+file = "config/multitypes/light_type.json"
+hash = "5726f763daf6b0e88eb7e5d7a55a7121c34e4c0cca8402c6f3b45159d6f679b8"
+
+[[files]]
+file = "config/multitypes/lucky_merchant.json"
+hash = "5dfb4eec9d8b6c11a23f96417a82123836d83fff44f5ab0dac9285011dbdbfac"
+
+[[files]]
+file = "config/multitypes/master_ball.json"
+hash = "0a6c77e4d42079eaadbf05da9b713cd5bb418284f7c954db80439a71bd80fd2f"
+
+[[files]]
+file = "config/multitypes/multitypes.json"
+hash = "4a1cd29e8d4b8f7da36dcb91899a7bfd3cd31d6973b03d12114561093a326ec7"
+
+[[files]]
+file = "config/multitypes/pokedex_rewards.json"
+hash = "df9b5831a772a6451832a3f86e117c60708e7b20d2e92cca4647b3c1baea4c3e"
+
+[[files]]
+file = "config/multitypes/rifts.json"
+hash = "b064c15444b998b954d63ea375712d5212944558103a59f62f40dce913f3364e"
+
+[[files]]
+file = "config/multitypes/spawn_alerts.json"
+hash = "46c2bed5bed8b9a94e4757fec3bbd1d0cd7bf5bca35f57956ddf1a98753ee441"
+
+[[files]]
+file = "config/multitypes/species_types.json"
+hash = "3db8d1473ad541bcc0b979c838fbc92d68388ba7e0e78471d0ae42332757c131"
+
+[[files]]
+file = "config/multitypes/team.json"
+hash = "6436ec65c785179bb13da574984553866c15a2af0bd1ccfa956a3c250da66ff2"
+
+[[files]]
+file = "config/multitypes/titles.json"
+hash = "95d2b7c1b5caccebfd35096f8e8a19e94b682b2f61d8041c97c106b07c47eabb"
+
+[[files]]
+file = "config/multitypes/trade.json"
+hash = "a5baf6bbb935393d64c1edfc0d3abc10b64eb0a6b0fe4eef4ba6aecff97c4cfa"
+
+[[files]]
+file = "config/multitypes/training.json"
+hash = "d48d33393a80bfe4ff88020059c6fe4dedb052e73231da79b8529c4347482457"
+
+[[files]]
+file = "config/multitypes/type_affinities.json"
+hash = "74f79211927a93c91682571fb956c055a939f108df4ea757738ebcf2c74c5359"
+
+[[files]]
+file = "config/multitypes/type_move_pools.json"
+hash = "5bd10d3baf679724aa39d3372c436ecfa4c746f4fa2dc80b20952f10465308dc"
+
+[[files]]
+file = "config/multitypes/variants.json"
+hash = "bee580c5ec39f3d6d3cca7e47836bd773ca28039ccd7f7c57959a1c21b37d8dc"
+
+[[files]]
+file = "config/multitypes/zacian_line.json"
+hash = "1f54b2c740d3c3848371c517017f515a8ae0e1ba6e0d571062b5966e38df21b7"
+
+[[files]]
+file = "config/neoforge-common.toml"
+hash = "8575eb5db529376141370dc9cf80bc762c4c70c22f538d3c89254b592e329f73"
+
+[[files]]
+file = "config/neoforge-server.toml"
+hash = "b1e3b38d612295f8d9dfa0fbdb538a992b7a1a3b7a766c491b4e9fdf3823396f"
+
+[[files]]
+file = "config/oreexcavation-client.toml"
+hash = "2a365c7a53b9bada08b609ef2fb08fb43450b47d880ba16880a6eb6cf7badfe4"
+
+[[files]]
+file = "config/oreexcavation-common.toml"
+hash = "ac6821444f520300e07970a200eef54607aec6ee519e1ce493155cdb89ddf0f2"
+
+[[files]]
+file = "config/oreexcavation/block_groups.json"
+hash = "c10846e015d2fb6bdbaf3c3271ae6a2ee17c31596949793b401cd390be091510"
+
+[[files]]
+file = "config/oreexcavation/shapes.json"
+hash = "861d387540070897804978dc2b8052580511b984de2c1ab360388ae22aae5beb"
+
+[[files]]
+file = "config/oreexcavation/tool_overrides.json"
+hash = "a456dc73234254ee94ddb1a3a6461729127c85b833370c83bb945a3d14e5344e"
+
+[[files]]
+file = "config/pamhc2trees.toml"
+hash = "bf9ea40e2b286ab7156442646ae2a1472fb611e23fb6fce0329c4cc49665274e"
+
+[[files]]
+file = "config/ponder-client.toml"
+hash = "55affffe67e84dfe11e590769e235aee999b77f9484a3adf7ee8247a9f3d35ba"
+
+[[files]]
+file = "config/sophisticatedbackpacks-common.toml"
+hash = "390cb983090cdc5ba9013c0551fcde8ecf579040f970e33de5ecfc500841cb7f"
+
+[[files]]
+file = "config/sophisticatedbackpacks-server.toml"
+hash = "7648173e46ac86057e59ddd47c9f974c28fc1801f65689668a1051730458bac4"
+
+[[files]]
+file = "config/sophisticatedcore-client.toml"
+hash = "12f65a872b73c931b0a192d7e95c7d89f7ef7f1fd33f3ee7ff6bbda12fb8845f"
+
+[[files]]
+file = "config/sophisticatedcore-common.toml"
+hash = "ed61c41a8e8c4e7dddab82bb5d5eb28ec8f101256e28e54582fa097662f60a22"
+
+[[files]]
+file = "config/terrablender.toml"
+hash = "cff6a9a0d415b19b9852844c0ad5bb2b1cfdb9fce12e729e7228a6521fc95927"
+
+[[files]]
+file = "config/waystones-common.toml"
+hash = "630d5e4a8786faf91c6a1bb34e476a998a2b519468eaa07ab3be7a3e83cb1f7b"
+
+[[files]]
+file = "config/yacl.json5"
+hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
+
+[[files]]
+file = "defaultconfigs/ftbessentials-server.snbt"
+hash = "cd3dd0b4cbc75e2f736eb791d556e74666d04c09ae16ec24e0d63386196ab161"
+
+[[files]]
+file = "mods/accessories.pw.toml"
+hash = "038625cfb29681e8349666536532fb0b0160b0c81fb2fb4242979b242854d820"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "661b30b693096ea391ad9d3793fe606d472586384557aa7dbb05936caa7bee3e"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "a231049d968ae1889b43d086e01c804f707c75aa3204b8803bcc8a4424519b4a"
+metafile = true
+
+[[files]]
+file = "mods/asymmetric-battles-api.pw.toml"
+hash = "4240faeeaba008b7df67cdc8e3d0090f734e230d8ffab42c6fccfff4181f9475"
+metafile = true
+
+[[files]]
+file = "mods/athena-ctm.pw.toml"
+hash = "fb4df3c47bc02fe7657e68af6b1fcd8a8b47d4cf8760fd358e945fc525877d19"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "9370b07d0611815739a772dd8c9bcece2aeb19a6f1f3a27a28c1835a439c2738"
+metafile = true
+
+[[files]]
+file = "mods/biomes-o-plenty.pw.toml"
+hash = "9ea9b869af7a84419fabd48e7cfab7e9da38ef10e31a6bd4c32a19ded6ed27d6"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "7c769e94dcce41fb2c01908c4fcbd1bd55dc2f3aceb474779ede82432e04c29c"
+metafile = true
+
+[[files]]
+file = "mods/cobbledollars.pw.toml"
+hash = "f7342ab4f6a68211d1a8e8219ea3ae05fe5ffa54a83c432feb35951054711b27"
+metafile = true
+
+[[files]]
+file = "mods/cobblefurnies.pw.toml"
+hash = "78c558ad396dc0997fcfe4c905b0b89da6d4be8b0fcb846ca856ed399ff0af63"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-battle-extras.pw.toml"
+hash = "4ccf0355b0318a3143d583ce7a97a95e587260f039e334a282739367a04191cb"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-cities-structures.pw.toml"
+hash = "92a9c4a556a8d81b86c929d7051f01f5f639ffe2780d5fc33dfd2479cdec9164"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-mega-showdown.pw.toml"
+hash = "d611032316ed60a9fe0ab2e5b5b99002887b4d383b4de68fdfb37c2b2ec51e78"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-party-extras.pw.toml"
+hash = "32119930e8274ba62b295988a1fd478ce4e9518cb2e812474b5fc486a689ca34"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-type-table.pw.toml"
+hash = "18124dd648dab6b528575266f3b4411d5e21e2ad2e2566e5e79c54daa73f4980"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon.pw.toml"
+hash = "356c05723a2c5360f96f623126f7e019c8c8a86ce8cf444c3acb916af34d622a"
+metafile = true
+
+[[files]]
+file = "mods/cobblemonraiddens.pw.toml"
+hash = "a6300bd8edf03e8b14a25968421bc552a52af202aa3a12fa30ad1b31ae0a10c2"
+metafile = true
+
+[[files]]
+file = "mods/create.pw.toml"
+hash = "59a9e9d0a9a87495b7ac9119e4ee059822ae8bc508a107b3af7322cb45baddee"
+metafile = true
+
+[[files]]
+file = "mods/createoplenty.pw.toml"
+hash = "8788ac3f0fe6de67d481589853667adfbc0f909888bceccf54450746f4832e11"
+metafile = true
+
+[[files]]
+file = "mods/decocraft.pw.toml"
+hash = "21db2d2393e09e13d1fe4dc94f5e8e0a08432b38a45ad42b9c63ed46c73b2a7f"
+metafile = true
+
+[[files]]
+file = "mods/effortless-building.pw.toml"
+hash = "8cb5b8b515d5df1b9c082e29f82e3073dd4ec147e9f95ade74b8f7446a18c1d3"
+metafile = true
+
+[[files]]
+file = "mods/fallingtree.pw.toml"
+hash = "bfcfbf59d2779d7b35103ce70b2c63950669f39f65cf53855921f6e2aa1e6666"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "1bc06f3cdcb2a09f28def59f518a13ca65a67ba768ad41ee837f502587200f24"
+metafile = true
+
+[[files]]
+file = "mods/ftb-chunks.pw.toml"
+hash = "b2c9e20c3731c65a569f414aa1167ef396954dea8e2109d6390f36ee313a8eb3"
+metafile = true
+
+[[files]]
+file = "mods/ftb-essentials.pw.toml"
+hash = "ff339990be5763780c6d04bc60b2caabb5b555231d9de397bb6627c10bfb6b7c"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library.pw.toml"
+hash = "0143483622282bef368a5ac6bdd02f280e6883cc9086968afb52a3c620e89d96"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams.pw.toml"
+hash = "6bdb3f423db36053ad5c022e307b445c704045a06ebec29f279d389234ffec13"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "06a600229ed7539ec075497f1521baacf2b8c3c2f2f538280bc63c0f00a4f321"
+metafile = true
+
+[[files]]
+file = "mods/glitchcore.pw.toml"
+hash = "03f61749bc2f125dfab545c9a3f0b56a200788e6cfd25c8c5214cc45311a9203"
+metafile = true
+
+[[files]]
+file = "mods/guideme.pw.toml"
+hash = "e671f6148eac26d7cca76e53c8d2932b336b393cf81ab770b97b2277f6b55aae"
+metafile = true
+
+[[files]]
+file = "mods/iron-chests.pw.toml"
+hash = "eb7094a6c33190588311ae50706007e519a6900fcdd7ba063d415ad9e1bd9c5b"
+metafile = true
+
+[[files]]
+file = "mods/iron-furnaces.pw.toml"
+hash = "fc7eddae9c0068becb0a2742cafa3a41239cf06359e74ba5628bffe8438ba571"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "a6a1c865ce439803d125bf49571350ae321663ae634ff3c7882d120ba5b8718f"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "3157d03f3c6044526dd34b2d75a2ff63a92fbda529be31d253b3b13b86877a33"
+metafile = true
+
+[[files]]
+file = "mods/journeymap.pw.toml"
+hash = "ee7aab321faef3a1e5e2f441ffc7997a0ad69b8bf0dab2ed05082b8ee761002f"
+metafile = true
+
+[[files]]
+file = "mods/just-hammers.pw.toml"
+hash = "b3b98410f4fd86b40d46fb6ee1d3b96255cdbae8b2059b670dec04e81af2afaf"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "a797a9a497bc668905daa3bda449ae8db0f15a1fbaf6252780f688e58e5f6f54"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "5da516eca50bdf37baa6b6132ba89de9c23c7b9cc4d089a7dfe43c046713f1a8"
+metafile = true
+
+[[files]]
+file = "mods/lootr.pw.toml"
+hash = "31891df38600bee6f75e697c4a78aa254125bcc09a9bc84f7a8238b66a8f1223"
+metafile = true
+
+[[files]]
+file = "mods/lootrmon.pw.toml"
+hash = "027a1666325b802fff677e57a89b8de76f4af3e1c17234cda1e88141d4f790c7"
+metafile = true
+
+[[files]]
+file = "mods/lucky-block-cobblemon.pw.toml"
+hash = "ecd8acc65248716a05d4791f569263861f6d968e6a0e0d1759fe47b427e46f03"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "75634fb01521b22ce2cc1245f6967455bb3b6a753855874e4bd9ded4ee5147d2"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "4812229547c5bbdfd8a2158579c790372b65f6910f3a001634da44dea5a524b1"
+metafile = true
+
+[[files]]
+file = "mods/more-furnace-variants-lieonlion.pw.toml"
+hash = "5b4b0f0082109a1e9e4246dbc58f379dac7cd9a05e58a7b06594b3dc7e09b48c"
+metafile = true
+
+[[files]]
+file = "mods/multitypes-cobblemon-1.21.1-1.0.0.jar"
+hash = "5e8121c50a0fe311a35fbe65227e509da05f3137650982d36fdb604428e79405"
+
+[[files]]
+file = "mods/ore-excavation.pw.toml"
+hash = "e3597594fb80e8fe1bd468c563e3148c6475db1431d0e41b73025a295fd601cd"
+metafile = true
+
+[[files]]
+file = "mods/owo-lib.pw.toml"
+hash = "4deb8c6e5e74ef30b4c4fd6b1e335645551ae2df7ab6b117344032bc859ebeba"
+metafile = true
+
+[[files]]
+file = "mods/pams-harvestcraft-2-trees.pw.toml"
+hash = "ab3d1b7bc5933695fd858b9c451fe53660693e18befa954afd65396156eaf0c5"
+metafile = true
+
+[[files]]
+file = "mods/quad.pw.toml"
+hash = "2a16334b0bcd17c8be32b9b4beae2f3f5a42faae4b639eba52b2622468988aec"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "a7c66bd280eb3a5c68c649276abecefc177e8c3e7caaf8578cdc9e7d8b644d7c"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "c1b88c9dcd2af95e07c00cb6f6045a6cc0d9ef3c3421777abe4946639eaf22b5"
+metafile = true
+
+[[files]]
+file = "mods/terrablender.pw.toml"
+hash = "b3526d079be025257c679e0e4782006dbf4e2627beda7966b6f548b59d49e136"
+metafile = true
+
+[[files]]
+file = "mods/waystones.pw.toml"
+hash = "8affd835e01d675b90d2c4106c46336950cb3ba6b1d19aea13e09ee1eb006a7f"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "3339cefe934e699b046fd29fbba79032218e34d96f735432eb4c45075b390a15"
+metafile = true

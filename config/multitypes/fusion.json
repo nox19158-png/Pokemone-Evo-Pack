@@ -1,0 +1,6 @@
+{
+  "mutationChance": 0.15,
+  "alphaDropsCrystal": true,
+  "raidCrystalsMin": 1,
+  "raidCrystalsMax": 2
+}

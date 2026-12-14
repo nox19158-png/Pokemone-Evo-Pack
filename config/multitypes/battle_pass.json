@@ -1,0 +1,5039 @@
+{
+  "enabled": true,
+  "maxLevel": 200,
+  "xpBase": 100,
+  "xpPerLevel": 6,
+  "xpCap": 150,
+  "jobMaxLevel": 50,
+  "jobBase": 50,
+  "jobPerLevel": 20,
+  "logXp": 2,
+  "saplingXp": 3,
+  "coalXp": 4,
+  "copperXp": 4,
+  "ironXp": 6,
+  "redstoneXp": 8,
+  "lapisXp": 8,
+  "goldXp": 10,
+  "quartzXp": 5,
+  "emeraldXp": 20,
+  "diamondXp": 25,
+  "debrisXp": 25,
+  "otherOreXp": 5,
+  "stonePerXp": 5,
+  "stoneMaxXpPerDay": 80,
+  "wildWinXp": 10,
+  "trainerWinXp": 25,
+  "captureXp": 15,
+  "shinyCaptureMultiplier": 5,
+  "newBiomeXp": 50,
+  "newSpeciesXp": 30,
+  "fishXp": 8,
+  "fishPokemonXp": 20,
+  "questPoolVersion": 2,
+  "dailyQuests": [
+    {
+      "id": "d_logs_32",
+      "text": "Couper 32 bûches",
+      "counter": "logs",
+      "target": 32,
+      "xp": 200
+    },
+    {
+      "id": "d_logs_48",
+      "text": "Couper 48 bûches",
+      "counter": "logs",
+      "target": 48,
+      "xp": 300
+    },
+    {
+      "id": "d_logs_64",
+      "text": "Couper 64 bûches",
+      "counter": "logs",
+      "target": 64,
+      "xp": 400
+    },
+    {
+      "id": "d_logs_80",
+      "text": "Couper 80 bûches",
+      "counter": "logs",
+      "target": 80,
+      "xp": 500
+    },
+    {
+      "id": "d_logs_96",
+      "text": "Couper 96 bûches",
+      "counter": "logs",
+      "target": 96,
+      "xp": 600
+    },
+    {
+      "id": "d_logs_112",
+      "text": "Couper 112 bûches",
+      "counter": "logs",
+      "target": 112,
+      "xp": 700
+    },
+    {
+      "id": "d_logs_128",
+      "text": "Couper 128 bûches",
+      "counter": "logs",
+      "target": 128,
+      "xp": 800
+    },
+    {
+      "id": "d_logs_160",
+      "text": "Couper 160 bûches",
+      "counter": "logs",
+      "target": 160,
+      "xp": 1000
+    },
+    {
+      "id": "d_saplings_8",
+      "text": "Planter 8 pousses",
+      "counter": "saplings",
+      "target": 8,
+      "xp": 125
+    },
+    {
+      "id": "d_saplings_12",
+      "text": "Planter 12 pousses",
+      "counter": "saplings",
+      "target": 12,
+      "xp": 175
+    },
+    {
+      "id": "d_saplings_16",
+      "text": "Planter 16 pousses",
+      "counter": "saplings",
+      "target": 16,
+      "xp": 250
+    },
+    {
+      "id": "d_saplings_24",
+      "text": "Planter 24 pousses",
+      "counter": "saplings",
+      "target": 24,
+      "xp": 350
+    },
+    {
+      "id": "d_saplings_32",
+      "text": "Planter 32 pousses",
+      "counter": "saplings",
+      "target": 32,
+      "xp": 475
+    },
+    {
+      "id": "d_ores_10",
+      "text": "Miner 10 minerais",
+      "counter": "ores",
+      "target": 10,
+      "xp": 225
+    },
+    {
+      "id": "d_ores_15",
+      "text": "Miner 15 minerais",
+      "counter": "ores",
+      "target": 15,
+      "xp": 325
+    },
+    {
+      "id": "d_ores_20",
+      "text": "Miner 20 minerais",
+      "counter": "ores",
+      "target": 20,
+      "xp": 450
+    },
+    {
+      "id": "d_ores_25",
+      "text": "Miner 25 minerais",
+      "counter": "ores",
+      "target": 25,
+      "xp": 550
+    },
+    {
+      "id": "d_ores_30",
+      "text": "Miner 30 minerais",
+      "counter": "ores",
+      "target": 30,
+      "xp": 650
+    },
+    {
+      "id": "d_ores_40",
+      "text": "Miner 40 minerais",
+      "counter": "ores",
+      "target": 40,
+      "xp": 875
+    },
+    {
+      "id": "d_ores_50",
+      "text": "Miner 50 minerais",
+      "counter": "ores",
+      "target": 50,
+      "xp": 1100
+    },
+    {
+      "id": "d_stone_128",
+      "text": "Miner 128 blocs de pierre",
+      "counter": "stone",
+      "target": 128,
+      "xp": 200
+    },
+    {
+      "id": "d_stone_192",
+      "text": "Miner 192 blocs de pierre",
+      "counter": "stone",
+      "target": 192,
+      "xp": 300
+    },
+    {
+      "id": "d_stone_256",
+      "text": "Miner 256 blocs de pierre",
+      "counter": "stone",
+      "target": 256,
+      "xp": 375
+    },
+    {
+      "id": "d_stone_384",
+      "text": "Miner 384 blocs de pierre",
+      "counter": "stone",
+      "target": 384,
+      "xp": 575
+    },
+    {
+      "id": "d_stone_512",
+      "text": "Miner 512 blocs de pierre",
+      "counter": "stone",
+      "target": 512,
+      "xp": 775
+    },
+    {
+      "id": "d_ore_coal_16",
+      "text": "Miner 16 minerais de charbon",
+      "counter": "ore_coal",
+      "target": 16,
+      "xp": 250
+    },
+    {
+      "id": "d_ore_coal_24",
+      "text": "Miner 24 minerais de charbon",
+      "counter": "ore_coal",
+      "target": 24,
+      "xp": 350
+    },
+    {
+      "id": "d_ore_coal_32",
+      "text": "Miner 32 minerais de charbon",
+      "counter": "ore_coal",
+      "target": 32,
+      "xp": 475
+    },
+    {
+      "id": "d_ore_coal_48",
+      "text": "Miner 48 minerais de charbon",
+      "counter": "ore_coal",
+      "target": 48,
+      "xp": 725
+    },
+    {
+      "id": "d_ore_copper_16",
+      "text": "Miner 16 minerais de cuivre",
+      "counter": "ore_copper",
+      "target": 16,
+      "xp": 250
+    },
+    {
+      "id": "d_ore_copper_24",
+      "text": "Miner 24 minerais de cuivre",
+      "counter": "ore_copper",
+      "target": 24,
+      "xp": 350
+    },
+    {
+      "id": "d_ore_copper_32",
+      "text": "Miner 32 minerais de cuivre",
+      "counter": "ore_copper",
+      "target": 32,
+      "xp": 475
+    },
+    {
+      "id": "d_ore_iron_8",
+      "text": "Miner 8 minerais de fer",
+      "counter": "ore_iron",
+      "target": 8,
+      "xp": 250
+    },
+    {
+      "id": "d_ore_iron_12",
+      "text": "Miner 12 minerais de fer",
+      "counter": "ore_iron",
+      "target": 12,
+      "xp": 350
+    },
+    {
+      "id": "d_ore_iron_16",
+      "text": "Miner 16 minerais de fer",
+      "counter": "ore_iron",
+      "target": 16,
+      "xp": 475
+    },
+    {
+      "id": "d_ore_iron_24",
+      "text": "Miner 24 minerais de fer",
+      "counter": "ore_iron",
+      "target": 24,
+      "xp": 725
+    },
+    {
+      "id": "d_ore_gold_4",
+      "text": "Miner 4 minerais d'or",
+      "counter": "ore_gold",
+      "target": 4,
+      "xp": 200
+    },
+    {
+      "id": "d_ore_gold_6",
+      "text": "Miner 6 minerais d'or",
+      "counter": "ore_gold",
+      "target": 6,
+      "xp": 300
+    },
+    {
+      "id": "d_ore_gold_8",
+      "text": "Miner 8 minerais d'or",
+      "counter": "ore_gold",
+      "target": 8,
+      "xp": 400
+    },
+    {
+      "id": "d_ore_redstone_8",
+      "text": "Miner 8 minerais de redstone",
+      "counter": "ore_redstone",
+      "target": 8,
+      "xp": 250
+    },
+    {
+      "id": "d_ore_redstone_12",
+      "text": "Miner 12 minerais de redstone",
+      "counter": "ore_redstone",
+      "target": 12,
+      "xp": 350
+    },
+    {
+      "id": "d_ore_redstone_16",
+      "text": "Miner 16 minerais de redstone",
+      "counter": "ore_redstone",
+      "target": 16,
+      "xp": 475
+    },
+    {
+      "id": "d_ore_lapis_6",
+      "text": "Miner 6 minerais de lapis",
+      "counter": "ore_lapis",
+      "target": 6,
+      "xp": 200
+    },
+    {
+      "id": "d_ore_lapis_9",
+      "text": "Miner 9 minerais de lapis",
+      "counter": "ore_lapis",
+      "target": 9,
+      "xp": 325
+    },
+    {
+      "id": "d_ore_lapis_12",
+      "text": "Miner 12 minerais de lapis",
+      "counter": "ore_lapis",
+      "target": 12,
+      "xp": 425
+    },
+    {
+      "id": "d_ore_diamond_1",
+      "text": "Miner 1 minerais de diamant",
+      "counter": "ore_diamond",
+      "target": 1,
+      "xp": 150
+    },
+    {
+      "id": "d_ore_diamond_2",
+      "text": "Miner 2 minerais de diamant",
+      "counter": "ore_diamond",
+      "target": 2,
+      "xp": 300
+    },
+    {
+      "id": "d_ore_diamond_3",
+      "text": "Miner 3 minerais de diamant",
+      "counter": "ore_diamond",
+      "target": 3,
+      "xp": 450
+    },
+    {
+      "id": "d_ore_diamond_4",
+      "text": "Miner 4 minerais de diamant",
+      "counter": "ore_diamond",
+      "target": 4,
+      "xp": 600
+    },
+    {
+      "id": "d_ore_emerald_1",
+      "text": "Miner 1 minerais d'émeraude",
+      "counter": "ore_emerald",
+      "target": 1,
+      "xp": 150
+    },
+    {
+      "id": "d_ore_emerald_2",
+      "text": "Miner 2 minerais d'émeraude",
+      "counter": "ore_emerald",
+      "target": 2,
+      "xp": 300
+    },
+    {
+      "id": "d_wild_wins_5",
+      "text": "Battre 5 Pokémon sauvages",
+      "counter": "wild_wins",
+      "target": 5,
+      "xp": 175
+    },
+    {
+      "id": "d_wild_wins_8",
+      "text": "Battre 8 Pokémon sauvages",
+      "counter": "wild_wins",
+      "target": 8,
+      "xp": 275
+    },
+    {
+      "id": "d_wild_wins_10",
+      "text": "Battre 10 Pokémon sauvages",
+      "counter": "wild_wins",
+      "target": 10,
+      "xp": 325
+    },
+    {
+      "id": "d_wild_wins_15",
+      "text": "Battre 15 Pokémon sauvages",
+      "counter": "wild_wins",
+      "target": 15,
+      "xp": 500
+    },
+    {
+      "id": "d_wild_wins_20",
+      "text": "Battre 20 Pokémon sauvages",
+      "counter": "wild_wins",
+      "target": 20,
+      "xp": 650
+    },
+    {
+      "id": "d_wild_wins_25",
+      "text": "Battre 25 Pokémon sauvages",
+      "counter": "wild_wins",
+      "target": 25,
+      "xp": 825
+    },
+    {
+      "id": "d_wild_wins_30",
+      "text": "Battre 30 Pokémon sauvages",
+      "counter": "wild_wins",
+      "target": 30,
+      "xp": 1000
+    },
+    {
+      "id": "d_wild_wins_40",
+      "text": "Battre 40 Pokémon sauvages",
+      "counter": "wild_wins",
+      "target": 40,
+      "xp": 1325
+    },
+    {
+      "id": "d_trainer_wins_1",
+      "text": "Gagner 1 combats contre des dresseurs",
+      "counter": "trainer_wins",
+      "target": 1,
+      "xp": 450
+    },
+    {
+      "id": "d_trainer_wins_2",
+      "text": "Gagner 2 combats contre des dresseurs",
+      "counter": "trainer_wins",
+      "target": 2,
+      "xp": 900
+    },
+    {
+      "id": "d_trainer_wins_3",
+      "text": "Gagner 3 combats contre des dresseurs",
+      "counter": "trainer_wins",
+      "target": 3,
+      "xp": 1350
+    },
+    {
+      "id": "d_trainer_wins_4",
+      "text": "Gagner 4 combats contre des dresseurs",
+      "counter": "trainer_wins",
+      "target": 4,
+      "xp": 1800
+    },
+    {
+      "id": "d_captures_3",
+      "text": "Capturer 3 Pokémon",
+      "counter": "captures",
+      "target": 3,
+      "xp": 175
+    },
+    {
+      "id": "d_captures_5",
+      "text": "Capturer 5 Pokémon",
+      "counter": "captures",
+      "target": 5,
+      "xp": 275
+    },
+    {
+      "id": "d_captures_6",
+      "text": "Capturer 6 Pokémon",
+      "counter": "captures",
+      "target": 6,
+      "xp": 325
+    },
+    {
+      "id": "d_captures_8",
+      "text": "Capturer 8 Pokémon",
+      "counter": "captures",
+      "target": 8,
+      "xp": 450
+    },
+    {
+      "id": "d_captures_10",
+      "text": "Capturer 10 Pokémon",
+      "counter": "captures",
+      "target": 10,
+      "xp": 550
+    },
+    {
+      "id": "d_captures_12",
+      "text": "Capturer 12 Pokémon",
+      "counter": "captures",
+      "target": 12,
+      "xp": 675
+    },
+    {
+      "id": "d_captures_15",
+      "text": "Capturer 15 Pokémon",
+      "counter": "captures",
+      "target": 15,
+      "xp": 850
+    },
+    {
+      "id": "d_captures_20",
+      "text": "Capturer 20 Pokémon",
+      "counter": "captures",
+      "target": 20,
+      "xp": 1125
+    },
+    {
+      "id": "d_shiny_captures_1",
+      "text": "Capturer 1 Pokémon chromatique",
+      "counter": "shiny_captures",
+      "target": 1,
+      "xp": 1500
+    },
+    {
+      "id": "d_fish_5",
+      "text": "Pêcher 5 fois",
+      "counter": "fish",
+      "target": 5,
+      "xp": 175
+    },
+    {
+      "id": "d_fish_8",
+      "text": "Pêcher 8 fois",
+      "counter": "fish",
+      "target": 8,
+      "xp": 275
+    },
+    {
+      "id": "d_fish_10",
+      "text": "Pêcher 10 fois",
+      "counter": "fish",
+      "target": 10,
+      "xp": 350
+    },
+    {
+      "id": "d_fish_15",
+      "text": "Pêcher 15 fois",
+      "counter": "fish",
+      "target": 15,
+      "xp": 525
+    },
+    {
+      "id": "d_fish_20",
+      "text": "Pêcher 20 fois",
+      "counter": "fish",
+      "target": 20,
+      "xp": 700
+    },
+    {
+      "id": "d_fish_25",
+      "text": "Pêcher 25 fois",
+      "counter": "fish",
+      "target": 25,
+      "xp": 875
+    },
+    {
+      "id": "d_fish_pokemon_2",
+      "text": "Pêcher 2 Pokémon",
+      "counter": "fish_pokemon",
+      "target": 2,
+      "xp": 150
+    },
+    {
+      "id": "d_fish_pokemon_3",
+      "text": "Pêcher 3 Pokémon",
+      "counter": "fish_pokemon",
+      "target": 3,
+      "xp": 250
+    },
+    {
+      "id": "d_fish_pokemon_4",
+      "text": "Pêcher 4 Pokémon",
+      "counter": "fish_pokemon",
+      "target": 4,
+      "xp": 325
+    },
+    {
+      "id": "d_fish_pokemon_5",
+      "text": "Pêcher 5 Pokémon",
+      "counter": "fish_pokemon",
+      "target": 5,
+      "xp": 400
+    },
+    {
+      "id": "d_evolve_1",
+      "text": "Faire évoluer 1 Pokémon",
+      "counter": "evolve",
+      "target": 1,
+      "xp": 150
+    },
+    {
+      "id": "d_evolve_2",
+      "text": "Faire évoluer 2 Pokémon",
+      "counter": "evolve",
+      "target": 2,
+      "xp": 300
+    },
+    {
+      "id": "d_evolve_3",
+      "text": "Faire évoluer 3 Pokémon",
+      "counter": "evolve",
+      "target": 3,
+      "xp": 450
+    },
+    {
+      "id": "d_evolve_4",
+      "text": "Faire évoluer 4 Pokémon",
+      "counter": "evolve",
+      "target": 4,
+      "xp": 600
+    },
+    {
+      "id": "d_lucky_1",
+      "text": "Ouvrir 1 Lucky Blocks",
+      "counter": "lucky",
+      "target": 1,
+      "xp": 125
+    },
+    {
+      "id": "d_lucky_2",
+      "text": "Ouvrir 2 Lucky Blocks",
+      "counter": "lucky",
+      "target": 2,
+      "xp": 250
+    },
+    {
+      "id": "d_lucky_3",
+      "text": "Ouvrir 3 Lucky Blocks",
+      "counter": "lucky",
+      "target": 3,
+      "xp": 350
+    },
+    {
+      "id": "d_lucky_4",
+      "text": "Ouvrir 4 Lucky Blocks",
+      "counter": "lucky",
+      "target": 4,
+      "xp": 475
+    },
+    {
+      "id": "d_biomes_1",
+      "text": "Découvrir 1 nouveaux biomes",
+      "counter": "biomes",
+      "target": 1,
+      "xp": 150
+    },
+    {
+      "id": "d_biomes_2",
+      "text": "Découvrir 2 nouveaux biomes",
+      "counter": "biomes",
+      "target": 2,
+      "xp": 300
+    },
+    {
+      "id": "d_biomes_3",
+      "text": "Découvrir 3 nouveaux biomes",
+      "counter": "biomes",
+      "target": 3,
+      "xp": 450
+    },
+    {
+      "id": "d_biomes_4",
+      "text": "Découvrir 4 nouveaux biomes",
+      "counter": "biomes",
+      "target": 4,
+      "xp": 600
+    },
+    {
+      "id": "d_species_1",
+      "text": "Ajouter 1 nouvelles espèces au Pokédex",
+      "counter": "species",
+      "target": 1,
+      "xp": 125
+    },
+    {
+      "id": "d_species_2",
+      "text": "Ajouter 2 nouvelles espèces au Pokédex",
+      "counter": "species",
+      "target": 2,
+      "xp": 250
+    },
+    {
+      "id": "d_species_3",
+      "text": "Ajouter 3 nouvelles espèces au Pokédex",
+      "counter": "species",
+      "target": 3,
+      "xp": 350
+    },
+    {
+      "id": "d_species_4",
+      "text": "Ajouter 4 nouvelles espèces au Pokédex",
+      "counter": "species",
+      "target": 4,
+      "xp": 475
+    },
+    {
+      "id": "d_species_5",
+      "text": "Ajouter 5 nouvelles espèces au Pokédex",
+      "counter": "species",
+      "target": 5,
+      "xp": 600
+    },
+    {
+      "id": "d_capture_normal_2",
+      "text": "Capturer 2 Pokémon de type Normal",
+      "counter": "capture_normal",
+      "target": 2,
+      "xp": 175
+    },
+    {
+      "id": "d_capture_normal_3",
+      "text": "Capturer 3 Pokémon de type Normal",
+      "counter": "capture_normal",
+      "target": 3,
+      "xp": 275
+    },
+    {
+      "id": "d_capture_normal_4",
+      "text": "Capturer 4 Pokémon de type Normal",
+      "counter": "capture_normal",
+      "target": 4,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_normal_5",
+      "text": "Capturer 5 Pokémon de type Normal",
+      "counter": "capture_normal",
+      "target": 5,
+      "xp": 450
+    },
+    {
+      "id": "d_capture_normal_6",
+      "text": "Capturer 6 Pokémon de type Normal",
+      "counter": "capture_normal",
+      "target": 6,
+      "xp": 550
+    },
+    {
+      "id": "d_wild_normal_3",
+      "text": "Battre 3 Pokémon sauvages de type Normal",
+      "counter": "wild_normal",
+      "target": 3,
+      "xp": 125
+    },
+    {
+      "id": "d_wild_normal_5",
+      "text": "Battre 5 Pokémon sauvages de type Normal",
+      "counter": "wild_normal",
+      "target": 5,
+      "xp": 225
+    },
+    {
+      "id": "d_wild_normal_8",
+      "text": "Battre 8 Pokémon sauvages de type Normal",
+      "counter": "wild_normal",
+      "target": 8,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_fire_2",
+      "text": "Capturer 2 Pokémon de type Feu",
+      "counter": "capture_fire",
+      "target": 2,
+      "xp": 175
+    },
+    {
+      "id": "d_capture_fire_3",
+      "text": "Capturer 3 Pokémon de type Feu",
+      "counter": "capture_fire",
+      "target": 3,
+      "xp": 275
+    },
+    {
+      "id": "d_capture_fire_4",
+      "text": "Capturer 4 Pokémon de type Feu",
+      "counter": "capture_fire",
+      "target": 4,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_fire_5",
+      "text": "Capturer 5 Pokémon de type Feu",
+      "counter": "capture_fire",
+      "target": 5,
+      "xp": 450
+    },
+    {
+      "id": "d_capture_fire_6",
+      "text": "Capturer 6 Pokémon de type Feu",
+      "counter": "capture_fire",
+      "target": 6,
+      "xp": 550
+    },
+    {
+      "id": "d_wild_fire_3",
+      "text": "Battre 3 Pokémon sauvages de type Feu",
+      "counter": "wild_fire",
+      "target": 3,
+      "xp": 125
+    },
+    {
+      "id": "d_wild_fire_5",
+      "text": "Battre 5 Pokémon sauvages de type Feu",
+      "counter": "wild_fire",
+      "target": 5,
+      "xp": 225
+    },
+    {
+      "id": "d_wild_fire_8",
+      "text": "Battre 8 Pokémon sauvages de type Feu",
+      "counter": "wild_fire",
+      "target": 8,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_water_2",
+      "text": "Capturer 2 Pokémon de type Eau",
+      "counter": "capture_water",
+      "target": 2,
+      "xp": 175
+    },
+    {
+      "id": "d_capture_water_3",
+      "text": "Capturer 3 Pokémon de type Eau",
+      "counter": "capture_water",
+      "target": 3,
+      "xp": 275
+    },
+    {
+      "id": "d_capture_water_4",
+      "text": "Capturer 4 Pokémon de type Eau",
+      "counter": "capture_water",
+      "target": 4,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_water_5",
+      "text": "Capturer 5 Pokémon de type Eau",
+      "counter": "capture_water",
+      "target": 5,
+      "xp": 450
+    },
+    {
+      "id": "d_capture_water_6",
+      "text": "Capturer 6 Pokémon de type Eau",
+      "counter": "capture_water",
+      "target": 6,
+      "xp": 550
+    },
+    {
+      "id": "d_wild_water_3",
+      "text": "Battre 3 Pokémon sauvages de type Eau",
+      "counter": "wild_water",
+      "target": 3,
+      "xp": 125
+    },
+    {
+      "id": "d_wild_water_5",
+      "text": "Battre 5 Pokémon sauvages de type Eau",
+      "counter": "wild_water",
+      "target": 5,
+      "xp": 225
+    },
+    {
+      "id": "d_wild_water_8",
+      "text": "Battre 8 Pokémon sauvages de type Eau",
+      "counter": "wild_water",
+      "target": 8,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_grass_2",
+      "text": "Capturer 2 Pokémon de type Plante",
+      "counter": "capture_grass",
+      "target": 2,
+      "xp": 175
+    },
+    {
+      "id": "d_capture_grass_3",
+      "text": "Capturer 3 Pokémon de type Plante",
+      "counter": "capture_grass",
+      "target": 3,
+      "xp": 275
+    },
+    {
+      "id": "d_capture_grass_4",
+      "text": "Capturer 4 Pokémon de type Plante",
+      "counter": "capture_grass",
+      "target": 4,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_grass_5",
+      "text": "Capturer 5 Pokémon de type Plante",
+      "counter": "capture_grass",
+      "target": 5,
+      "xp": 450
+    },
+    {
+      "id": "d_capture_grass_6",
+      "text": "Capturer 6 Pokémon de type Plante",
+      "counter": "capture_grass",
+      "target": 6,
+      "xp": 550
+    },
+    {
+      "id": "d_wild_grass_3",
+      "text": "Battre 3 Pokémon sauvages de type Plante",
+      "counter": "wild_grass",
+      "target": 3,
+      "xp": 125
+    },
+    {
+      "id": "d_wild_grass_5",
+      "text": "Battre 5 Pokémon sauvages de type Plante",
+      "counter": "wild_grass",
+      "target": 5,
+      "xp": 225
+    },
+    {
+      "id": "d_wild_grass_8",
+      "text": "Battre 8 Pokémon sauvages de type Plante",
+      "counter": "wild_grass",
+      "target": 8,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_electric_2",
+      "text": "Capturer 2 Pokémon de type Électrik",
+      "counter": "capture_electric",
+      "target": 2,
+      "xp": 175
+    },
+    {
+      "id": "d_capture_electric_3",
+      "text": "Capturer 3 Pokémon de type Électrik",
+      "counter": "capture_electric",
+      "target": 3,
+      "xp": 275
+    },
+    {
+      "id": "d_capture_electric_4",
+      "text": "Capturer 4 Pokémon de type Électrik",
+      "counter": "capture_electric",
+      "target": 4,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_electric_5",
+      "text": "Capturer 5 Pokémon de type Électrik",
+      "counter": "capture_electric",
+      "target": 5,
+      "xp": 450
+    },
+    {
+      "id": "d_capture_electric_6",
+      "text": "Capturer 6 Pokémon de type Électrik",
+      "counter": "capture_electric",
+      "target": 6,
+      "xp": 550
+    },
+    {
+      "id": "d_wild_electric_3",
+      "text": "Battre 3 Pokémon sauvages de type Électrik",
+      "counter": "wild_electric",
+      "target": 3,
+      "xp": 125
+    },
+    {
+      "id": "d_wild_electric_5",
+      "text": "Battre 5 Pokémon sauvages de type Électrik",
+      "counter": "wild_electric",
+      "target": 5,
+      "xp": 225
+    },
+    {
+      "id": "d_wild_electric_8",
+      "text": "Battre 8 Pokémon sauvages de type Électrik",
+      "counter": "wild_electric",
+      "target": 8,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_ice_2",
+      "text": "Capturer 2 Pokémon de type Glace",
+      "counter": "capture_ice",
+      "target": 2,
+      "xp": 175
+    },
+    {
+      "id": "d_capture_ice_3",
+      "text": "Capturer 3 Pokémon de type Glace",
+      "counter": "capture_ice",
+      "target": 3,
+      "xp": 275
+    },
+    {
+      "id": "d_capture_ice_4",
+      "text": "Capturer 4 Pokémon de type Glace",
+      "counter": "capture_ice",
+      "target": 4,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_ice_5",
+      "text": "Capturer 5 Pokémon de type Glace",
+      "counter": "capture_ice",
+      "target": 5,
+      "xp": 450
+    },
+    {
+      "id": "d_capture_ice_6",
+      "text": "Capturer 6 Pokémon de type Glace",
+      "counter": "capture_ice",
+      "target": 6,
+      "xp": 550
+    },
+    {
+      "id": "d_wild_ice_3",
+      "text": "Battre 3 Pokémon sauvages de type Glace",
+      "counter": "wild_ice",
+      "target": 3,
+      "xp": 125
+    },
+    {
+      "id": "d_wild_ice_5",
+      "text": "Battre 5 Pokémon sauvages de type Glace",
+      "counter": "wild_ice",
+      "target": 5,
+      "xp": 225
+    },
+    {
+      "id": "d_wild_ice_8",
+      "text": "Battre 8 Pokémon sauvages de type Glace",
+      "counter": "wild_ice",
+      "target": 8,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_fighting_2",
+      "text": "Capturer 2 Pokémon de type Combat",
+      "counter": "capture_fighting",
+      "target": 2,
+      "xp": 175
+    },
+    {
+      "id": "d_capture_fighting_3",
+      "text": "Capturer 3 Pokémon de type Combat",
+      "counter": "capture_fighting",
+      "target": 3,
+      "xp": 275
+    },
+    {
+      "id": "d_capture_fighting_4",
+      "text": "Capturer 4 Pokémon de type Combat",
+      "counter": "capture_fighting",
+      "target": 4,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_fighting_5",
+      "text": "Capturer 5 Pokémon de type Combat",
+      "counter": "capture_fighting",
+      "target": 5,
+      "xp": 450
+    },
+    {
+      "id": "d_capture_fighting_6",
+      "text": "Capturer 6 Pokémon de type Combat",
+      "counter": "capture_fighting",
+      "target": 6,
+      "xp": 550
+    },
+    {
+      "id": "d_wild_fighting_3",
+      "text": "Battre 3 Pokémon sauvages de type Combat",
+      "counter": "wild_fighting",
+      "target": 3,
+      "xp": 125
+    },
+    {
+      "id": "d_wild_fighting_5",
+      "text": "Battre 5 Pokémon sauvages de type Combat",
+      "counter": "wild_fighting",
+      "target": 5,
+      "xp": 225
+    },
+    {
+      "id": "d_wild_fighting_8",
+      "text": "Battre 8 Pokémon sauvages de type Combat",
+      "counter": "wild_fighting",
+      "target": 8,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_poison_2",
+      "text": "Capturer 2 Pokémon de type Poison",
+      "counter": "capture_poison",
+      "target": 2,
+      "xp": 175
+    },
+    {
+      "id": "d_capture_poison_3",
+      "text": "Capturer 3 Pokémon de type Poison",
+      "counter": "capture_poison",
+      "target": 3,
+      "xp": 275
+    },
+    {
+      "id": "d_capture_poison_4",
+      "text": "Capturer 4 Pokémon de type Poison",
+      "counter": "capture_poison",
+      "target": 4,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_poison_5",
+      "text": "Capturer 5 Pokémon de type Poison",
+      "counter": "capture_poison",
+      "target": 5,
+      "xp": 450
+    },
+    {
+      "id": "d_capture_poison_6",
+      "text": "Capturer 6 Pokémon de type Poison",
+      "counter": "capture_poison",
+      "target": 6,
+      "xp": 550
+    },
+    {
+      "id": "d_wild_poison_3",
+      "text": "Battre 3 Pokémon sauvages de type Poison",
+      "counter": "wild_poison",
+      "target": 3,
+      "xp": 125
+    },
+    {
+      "id": "d_wild_poison_5",
+      "text": "Battre 5 Pokémon sauvages de type Poison",
+      "counter": "wild_poison",
+      "target": 5,
+      "xp": 225
+    },
+    {
+      "id": "d_wild_poison_8",
+      "text": "Battre 8 Pokémon sauvages de type Poison",
+      "counter": "wild_poison",
+      "target": 8,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_ground_2",
+      "text": "Capturer 2 Pokémon de type Sol",
+      "counter": "capture_ground",
+      "target": 2,
+      "xp": 175
+    },
+    {
+      "id": "d_capture_ground_3",
+      "text": "Capturer 3 Pokémon de type Sol",
+      "counter": "capture_ground",
+      "target": 3,
+      "xp": 275
+    },
+    {
+      "id": "d_capture_ground_4",
+      "text": "Capturer 4 Pokémon de type Sol",
+      "counter": "capture_ground",
+      "target": 4,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_ground_5",
+      "text": "Capturer 5 Pokémon de type Sol",
+      "counter": "capture_ground",
+      "target": 5,
+      "xp": 450
+    },
+    {
+      "id": "d_capture_ground_6",
+      "text": "Capturer 6 Pokémon de type Sol",
+      "counter": "capture_ground",
+      "target": 6,
+      "xp": 550
+    },
+    {
+      "id": "d_wild_ground_3",
+      "text": "Battre 3 Pokémon sauvages de type Sol",
+      "counter": "wild_ground",
+      "target": 3,
+      "xp": 125
+    },
+    {
+      "id": "d_wild_ground_5",
+      "text": "Battre 5 Pokémon sauvages de type Sol",
+      "counter": "wild_ground",
+      "target": 5,
+      "xp": 225
+    },
+    {
+      "id": "d_wild_ground_8",
+      "text": "Battre 8 Pokémon sauvages de type Sol",
+      "counter": "wild_ground",
+      "target": 8,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_flying_2",
+      "text": "Capturer 2 Pokémon de type Vol",
+      "counter": "capture_flying",
+      "target": 2,
+      "xp": 175
+    },
+    {
+      "id": "d_capture_flying_3",
+      "text": "Capturer 3 Pokémon de type Vol",
+      "counter": "capture_flying",
+      "target": 3,
+      "xp": 275
+    },
+    {
+      "id": "d_capture_flying_4",
+      "text": "Capturer 4 Pokémon de type Vol",
+      "counter": "capture_flying",
+      "target": 4,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_flying_5",
+      "text": "Capturer 5 Pokémon de type Vol",
+      "counter": "capture_flying",
+      "target": 5,
+      "xp": 450
+    },
+    {
+      "id": "d_capture_flying_6",
+      "text": "Capturer 6 Pokémon de type Vol",
+      "counter": "capture_flying",
+      "target": 6,
+      "xp": 550
+    },
+    {
+      "id": "d_wild_flying_3",
+      "text": "Battre 3 Pokémon sauvages de type Vol",
+      "counter": "wild_flying",
+      "target": 3,
+      "xp": 125
+    },
+    {
+      "id": "d_wild_flying_5",
+      "text": "Battre 5 Pokémon sauvages de type Vol",
+      "counter": "wild_flying",
+      "target": 5,
+      "xp": 225
+    },
+    {
+      "id": "d_wild_flying_8",
+      "text": "Battre 8 Pokémon sauvages de type Vol",
+      "counter": "wild_flying",
+      "target": 8,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_psychic_2",
+      "text": "Capturer 2 Pokémon de type Psy",
+      "counter": "capture_psychic",
+      "target": 2,
+      "xp": 175
+    },
+    {
+      "id": "d_capture_psychic_3",
+      "text": "Capturer 3 Pokémon de type Psy",
+      "counter": "capture_psychic",
+      "target": 3,
+      "xp": 275
+    },
+    {
+      "id": "d_capture_psychic_4",
+      "text": "Capturer 4 Pokémon de type Psy",
+      "counter": "capture_psychic",
+      "target": 4,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_psychic_5",
+      "text": "Capturer 5 Pokémon de type Psy",
+      "counter": "capture_psychic",
+      "target": 5,
+      "xp": 450
+    },
+    {
+      "id": "d_capture_psychic_6",
+      "text": "Capturer 6 Pokémon de type Psy",
+      "counter": "capture_psychic",
+      "target": 6,
+      "xp": 550
+    },
+    {
+      "id": "d_wild_psychic_3",
+      "text": "Battre 3 Pokémon sauvages de type Psy",
+      "counter": "wild_psychic",
+      "target": 3,
+      "xp": 125
+    },
+    {
+      "id": "d_wild_psychic_5",
+      "text": "Battre 5 Pokémon sauvages de type Psy",
+      "counter": "wild_psychic",
+      "target": 5,
+      "xp": 225
+    },
+    {
+      "id": "d_wild_psychic_8",
+      "text": "Battre 8 Pokémon sauvages de type Psy",
+      "counter": "wild_psychic",
+      "target": 8,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_bug_2",
+      "text": "Capturer 2 Pokémon de type Insecte",
+      "counter": "capture_bug",
+      "target": 2,
+      "xp": 175
+    },
+    {
+      "id": "d_capture_bug_3",
+      "text": "Capturer 3 Pokémon de type Insecte",
+      "counter": "capture_bug",
+      "target": 3,
+      "xp": 275
+    },
+    {
+      "id": "d_capture_bug_4",
+      "text": "Capturer 4 Pokémon de type Insecte",
+      "counter": "capture_bug",
+      "target": 4,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_bug_5",
+      "text": "Capturer 5 Pokémon de type Insecte",
+      "counter": "capture_bug",
+      "target": 5,
+      "xp": 450
+    },
+    {
+      "id": "d_capture_bug_6",
+      "text": "Capturer 6 Pokémon de type Insecte",
+      "counter": "capture_bug",
+      "target": 6,
+      "xp": 550
+    },
+    {
+      "id": "d_wild_bug_3",
+      "text": "Battre 3 Pokémon sauvages de type Insecte",
+      "counter": "wild_bug",
+      "target": 3,
+      "xp": 125
+    },
+    {
+      "id": "d_wild_bug_5",
+      "text": "Battre 5 Pokémon sauvages de type Insecte",
+      "counter": "wild_bug",
+      "target": 5,
+      "xp": 225
+    },
+    {
+      "id": "d_wild_bug_8",
+      "text": "Battre 8 Pokémon sauvages de type Insecte",
+      "counter": "wild_bug",
+      "target": 8,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_rock_2",
+      "text": "Capturer 2 Pokémon de type Roche",
+      "counter": "capture_rock",
+      "target": 2,
+      "xp": 175
+    },
+    {
+      "id": "d_capture_rock_3",
+      "text": "Capturer 3 Pokémon de type Roche",
+      "counter": "capture_rock",
+      "target": 3,
+      "xp": 275
+    },
+    {
+      "id": "d_capture_rock_4",
+      "text": "Capturer 4 Pokémon de type Roche",
+      "counter": "capture_rock",
+      "target": 4,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_rock_5",
+      "text": "Capturer 5 Pokémon de type Roche",
+      "counter": "capture_rock",
+      "target": 5,
+      "xp": 450
+    },
+    {
+      "id": "d_capture_rock_6",
+      "text": "Capturer 6 Pokémon de type Roche",
+      "counter": "capture_rock",
+      "target": 6,
+      "xp": 550
+    },
+    {
+      "id": "d_wild_rock_3",
+      "text": "Battre 3 Pokémon sauvages de type Roche",
+      "counter": "wild_rock",
+      "target": 3,
+      "xp": 125
+    },
+    {
+      "id": "d_wild_rock_5",
+      "text": "Battre 5 Pokémon sauvages de type Roche",
+      "counter": "wild_rock",
+      "target": 5,
+      "xp": 225
+    },
+    {
+      "id": "d_wild_rock_8",
+      "text": "Battre 8 Pokémon sauvages de type Roche",
+      "counter": "wild_rock",
+      "target": 8,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_ghost_2",
+      "text": "Capturer 2 Pokémon de type Spectre",
+      "counter": "capture_ghost",
+      "target": 2,
+      "xp": 175
+    },
+    {
+      "id": "d_capture_ghost_3",
+      "text": "Capturer 3 Pokémon de type Spectre",
+      "counter": "capture_ghost",
+      "target": 3,
+      "xp": 275
+    },
+    {
+      "id": "d_capture_ghost_4",
+      "text": "Capturer 4 Pokémon de type Spectre",
+      "counter": "capture_ghost",
+      "target": 4,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_ghost_5",
+      "text": "Capturer 5 Pokémon de type Spectre",
+      "counter": "capture_ghost",
+      "target": 5,
+      "xp": 450
+    },
+    {
+      "id": "d_capture_ghost_6",
+      "text": "Capturer 6 Pokémon de type Spectre",
+      "counter": "capture_ghost",
+      "target": 6,
+      "xp": 550
+    },
+    {
+      "id": "d_wild_ghost_3",
+      "text": "Battre 3 Pokémon sauvages de type Spectre",
+      "counter": "wild_ghost",
+      "target": 3,
+      "xp": 125
+    },
+    {
+      "id": "d_wild_ghost_5",
+      "text": "Battre 5 Pokémon sauvages de type Spectre",
+      "counter": "wild_ghost",
+      "target": 5,
+      "xp": 225
+    },
+    {
+      "id": "d_wild_ghost_8",
+      "text": "Battre 8 Pokémon sauvages de type Spectre",
+      "counter": "wild_ghost",
+      "target": 8,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_dragon_2",
+      "text": "Capturer 2 Pokémon de type Dragon",
+      "counter": "capture_dragon",
+      "target": 2,
+      "xp": 175
+    },
+    {
+      "id": "d_capture_dragon_3",
+      "text": "Capturer 3 Pokémon de type Dragon",
+      "counter": "capture_dragon",
+      "target": 3,
+      "xp": 275
+    },
+    {
+      "id": "d_capture_dragon_4",
+      "text": "Capturer 4 Pokémon de type Dragon",
+      "counter": "capture_dragon",
+      "target": 4,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_dragon_5",
+      "text": "Capturer 5 Pokémon de type Dragon",
+      "counter": "capture_dragon",
+      "target": 5,
+      "xp": 450
+    },
+    {
+      "id": "d_capture_dragon_6",
+      "text": "Capturer 6 Pokémon de type Dragon",
+      "counter": "capture_dragon",
+      "target": 6,
+      "xp": 550
+    },
+    {
+      "id": "d_wild_dragon_3",
+      "text": "Battre 3 Pokémon sauvages de type Dragon",
+      "counter": "wild_dragon",
+      "target": 3,
+      "xp": 125
+    },
+    {
+      "id": "d_wild_dragon_5",
+      "text": "Battre 5 Pokémon sauvages de type Dragon",
+      "counter": "wild_dragon",
+      "target": 5,
+      "xp": 225
+    },
+    {
+      "id": "d_wild_dragon_8",
+      "text": "Battre 8 Pokémon sauvages de type Dragon",
+      "counter": "wild_dragon",
+      "target": 8,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_dark_2",
+      "text": "Capturer 2 Pokémon de type Ténèbres",
+      "counter": "capture_dark",
+      "target": 2,
+      "xp": 175
+    },
+    {
+      "id": "d_capture_dark_3",
+      "text": "Capturer 3 Pokémon de type Ténèbres",
+      "counter": "capture_dark",
+      "target": 3,
+      "xp": 275
+    },
+    {
+      "id": "d_capture_dark_4",
+      "text": "Capturer 4 Pokémon de type Ténèbres",
+      "counter": "capture_dark",
+      "target": 4,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_dark_5",
+      "text": "Capturer 5 Pokémon de type Ténèbres",
+      "counter": "capture_dark",
+      "target": 5,
+      "xp": 450
+    },
+    {
+      "id": "d_capture_dark_6",
+      "text": "Capturer 6 Pokémon de type Ténèbres",
+      "counter": "capture_dark",
+      "target": 6,
+      "xp": 550
+    },
+    {
+      "id": "d_wild_dark_3",
+      "text": "Battre 3 Pokémon sauvages de type Ténèbres",
+      "counter": "wild_dark",
+      "target": 3,
+      "xp": 125
+    },
+    {
+      "id": "d_wild_dark_5",
+      "text": "Battre 5 Pokémon sauvages de type Ténèbres",
+      "counter": "wild_dark",
+      "target": 5,
+      "xp": 225
+    },
+    {
+      "id": "d_wild_dark_8",
+      "text": "Battre 8 Pokémon sauvages de type Ténèbres",
+      "counter": "wild_dark",
+      "target": 8,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_steel_2",
+      "text": "Capturer 2 Pokémon de type Acier",
+      "counter": "capture_steel",
+      "target": 2,
+      "xp": 175
+    },
+    {
+      "id": "d_capture_steel_3",
+      "text": "Capturer 3 Pokémon de type Acier",
+      "counter": "capture_steel",
+      "target": 3,
+      "xp": 275
+    },
+    {
+      "id": "d_capture_steel_4",
+      "text": "Capturer 4 Pokémon de type Acier",
+      "counter": "capture_steel",
+      "target": 4,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_steel_5",
+      "text": "Capturer 5 Pokémon de type Acier",
+      "counter": "capture_steel",
+      "target": 5,
+      "xp": 450
+    },
+    {
+      "id": "d_capture_steel_6",
+      "text": "Capturer 6 Pokémon de type Acier",
+      "counter": "capture_steel",
+      "target": 6,
+      "xp": 550
+    },
+    {
+      "id": "d_wild_steel_3",
+      "text": "Battre 3 Pokémon sauvages de type Acier",
+      "counter": "wild_steel",
+      "target": 3,
+      "xp": 125
+    },
+    {
+      "id": "d_wild_steel_5",
+      "text": "Battre 5 Pokémon sauvages de type Acier",
+      "counter": "wild_steel",
+      "target": 5,
+      "xp": 225
+    },
+    {
+      "id": "d_wild_steel_8",
+      "text": "Battre 8 Pokémon sauvages de type Acier",
+      "counter": "wild_steel",
+      "target": 8,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_fairy_2",
+      "text": "Capturer 2 Pokémon de type Fée",
+      "counter": "capture_fairy",
+      "target": 2,
+      "xp": 175
+    },
+    {
+      "id": "d_capture_fairy_3",
+      "text": "Capturer 3 Pokémon de type Fée",
+      "counter": "capture_fairy",
+      "target": 3,
+      "xp": 275
+    },
+    {
+      "id": "d_capture_fairy_4",
+      "text": "Capturer 4 Pokémon de type Fée",
+      "counter": "capture_fairy",
+      "target": 4,
+      "xp": 350
+    },
+    {
+      "id": "d_capture_fairy_5",
+      "text": "Capturer 5 Pokémon de type Fée",
+      "counter": "capture_fairy",
+      "target": 5,
+      "xp": 450
+    },
+    {
+      "id": "d_capture_fairy_6",
+      "text": "Capturer 6 Pokémon de type Fée",
+      "counter": "capture_fairy",
+      "target": 6,
+      "xp": 550
+    },
+    {
+      "id": "d_wild_fairy_3",
+      "text": "Battre 3 Pokémon sauvages de type Fée",
+      "counter": "wild_fairy",
+      "target": 3,
+      "xp": 125
+    },
+    {
+      "id": "d_wild_fairy_5",
+      "text": "Battre 5 Pokémon sauvages de type Fée",
+      "counter": "wild_fairy",
+      "target": 5,
+      "xp": 225
+    },
+    {
+      "id": "d_wild_fairy_8",
+      "text": "Battre 8 Pokémon sauvages de type Fée",
+      "counter": "wild_fairy",
+      "target": 8,
+      "xp": 350
+    }
+  ],
+  "weeklyQuests": [
+    {
+      "id": "w_logs_300",
+      "text": "Couper 300 bûches",
+      "counter": "logs",
+      "target": 300,
+      "xp": 2075
+    },
+    {
+      "id": "w_logs_400",
+      "text": "Couper 400 bûches",
+      "counter": "logs",
+      "target": 400,
+      "xp": 2750
+    },
+    {
+      "id": "w_logs_500",
+      "text": "Couper 500 bûches",
+      "counter": "logs",
+      "target": 500,
+      "xp": 3450
+    },
+    {
+      "id": "w_logs_600",
+      "text": "Couper 600 bûches",
+      "counter": "logs",
+      "target": 600,
+      "xp": 4125
+    },
+    {
+      "id": "w_logs_750",
+      "text": "Couper 750 bûches",
+      "counter": "logs",
+      "target": 750,
+      "xp": 5150
+    },
+    {
+      "id": "w_logs_900",
+      "text": "Couper 900 bûches",
+      "counter": "logs",
+      "target": 900,
+      "xp": 6200
+    },
+    {
+      "id": "w_logs_1000",
+      "text": "Couper 1000 bûches",
+      "counter": "logs",
+      "target": 1000,
+      "xp": 6875
+    },
+    {
+      "id": "w_logs_1200",
+      "text": "Couper 1200 bûches",
+      "counter": "logs",
+      "target": 1200,
+      "xp": 8250
+    },
+    {
+      "id": "w_saplings_48",
+      "text": "Planter 48 pousses",
+      "counter": "saplings",
+      "target": 48,
+      "xp": 800
+    },
+    {
+      "id": "w_saplings_64",
+      "text": "Planter 64 pousses",
+      "counter": "saplings",
+      "target": 64,
+      "xp": 1050
+    },
+    {
+      "id": "w_saplings_96",
+      "text": "Planter 96 pousses",
+      "counter": "saplings",
+      "target": 96,
+      "xp": 1575
+    },
+    {
+      "id": "w_saplings_128",
+      "text": "Planter 128 pousses",
+      "counter": "saplings",
+      "target": 128,
+      "xp": 2100
+    },
+    {
+      "id": "w_saplings_160",
+      "text": "Planter 160 pousses",
+      "counter": "saplings",
+      "target": 160,
+      "xp": 2650
+    },
+    {
+      "id": "w_ores_100",
+      "text": "Miner 100 minerais",
+      "counter": "ores",
+      "target": 100,
+      "xp": 2425
+    },
+    {
+      "id": "w_ores_120",
+      "text": "Miner 120 minerais",
+      "counter": "ores",
+      "target": 120,
+      "xp": 2900
+    },
+    {
+      "id": "w_ores_150",
+      "text": "Miner 150 minerais",
+      "counter": "ores",
+      "target": 150,
+      "xp": 3625
+    },
+    {
+      "id": "w_ores_200",
+      "text": "Miner 200 minerais",
+      "counter": "ores",
+      "target": 200,
+      "xp": 4850
+    },
+    {
+      "id": "w_ores_250",
+      "text": "Miner 250 minerais",
+      "counter": "ores",
+      "target": 250,
+      "xp": 6050
+    },
+    {
+      "id": "w_ores_300",
+      "text": "Miner 300 minerais",
+      "counter": "ores",
+      "target": 300,
+      "xp": 7250
+    },
+    {
+      "id": "w_ores_400",
+      "text": "Miner 400 minerais",
+      "counter": "ores",
+      "target": 400,
+      "xp": 9675
+    },
+    {
+      "id": "w_stone_1024",
+      "text": "Miner 1024 blocs de pierre",
+      "counter": "stone",
+      "target": 1024,
+      "xp": 1700
+    },
+    {
+      "id": "w_stone_1536",
+      "text": "Miner 1536 blocs de pierre",
+      "counter": "stone",
+      "target": 1536,
+      "xp": 2525
+    },
+    {
+      "id": "w_stone_2048",
+      "text": "Miner 2048 blocs de pierre",
+      "counter": "stone",
+      "target": 2048,
+      "xp": 3375
+    },
+    {
+      "id": "w_stone_3072",
+      "text": "Miner 3072 blocs de pierre",
+      "counter": "stone",
+      "target": 3072,
+      "xp": 5075
+    },
+    {
+      "id": "w_stone_4096",
+      "text": "Miner 4096 blocs de pierre",
+      "counter": "stone",
+      "target": 4096,
+      "xp": 6750
+    },
+    {
+      "id": "w_ore_coal_128",
+      "text": "Miner 128 minerais de charbon",
+      "counter": "ore_coal",
+      "target": 128,
+      "xp": 2100
+    },
+    {
+      "id": "w_ore_coal_192",
+      "text": "Miner 192 minerais de charbon",
+      "counter": "ore_coal",
+      "target": 192,
+      "xp": 3175
+    },
+    {
+      "id": "w_ore_coal_256",
+      "text": "Miner 256 minerais de charbon",
+      "counter": "ore_coal",
+      "target": 256,
+      "xp": 4225
+    },
+    {
+      "id": "w_ore_copper_128",
+      "text": "Miner 128 minerais de cuivre",
+      "counter": "ore_copper",
+      "target": 128,
+      "xp": 2100
+    },
+    {
+      "id": "w_ore_copper_192",
+      "text": "Miner 192 minerais de cuivre",
+      "counter": "ore_copper",
+      "target": 192,
+      "xp": 3175
+    },
+    {
+      "id": "w_ore_copper_256",
+      "text": "Miner 256 minerais de cuivre",
+      "counter": "ore_copper",
+      "target": 256,
+      "xp": 4225
+    },
+    {
+      "id": "w_ore_iron_64",
+      "text": "Miner 64 minerais de fer",
+      "counter": "ore_iron",
+      "target": 64,
+      "xp": 2100
+    },
+    {
+      "id": "w_ore_iron_96",
+      "text": "Miner 96 minerais de fer",
+      "counter": "ore_iron",
+      "target": 96,
+      "xp": 3175
+    },
+    {
+      "id": "w_ore_iron_128",
+      "text": "Miner 128 minerais de fer",
+      "counter": "ore_iron",
+      "target": 128,
+      "xp": 4225
+    },
+    {
+      "id": "w_ore_gold_24",
+      "text": "Miner 24 minerais d'or",
+      "counter": "ore_gold",
+      "target": 24,
+      "xp": 1325
+    },
+    {
+      "id": "w_ore_gold_32",
+      "text": "Miner 32 minerais d'or",
+      "counter": "ore_gold",
+      "target": 32,
+      "xp": 1750
+    },
+    {
+      "id": "w_ore_gold_48",
+      "text": "Miner 48 minerais d'or",
+      "counter": "ore_gold",
+      "target": 48,
+      "xp": 2650
+    },
+    {
+      "id": "w_ore_redstone_48",
+      "text": "Miner 48 minerais de redstone",
+      "counter": "ore_redstone",
+      "target": 48,
+      "xp": 1575
+    },
+    {
+      "id": "w_ore_redstone_64",
+      "text": "Miner 64 minerais de redstone",
+      "counter": "ore_redstone",
+      "target": 64,
+      "xp": 2100
+    },
+    {
+      "id": "w_ore_redstone_96",
+      "text": "Miner 96 minerais de redstone",
+      "counter": "ore_redstone",
+      "target": 96,
+      "xp": 3175
+    },
+    {
+      "id": "w_ore_lapis_32",
+      "text": "Miner 32 minerais de lapis",
+      "counter": "ore_lapis",
+      "target": 32,
+      "xp": 1225
+    },
+    {
+      "id": "w_ore_lapis_48",
+      "text": "Miner 48 minerais de lapis",
+      "counter": "ore_lapis",
+      "target": 48,
+      "xp": 1850
+    },
+    {
+      "id": "w_ore_lapis_64",
+      "text": "Miner 64 minerais de lapis",
+      "counter": "ore_lapis",
+      "target": 64,
+      "xp": 2475
+    },
+    {
+      "id": "w_ore_diamond_6",
+      "text": "Miner 6 minerais de diamant",
+      "counter": "ore_diamond",
+      "target": 6,
+      "xp": 1000
+    },
+    {
+      "id": "w_ore_diamond_8",
+      "text": "Miner 8 minerais de diamant",
+      "counter": "ore_diamond",
+      "target": 8,
+      "xp": 1325
+    },
+    {
+      "id": "w_ore_diamond_12",
+      "text": "Miner 12 minerais de diamant",
+      "counter": "ore_diamond",
+      "target": 12,
+      "xp": 1975
+    },
+    {
+      "id": "w_ore_diamond_16",
+      "text": "Miner 16 minerais de diamant",
+      "counter": "ore_diamond",
+      "target": 16,
+      "xp": 2650
+    },
+    {
+      "id": "w_ore_emerald_4",
+      "text": "Miner 4 minerais d'émeraude",
+      "counter": "ore_emerald",
+      "target": 4,
+      "xp": 650
+    },
+    {
+      "id": "w_ore_emerald_6",
+      "text": "Miner 6 minerais d'émeraude",
+      "counter": "ore_emerald",
+      "target": 6,
+      "xp": 1000
+    },
+    {
+      "id": "w_wild_wins_60",
+      "text": "Battre 60 Pokémon sauvages",
+      "counter": "wild_wins",
+      "target": 60,
+      "xp": 2175
+    },
+    {
+      "id": "w_wild_wins_80",
+      "text": "Battre 80 Pokémon sauvages",
+      "counter": "wild_wins",
+      "target": 80,
+      "xp": 2900
+    },
+    {
+      "id": "w_wild_wins_100",
+      "text": "Battre 100 Pokémon sauvages",
+      "counter": "wild_wins",
+      "target": 100,
+      "xp": 3625
+    },
+    {
+      "id": "w_wild_wins_120",
+      "text": "Battre 120 Pokémon sauvages",
+      "counter": "wild_wins",
+      "target": 120,
+      "xp": 4350
+    },
+    {
+      "id": "w_wild_wins_150",
+      "text": "Battre 150 Pokémon sauvages",
+      "counter": "wild_wins",
+      "target": 150,
+      "xp": 5450
+    },
+    {
+      "id": "w_wild_wins_200",
+      "text": "Battre 200 Pokémon sauvages",
+      "counter": "wild_wins",
+      "target": 200,
+      "xp": 7250
+    },
+    {
+      "id": "w_wild_wins_250",
+      "text": "Battre 250 Pokémon sauvages",
+      "counter": "wild_wins",
+      "target": 250,
+      "xp": 9075
+    },
+    {
+      "id": "w_wild_wins_300",
+      "text": "Battre 300 Pokémon sauvages",
+      "counter": "wild_wins",
+      "target": 300,
+      "xp": 10900
+    },
+    {
+      "id": "w_trainer_wins_5",
+      "text": "Gagner 5 combats contre des dresseurs",
+      "counter": "trainer_wins",
+      "target": 5,
+      "xp": 2475
+    },
+    {
+      "id": "w_trainer_wins_8",
+      "text": "Gagner 8 combats contre des dresseurs",
+      "counter": "trainer_wins",
+      "target": 8,
+      "xp": 3950
+    },
+    {
+      "id": "w_trainer_wins_10",
+      "text": "Gagner 10 combats contre des dresseurs",
+      "counter": "trainer_wins",
+      "target": 10,
+      "xp": 4950
+    },
+    {
+      "id": "w_trainer_wins_15",
+      "text": "Gagner 15 combats contre des dresseurs",
+      "counter": "trainer_wins",
+      "target": 15,
+      "xp": 7425
+    },
+    {
+      "id": "w_captures_25",
+      "text": "Capturer 25 Pokémon",
+      "counter": "captures",
+      "target": 25,
+      "xp": 1550
+    },
+    {
+      "id": "w_captures_30",
+      "text": "Capturer 30 Pokémon",
+      "counter": "captures",
+      "target": 30,
+      "xp": 1850
+    },
+    {
+      "id": "w_captures_40",
+      "text": "Capturer 40 Pokémon",
+      "counter": "captures",
+      "target": 40,
+      "xp": 2475
+    },
+    {
+      "id": "w_captures_50",
+      "text": "Capturer 50 Pokémon",
+      "counter": "captures",
+      "target": 50,
+      "xp": 3075
+    },
+    {
+      "id": "w_captures_60",
+      "text": "Capturer 60 Pokémon",
+      "counter": "captures",
+      "target": 60,
+      "xp": 3700
+    },
+    {
+      "id": "w_captures_80",
+      "text": "Capturer 80 Pokémon",
+      "counter": "captures",
+      "target": 80,
+      "xp": 4925
+    },
+    {
+      "id": "w_captures_100",
+      "text": "Capturer 100 Pokémon",
+      "counter": "captures",
+      "target": 100,
+      "xp": 6150
+    },
+    {
+      "id": "w_captures_120",
+      "text": "Capturer 120 Pokémon",
+      "counter": "captures",
+      "target": 120,
+      "xp": 7400
+    },
+    {
+      "id": "w_shiny_captures_1",
+      "text": "Capturer 1 Pokémon chromatique",
+      "counter": "shiny_captures",
+      "target": 1,
+      "xp": 1650
+    },
+    {
+      "id": "w_shiny_captures_2",
+      "text": "Capturer 2 Pokémon chromatiques",
+      "counter": "shiny_captures",
+      "target": 2,
+      "xp": 3300
+    },
+    {
+      "id": "w_fish_50",
+      "text": "Pêcher 50 fois",
+      "counter": "fish",
+      "target": 50,
+      "xp": 1925
+    },
+    {
+      "id": "w_fish_75",
+      "text": "Pêcher 75 fois",
+      "counter": "fish",
+      "target": 75,
+      "xp": 2900
+    },
+    {
+      "id": "w_fish_100",
+      "text": "Pêcher 100 fois",
+      "counter": "fish",
+      "target": 100,
+      "xp": 3850
+    },
+    {
+      "id": "w_fish_150",
+      "text": "Pêcher 150 fois",
+      "counter": "fish",
+      "target": 150,
+      "xp": 5775
+    },
+    {
+      "id": "w_fish_200",
+      "text": "Pêcher 200 fois",
+      "counter": "fish",
+      "target": 200,
+      "xp": 7700
+    },
+    {
+      "id": "w_fish_pokemon_15",
+      "text": "Pêcher 15 Pokémon",
+      "counter": "fish_pokemon",
+      "target": 15,
+      "xp": 1325
+    },
+    {
+      "id": "w_fish_pokemon_20",
+      "text": "Pêcher 20 Pokémon",
+      "counter": "fish_pokemon",
+      "target": 20,
+      "xp": 1750
+    },
+    {
+      "id": "w_fish_pokemon_30",
+      "text": "Pêcher 30 Pokémon",
+      "counter": "fish_pokemon",
+      "target": 30,
+      "xp": 2650
+    },
+    {
+      "id": "w_fish_pokemon_40",
+      "text": "Pêcher 40 Pokémon",
+      "counter": "fish_pokemon",
+      "target": 40,
+      "xp": 3525
+    },
+    {
+      "id": "w_evolve_5",
+      "text": "Faire évoluer 5 Pokémon",
+      "counter": "evolve",
+      "target": 5,
+      "xp": 825
+    },
+    {
+      "id": "w_evolve_8",
+      "text": "Faire évoluer 8 Pokémon",
+      "counter": "evolve",
+      "target": 8,
+      "xp": 1325
+    },
+    {
+      "id": "w_evolve_10",
+      "text": "Faire évoluer 10 Pokémon",
+      "counter": "evolve",
+      "target": 10,
+      "xp": 1650
+    },
+    {
+      "id": "w_evolve_15",
+      "text": "Faire évoluer 15 Pokémon",
+      "counter": "evolve",
+      "target": 15,
+      "xp": 2475
+    },
+    {
+      "id": "w_lucky_5",
+      "text": "Ouvrir 5 Lucky Blocks",
+      "counter": "lucky",
+      "target": 5,
+      "xp": 650
+    },
+    {
+      "id": "w_lucky_8",
+      "text": "Ouvrir 8 Lucky Blocks",
+      "counter": "lucky",
+      "target": 8,
+      "xp": 1050
+    },
+    {
+      "id": "w_lucky_10",
+      "text": "Ouvrir 10 Lucky Blocks",
+      "counter": "lucky",
+      "target": 10,
+      "xp": 1325
+    },
+    {
+      "id": "w_lucky_15",
+      "text": "Ouvrir 15 Lucky Blocks",
+      "counter": "lucky",
+      "target": 15,
+      "xp": 1975
+    },
+    {
+      "id": "w_biomes_4",
+      "text": "Découvrir 4 nouveaux biomes",
+      "counter": "biomes",
+      "target": 4,
+      "xp": 650
+    },
+    {
+      "id": "w_biomes_5",
+      "text": "Découvrir 5 nouveaux biomes",
+      "counter": "biomes",
+      "target": 5,
+      "xp": 825
+    },
+    {
+      "id": "w_biomes_6",
+      "text": "Découvrir 6 nouveaux biomes",
+      "counter": "biomes",
+      "target": 6,
+      "xp": 1000
+    },
+    {
+      "id": "w_biomes_8",
+      "text": "Découvrir 8 nouveaux biomes",
+      "counter": "biomes",
+      "target": 8,
+      "xp": 1325
+    },
+    {
+      "id": "w_species_8",
+      "text": "Ajouter 8 nouvelles espèces au Pokédex",
+      "counter": "species",
+      "target": 8,
+      "xp": 1050
+    },
+    {
+      "id": "w_species_10",
+      "text": "Ajouter 10 nouvelles espèces au Pokédex",
+      "counter": "species",
+      "target": 10,
+      "xp": 1325
+    },
+    {
+      "id": "w_species_15",
+      "text": "Ajouter 15 nouvelles espèces au Pokédex",
+      "counter": "species",
+      "target": 15,
+      "xp": 1975
+    },
+    {
+      "id": "w_species_20",
+      "text": "Ajouter 20 nouvelles espèces au Pokédex",
+      "counter": "species",
+      "target": 20,
+      "xp": 2650
+    },
+    {
+      "id": "w_species_25",
+      "text": "Ajouter 25 nouvelles espèces au Pokédex",
+      "counter": "species",
+      "target": 25,
+      "xp": 3300
+    },
+    {
+      "id": "w_capture_normal_12",
+      "text": "Capturer 12 Pokémon de type Normal",
+      "counter": "capture_normal",
+      "target": 12,
+      "xp": 1200
+    },
+    {
+      "id": "w_capture_normal_15",
+      "text": "Capturer 15 Pokémon de type Normal",
+      "counter": "capture_normal",
+      "target": 15,
+      "xp": 1475
+    },
+    {
+      "id": "w_capture_normal_20",
+      "text": "Capturer 20 Pokémon de type Normal",
+      "counter": "capture_normal",
+      "target": 20,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_normal_25",
+      "text": "Capturer 25 Pokémon de type Normal",
+      "counter": "capture_normal",
+      "target": 25,
+      "xp": 2475
+    },
+    {
+      "id": "w_capture_normal_30",
+      "text": "Capturer 30 Pokémon de type Normal",
+      "counter": "capture_normal",
+      "target": 30,
+      "xp": 2975
+    },
+    {
+      "id": "w_wild_normal_20",
+      "text": "Battre 20 Pokémon sauvages de type Normal",
+      "counter": "wild_normal",
+      "target": 20,
+      "xp": 1000
+    },
+    {
+      "id": "w_wild_normal_30",
+      "text": "Battre 30 Pokémon sauvages de type Normal",
+      "counter": "wild_normal",
+      "target": 30,
+      "xp": 1475
+    },
+    {
+      "id": "w_wild_normal_40",
+      "text": "Battre 40 Pokémon sauvages de type Normal",
+      "counter": "wild_normal",
+      "target": 40,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_fire_12",
+      "text": "Capturer 12 Pokémon de type Feu",
+      "counter": "capture_fire",
+      "target": 12,
+      "xp": 1200
+    },
+    {
+      "id": "w_capture_fire_15",
+      "text": "Capturer 15 Pokémon de type Feu",
+      "counter": "capture_fire",
+      "target": 15,
+      "xp": 1475
+    },
+    {
+      "id": "w_capture_fire_20",
+      "text": "Capturer 20 Pokémon de type Feu",
+      "counter": "capture_fire",
+      "target": 20,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_fire_25",
+      "text": "Capturer 25 Pokémon de type Feu",
+      "counter": "capture_fire",
+      "target": 25,
+      "xp": 2475
+    },
+    {
+      "id": "w_capture_fire_30",
+      "text": "Capturer 30 Pokémon de type Feu",
+      "counter": "capture_fire",
+      "target": 30,
+      "xp": 2975
+    },
+    {
+      "id": "w_wild_fire_20",
+      "text": "Battre 20 Pokémon sauvages de type Feu",
+      "counter": "wild_fire",
+      "target": 20,
+      "xp": 1000
+    },
+    {
+      "id": "w_wild_fire_30",
+      "text": "Battre 30 Pokémon sauvages de type Feu",
+      "counter": "wild_fire",
+      "target": 30,
+      "xp": 1475
+    },
+    {
+      "id": "w_wild_fire_40",
+      "text": "Battre 40 Pokémon sauvages de type Feu",
+      "counter": "wild_fire",
+      "target": 40,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_water_12",
+      "text": "Capturer 12 Pokémon de type Eau",
+      "counter": "capture_water",
+      "target": 12,
+      "xp": 1200
+    },
+    {
+      "id": "w_capture_water_15",
+      "text": "Capturer 15 Pokémon de type Eau",
+      "counter": "capture_water",
+      "target": 15,
+      "xp": 1475
+    },
+    {
+      "id": "w_capture_water_20",
+      "text": "Capturer 20 Pokémon de type Eau",
+      "counter": "capture_water",
+      "target": 20,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_water_25",
+      "text": "Capturer 25 Pokémon de type Eau",
+      "counter": "capture_water",
+      "target": 25,
+      "xp": 2475
+    },
+    {
+      "id": "w_capture_water_30",
+      "text": "Capturer 30 Pokémon de type Eau",
+      "counter": "capture_water",
+      "target": 30,
+      "xp": 2975
+    },
+    {
+      "id": "w_wild_water_20",
+      "text": "Battre 20 Pokémon sauvages de type Eau",
+      "counter": "wild_water",
+      "target": 20,
+      "xp": 1000
+    },
+    {
+      "id": "w_wild_water_30",
+      "text": "Battre 30 Pokémon sauvages de type Eau",
+      "counter": "wild_water",
+      "target": 30,
+      "xp": 1475
+    },
+    {
+      "id": "w_wild_water_40",
+      "text": "Battre 40 Pokémon sauvages de type Eau",
+      "counter": "wild_water",
+      "target": 40,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_grass_12",
+      "text": "Capturer 12 Pokémon de type Plante",
+      "counter": "capture_grass",
+      "target": 12,
+      "xp": 1200
+    },
+    {
+      "id": "w_capture_grass_15",
+      "text": "Capturer 15 Pokémon de type Plante",
+      "counter": "capture_grass",
+      "target": 15,
+      "xp": 1475
+    },
+    {
+      "id": "w_capture_grass_20",
+      "text": "Capturer 20 Pokémon de type Plante",
+      "counter": "capture_grass",
+      "target": 20,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_grass_25",
+      "text": "Capturer 25 Pokémon de type Plante",
+      "counter": "capture_grass",
+      "target": 25,
+      "xp": 2475
+    },
+    {
+      "id": "w_capture_grass_30",
+      "text": "Capturer 30 Pokémon de type Plante",
+      "counter": "capture_grass",
+      "target": 30,
+      "xp": 2975
+    },
+    {
+      "id": "w_wild_grass_20",
+      "text": "Battre 20 Pokémon sauvages de type Plante",
+      "counter": "wild_grass",
+      "target": 20,
+      "xp": 1000
+    },
+    {
+      "id": "w_wild_grass_30",
+      "text": "Battre 30 Pokémon sauvages de type Plante",
+      "counter": "wild_grass",
+      "target": 30,
+      "xp": 1475
+    },
+    {
+      "id": "w_wild_grass_40",
+      "text": "Battre 40 Pokémon sauvages de type Plante",
+      "counter": "wild_grass",
+      "target": 40,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_electric_12",
+      "text": "Capturer 12 Pokémon de type Électrik",
+      "counter": "capture_electric",
+      "target": 12,
+      "xp": 1200
+    },
+    {
+      "id": "w_capture_electric_15",
+      "text": "Capturer 15 Pokémon de type Électrik",
+      "counter": "capture_electric",
+      "target": 15,
+      "xp": 1475
+    },
+    {
+      "id": "w_capture_electric_20",
+      "text": "Capturer 20 Pokémon de type Électrik",
+      "counter": "capture_electric",
+      "target": 20,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_electric_25",
+      "text": "Capturer 25 Pokémon de type Électrik",
+      "counter": "capture_electric",
+      "target": 25,
+      "xp": 2475
+    },
+    {
+      "id": "w_capture_electric_30",
+      "text": "Capturer 30 Pokémon de type Électrik",
+      "counter": "capture_electric",
+      "target": 30,
+      "xp": 2975
+    },
+    {
+      "id": "w_wild_electric_20",
+      "text": "Battre 20 Pokémon sauvages de type Électrik",
+      "counter": "wild_electric",
+      "target": 20,
+      "xp": 1000
+    },
+    {
+      "id": "w_wild_electric_30",
+      "text": "Battre 30 Pokémon sauvages de type Électrik",
+      "counter": "wild_electric",
+      "target": 30,
+      "xp": 1475
+    },
+    {
+      "id": "w_wild_electric_40",
+      "text": "Battre 40 Pokémon sauvages de type Électrik",
+      "counter": "wild_electric",
+      "target": 40,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_ice_12",
+      "text": "Capturer 12 Pokémon de type Glace",
+      "counter": "capture_ice",
+      "target": 12,
+      "xp": 1200
+    },
+    {
+      "id": "w_capture_ice_15",
+      "text": "Capturer 15 Pokémon de type Glace",
+      "counter": "capture_ice",
+      "target": 15,
+      "xp": 1475
+    },
+    {
+      "id": "w_capture_ice_20",
+      "text": "Capturer 20 Pokémon de type Glace",
+      "counter": "capture_ice",
+      "target": 20,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_ice_25",
+      "text": "Capturer 25 Pokémon de type Glace",
+      "counter": "capture_ice",
+      "target": 25,
+      "xp": 2475
+    },
+    {
+      "id": "w_capture_ice_30",
+      "text": "Capturer 30 Pokémon de type Glace",
+      "counter": "capture_ice",
+      "target": 30,
+      "xp": 2975
+    },
+    {
+      "id": "w_wild_ice_20",
+      "text": "Battre 20 Pokémon sauvages de type Glace",
+      "counter": "wild_ice",
+      "target": 20,
+      "xp": 1000
+    },
+    {
+      "id": "w_wild_ice_30",
+      "text": "Battre 30 Pokémon sauvages de type Glace",
+      "counter": "wild_ice",
+      "target": 30,
+      "xp": 1475
+    },
+    {
+      "id": "w_wild_ice_40",
+      "text": "Battre 40 Pokémon sauvages de type Glace",
+      "counter": "wild_ice",
+      "target": 40,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_fighting_12",
+      "text": "Capturer 12 Pokémon de type Combat",
+      "counter": "capture_fighting",
+      "target": 12,
+      "xp": 1200
+    },
+    {
+      "id": "w_capture_fighting_15",
+      "text": "Capturer 15 Pokémon de type Combat",
+      "counter": "capture_fighting",
+      "target": 15,
+      "xp": 1475
+    },
+    {
+      "id": "w_capture_fighting_20",
+      "text": "Capturer 20 Pokémon de type Combat",
+      "counter": "capture_fighting",
+      "target": 20,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_fighting_25",
+      "text": "Capturer 25 Pokémon de type Combat",
+      "counter": "capture_fighting",
+      "target": 25,
+      "xp": 2475
+    },
+    {
+      "id": "w_capture_fighting_30",
+      "text": "Capturer 30 Pokémon de type Combat",
+      "counter": "capture_fighting",
+      "target": 30,
+      "xp": 2975
+    },
+    {
+      "id": "w_wild_fighting_20",
+      "text": "Battre 20 Pokémon sauvages de type Combat",
+      "counter": "wild_fighting",
+      "target": 20,
+      "xp": 1000
+    },
+    {
+      "id": "w_wild_fighting_30",
+      "text": "Battre 30 Pokémon sauvages de type Combat",
+      "counter": "wild_fighting",
+      "target": 30,
+      "xp": 1475
+    },
+    {
+      "id": "w_wild_fighting_40",
+      "text": "Battre 40 Pokémon sauvages de type Combat",
+      "counter": "wild_fighting",
+      "target": 40,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_poison_12",
+      "text": "Capturer 12 Pokémon de type Poison",
+      "counter": "capture_poison",
+      "target": 12,
+      "xp": 1200
+    },
+    {
+      "id": "w_capture_poison_15",
+      "text": "Capturer 15 Pokémon de type Poison",
+      "counter": "capture_poison",
+      "target": 15,
+      "xp": 1475
+    },
+    {
+      "id": "w_capture_poison_20",
+      "text": "Capturer 20 Pokémon de type Poison",
+      "counter": "capture_poison",
+      "target": 20,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_poison_25",
+      "text": "Capturer 25 Pokémon de type Poison",
+      "counter": "capture_poison",
+      "target": 25,
+      "xp": 2475
+    },
+    {
+      "id": "w_capture_poison_30",
+      "text": "Capturer 30 Pokémon de type Poison",
+      "counter": "capture_poison",
+      "target": 30,
+      "xp": 2975
+    },
+    {
+      "id": "w_wild_poison_20",
+      "text": "Battre 20 Pokémon sauvages de type Poison",
+      "counter": "wild_poison",
+      "target": 20,
+      "xp": 1000
+    },
+    {
+      "id": "w_wild_poison_30",
+      "text": "Battre 30 Pokémon sauvages de type Poison",
+      "counter": "wild_poison",
+      "target": 30,
+      "xp": 1475
+    },
+    {
+      "id": "w_wild_poison_40",
+      "text": "Battre 40 Pokémon sauvages de type Poison",
+      "counter": "wild_poison",
+      "target": 40,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_ground_12",
+      "text": "Capturer 12 Pokémon de type Sol",
+      "counter": "capture_ground",
+      "target": 12,
+      "xp": 1200
+    },
+    {
+      "id": "w_capture_ground_15",
+      "text": "Capturer 15 Pokémon de type Sol",
+      "counter": "capture_ground",
+      "target": 15,
+      "xp": 1475
+    },
+    {
+      "id": "w_capture_ground_20",
+      "text": "Capturer 20 Pokémon de type Sol",
+      "counter": "capture_ground",
+      "target": 20,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_ground_25",
+      "text": "Capturer 25 Pokémon de type Sol",
+      "counter": "capture_ground",
+      "target": 25,
+      "xp": 2475
+    },
+    {
+      "id": "w_capture_ground_30",
+      "text": "Capturer 30 Pokémon de type Sol",
+      "counter": "capture_ground",
+      "target": 30,
+      "xp": 2975
+    },
+    {
+      "id": "w_wild_ground_20",
+      "text": "Battre 20 Pokémon sauvages de type Sol",
+      "counter": "wild_ground",
+      "target": 20,
+      "xp": 1000
+    },
+    {
+      "id": "w_wild_ground_30",
+      "text": "Battre 30 Pokémon sauvages de type Sol",
+      "counter": "wild_ground",
+      "target": 30,
+      "xp": 1475
+    },
+    {
+      "id": "w_wild_ground_40",
+      "text": "Battre 40 Pokémon sauvages de type Sol",
+      "counter": "wild_ground",
+      "target": 40,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_flying_12",
+      "text": "Capturer 12 Pokémon de type Vol",
+      "counter": "capture_flying",
+      "target": 12,
+      "xp": 1200
+    },
+    {
+      "id": "w_capture_flying_15",
+      "text": "Capturer 15 Pokémon de type Vol",
+      "counter": "capture_flying",
+      "target": 15,
+      "xp": 1475
+    },
+    {
+      "id": "w_capture_flying_20",
+      "text": "Capturer 20 Pokémon de type Vol",
+      "counter": "capture_flying",
+      "target": 20,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_flying_25",
+      "text": "Capturer 25 Pokémon de type Vol",
+      "counter": "capture_flying",
+      "target": 25,
+      "xp": 2475
+    },
+    {
+      "id": "w_capture_flying_30",
+      "text": "Capturer 30 Pokémon de type Vol",
+      "counter": "capture_flying",
+      "target": 30,
+      "xp": 2975
+    },
+    {
+      "id": "w_wild_flying_20",
+      "text": "Battre 20 Pokémon sauvages de type Vol",
+      "counter": "wild_flying",
+      "target": 20,
+      "xp": 1000
+    },
+    {
+      "id": "w_wild_flying_30",
+      "text": "Battre 30 Pokémon sauvages de type Vol",
+      "counter": "wild_flying",
+      "target": 30,
+      "xp": 1475
+    },
+    {
+      "id": "w_wild_flying_40",
+      "text": "Battre 40 Pokémon sauvages de type Vol",
+      "counter": "wild_flying",
+      "target": 40,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_psychic_12",
+      "text": "Capturer 12 Pokémon de type Psy",
+      "counter": "capture_psychic",
+      "target": 12,
+      "xp": 1200
+    },
+    {
+      "id": "w_capture_psychic_15",
+      "text": "Capturer 15 Pokémon de type Psy",
+      "counter": "capture_psychic",
+      "target": 15,
+      "xp": 1475
+    },
+    {
+      "id": "w_capture_psychic_20",
+      "text": "Capturer 20 Pokémon de type Psy",
+      "counter": "capture_psychic",
+      "target": 20,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_psychic_25",
+      "text": "Capturer 25 Pokémon de type Psy",
+      "counter": "capture_psychic",
+      "target": 25,
+      "xp": 2475
+    },
+    {
+      "id": "w_capture_psychic_30",
+      "text": "Capturer 30 Pokémon de type Psy",
+      "counter": "capture_psychic",
+      "target": 30,
+      "xp": 2975
+    },
+    {
+      "id": "w_wild_psychic_20",
+      "text": "Battre 20 Pokémon sauvages de type Psy",
+      "counter": "wild_psychic",
+      "target": 20,
+      "xp": 1000
+    },
+    {
+      "id": "w_wild_psychic_30",
+      "text": "Battre 30 Pokémon sauvages de type Psy",
+      "counter": "wild_psychic",
+      "target": 30,
+      "xp": 1475
+    },
+    {
+      "id": "w_wild_psychic_40",
+      "text": "Battre 40 Pokémon sauvages de type Psy",
+      "counter": "wild_psychic",
+      "target": 40,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_bug_12",
+      "text": "Capturer 12 Pokémon de type Insecte",
+      "counter": "capture_bug",
+      "target": 12,
+      "xp": 1200
+    },
+    {
+      "id": "w_capture_bug_15",
+      "text": "Capturer 15 Pokémon de type Insecte",
+      "counter": "capture_bug",
+      "target": 15,
+      "xp": 1475
+    },
+    {
+      "id": "w_capture_bug_20",
+      "text": "Capturer 20 Pokémon de type Insecte",
+      "counter": "capture_bug",
+      "target": 20,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_bug_25",
+      "text": "Capturer 25 Pokémon de type Insecte",
+      "counter": "capture_bug",
+      "target": 25,
+      "xp": 2475
+    },
+    {
+      "id": "w_capture_bug_30",
+      "text": "Capturer 30 Pokémon de type Insecte",
+      "counter": "capture_bug",
+      "target": 30,
+      "xp": 2975
+    },
+    {
+      "id": "w_wild_bug_20",
+      "text": "Battre 20 Pokémon sauvages de type Insecte",
+      "counter": "wild_bug",
+      "target": 20,
+      "xp": 1000
+    },
+    {
+      "id": "w_wild_bug_30",
+      "text": "Battre 30 Pokémon sauvages de type Insecte",
+      "counter": "wild_bug",
+      "target": 30,
+      "xp": 1475
+    },
+    {
+      "id": "w_wild_bug_40",
+      "text": "Battre 40 Pokémon sauvages de type Insecte",
+      "counter": "wild_bug",
+      "target": 40,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_rock_12",
+      "text": "Capturer 12 Pokémon de type Roche",
+      "counter": "capture_rock",
+      "target": 12,
+      "xp": 1200
+    },
+    {
+      "id": "w_capture_rock_15",
+      "text": "Capturer 15 Pokémon de type Roche",
+      "counter": "capture_rock",
+      "target": 15,
+      "xp": 1475
+    },
+    {
+      "id": "w_capture_rock_20",
+      "text": "Capturer 20 Pokémon de type Roche",
+      "counter": "capture_rock",
+      "target": 20,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_rock_25",
+      "text": "Capturer 25 Pokémon de type Roche",
+      "counter": "capture_rock",
+      "target": 25,
+      "xp": 2475
+    },
+    {
+      "id": "w_capture_rock_30",
+      "text": "Capturer 30 Pokémon de type Roche",
+      "counter": "capture_rock",
+      "target": 30,
+      "xp": 2975
+    },
+    {
+      "id": "w_wild_rock_20",
+      "text": "Battre 20 Pokémon sauvages de type Roche",
+      "counter": "wild_rock",
+      "target": 20,
+      "xp": 1000
+    },
+    {
+      "id": "w_wild_rock_30",
+      "text": "Battre 30 Pokémon sauvages de type Roche",
+      "counter": "wild_rock",
+      "target": 30,
+      "xp": 1475
+    },
+    {
+      "id": "w_wild_rock_40",
+      "text": "Battre 40 Pokémon sauvages de type Roche",
+      "counter": "wild_rock",
+      "target": 40,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_ghost_12",
+      "text": "Capturer 12 Pokémon de type Spectre",
+      "counter": "capture_ghost",
+      "target": 12,
+      "xp": 1200
+    },
+    {
+      "id": "w_capture_ghost_15",
+      "text": "Capturer 15 Pokémon de type Spectre",
+      "counter": "capture_ghost",
+      "target": 15,
+      "xp": 1475
+    },
+    {
+      "id": "w_capture_ghost_20",
+      "text": "Capturer 20 Pokémon de type Spectre",
+      "counter": "capture_ghost",
+      "target": 20,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_ghost_25",
+      "text": "Capturer 25 Pokémon de type Spectre",
+      "counter": "capture_ghost",
+      "target": 25,
+      "xp": 2475
+    },
+    {
+      "id": "w_capture_ghost_30",
+      "text": "Capturer 30 Pokémon de type Spectre",
+      "counter": "capture_ghost",
+      "target": 30,
+      "xp": 2975
+    },
+    {
+      "id": "w_wild_ghost_20",
+      "text": "Battre 20 Pokémon sauvages de type Spectre",
+      "counter": "wild_ghost",
+      "target": 20,
+      "xp": 1000
+    },
+    {
+      "id": "w_wild_ghost_30",
+      "text": "Battre 30 Pokémon sauvages de type Spectre",
+      "counter": "wild_ghost",
+      "target": 30,
+      "xp": 1475
+    },
+    {
+      "id": "w_wild_ghost_40",
+      "text": "Battre 40 Pokémon sauvages de type Spectre",
+      "counter": "wild_ghost",
+      "target": 40,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_dragon_12",
+      "text": "Capturer 12 Pokémon de type Dragon",
+      "counter": "capture_dragon",
+      "target": 12,
+      "xp": 1200
+    },
+    {
+      "id": "w_capture_dragon_15",
+      "text": "Capturer 15 Pokémon de type Dragon",
+      "counter": "capture_dragon",
+      "target": 15,
+      "xp": 1475
+    },
+    {
+      "id": "w_capture_dragon_20",
+      "text": "Capturer 20 Pokémon de type Dragon",
+      "counter": "capture_dragon",
+      "target": 20,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_dragon_25",
+      "text": "Capturer 25 Pokémon de type Dragon",
+      "counter": "capture_dragon",
+      "target": 25,
+      "xp": 2475
+    },
+    {
+      "id": "w_capture_dragon_30",
+      "text": "Capturer 30 Pokémon de type Dragon",
+      "counter": "capture_dragon",
+      "target": 30,
+      "xp": 2975
+    },
+    {
+      "id": "w_wild_dragon_20",
+      "text": "Battre 20 Pokémon sauvages de type Dragon",
+      "counter": "wild_dragon",
+      "target": 20,
+      "xp": 1000
+    },
+    {
+      "id": "w_wild_dragon_30",
+      "text": "Battre 30 Pokémon sauvages de type Dragon",
+      "counter": "wild_dragon",
+      "target": 30,
+      "xp": 1475
+    },
+    {
+      "id": "w_wild_dragon_40",
+      "text": "Battre 40 Pokémon sauvages de type Dragon",
+      "counter": "wild_dragon",
+      "target": 40,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_dark_12",
+      "text": "Capturer 12 Pokémon de type Ténèbres",
+      "counter": "capture_dark",
+      "target": 12,
+      "xp": 1200
+    },
+    {
+      "id": "w_capture_dark_15",
+      "text": "Capturer 15 Pokémon de type Ténèbres",
+      "counter": "capture_dark",
+      "target": 15,
+      "xp": 1475
+    },
+    {
+      "id": "w_capture_dark_20",
+      "text": "Capturer 20 Pokémon de type Ténèbres",
+      "counter": "capture_dark",
+      "target": 20,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_dark_25",
+      "text": "Capturer 25 Pokémon de type Ténèbres",
+      "counter": "capture_dark",
+      "target": 25,
+      "xp": 2475
+    },
+    {
+      "id": "w_capture_dark_30",
+      "text": "Capturer 30 Pokémon de type Ténèbres",
+      "counter": "capture_dark",
+      "target": 30,
+      "xp": 2975
+    },
+    {
+      "id": "w_wild_dark_20",
+      "text": "Battre 20 Pokémon sauvages de type Ténèbres",
+      "counter": "wild_dark",
+      "target": 20,
+      "xp": 1000
+    },
+    {
+      "id": "w_wild_dark_30",
+      "text": "Battre 30 Pokémon sauvages de type Ténèbres",
+      "counter": "wild_dark",
+      "target": 30,
+      "xp": 1475
+    },
+    {
+      "id": "w_wild_dark_40",
+      "text": "Battre 40 Pokémon sauvages de type Ténèbres",
+      "counter": "wild_dark",
+      "target": 40,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_steel_12",
+      "text": "Capturer 12 Pokémon de type Acier",
+      "counter": "capture_steel",
+      "target": 12,
+      "xp": 1200
+    },
+    {
+      "id": "w_capture_steel_15",
+      "text": "Capturer 15 Pokémon de type Acier",
+      "counter": "capture_steel",
+      "target": 15,
+      "xp": 1475
+    },
+    {
+      "id": "w_capture_steel_20",
+      "text": "Capturer 20 Pokémon de type Acier",
+      "counter": "capture_steel",
+      "target": 20,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_steel_25",
+      "text": "Capturer 25 Pokémon de type Acier",
+      "counter": "capture_steel",
+      "target": 25,
+      "xp": 2475
+    },
+    {
+      "id": "w_capture_steel_30",
+      "text": "Capturer 30 Pokémon de type Acier",
+      "counter": "capture_steel",
+      "target": 30,
+      "xp": 2975
+    },
+    {
+      "id": "w_wild_steel_20",
+      "text": "Battre 20 Pokémon sauvages de type Acier",
+      "counter": "wild_steel",
+      "target": 20,
+      "xp": 1000
+    },
+    {
+      "id": "w_wild_steel_30",
+      "text": "Battre 30 Pokémon sauvages de type Acier",
+      "counter": "wild_steel",
+      "target": 30,
+      "xp": 1475
+    },
+    {
+      "id": "w_wild_steel_40",
+      "text": "Battre 40 Pokémon sauvages de type Acier",
+      "counter": "wild_steel",
+      "target": 40,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_fairy_12",
+      "text": "Capturer 12 Pokémon de type Fée",
+      "counter": "capture_fairy",
+      "target": 12,
+      "xp": 1200
+    },
+    {
+      "id": "w_capture_fairy_15",
+      "text": "Capturer 15 Pokémon de type Fée",
+      "counter": "capture_fairy",
+      "target": 15,
+      "xp": 1475
+    },
+    {
+      "id": "w_capture_fairy_20",
+      "text": "Capturer 20 Pokémon de type Fée",
+      "counter": "capture_fairy",
+      "target": 20,
+      "xp": 1975
+    },
+    {
+      "id": "w_capture_fairy_25",
+      "text": "Capturer 25 Pokémon de type Fée",
+      "counter": "capture_fairy",
+      "target": 25,
+      "xp": 2475
+    },
+    {
+      "id": "w_capture_fairy_30",
+      "text": "Capturer 30 Pokémon de type Fée",
+      "counter": "capture_fairy",
+      "target": 30,
+      "xp": 2975
+    },
+    {
+      "id": "w_wild_fairy_20",
+      "text": "Battre 20 Pokémon sauvages de type Fée",
+      "counter": "wild_fairy",
+      "target": 20,
+      "xp": 1000
+    },
+    {
+      "id": "w_wild_fairy_30",
+      "text": "Battre 30 Pokémon sauvages de type Fée",
+      "counter": "wild_fairy",
+      "target": 30,
+      "xp": 1475
+    },
+    {
+      "id": "w_wild_fairy_40",
+      "text": "Battre 40 Pokémon sauvages de type Fée",
+      "counter": "wild_fairy",
+      "target": 40,
+      "xp": 1975
+    }
+  ],
+  "questNoRepeat": 3,
+  "dailyQuestDollars": 1000,
+  "weeklyQuestDollars": 5000,
+  "passDollarsEvery": 10,
+  "passDollars": 10000,
+  "jobLevelDollars": 100,
+  "dailyCount": 3,
+  "weeklyCount": 3,
+  "rewards": [
+    {
+      "level": 1,
+      "items": [
+        "cobblemon:potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 2,
+      "items": [
+        "cobblemon:exp_candy_s 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 3,
+      "items": [
+        "random:cobblemon:oran_berry|cobblemon:sitrus_berry|cobblemon:lum_berry|cobblemon:pecha_berry|cobblemon:cheri_berry 8"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 4,
+      "items": [
+        "cobblemon:poke_ball 10"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 5,
+      "items": [
+        "cobblemon:rare_candy 2"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 6,
+      "items": [
+        "cobblemon:exp_candy_s 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 7,
+      "items": [
+        "random:cobblemon:oran_berry|cobblemon:sitrus_berry|cobblemon:lum_berry|cobblemon:pecha_berry|cobblemon:cheri_berry 8"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 8,
+      "items": [
+        "cobblemon:poke_ball 10"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 9,
+      "items": [
+        "cobblemon:potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 10,
+      "items": [],
+      "card": "peu_commune",
+      "rarity": "rare"
+    },
+    {
+      "level": 11,
+      "items": [
+        "random:cobblemon:oran_berry|cobblemon:sitrus_berry|cobblemon:lum_berry|cobblemon:pecha_berry|cobblemon:cheri_berry 8"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 12,
+      "items": [
+        "cobblemon:poke_ball 10"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 13,
+      "items": [
+        "cobblemon:potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 14,
+      "items": [
+        "cobblemon:exp_candy_s 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 15,
+      "items": [
+        "cobblemon:rare_candy 2"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 16,
+      "items": [
+        "cobblemon:poke_ball 10"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 17,
+      "items": [
+        "cobblemon:potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 18,
+      "items": [
+        "cobblemon:exp_candy_s 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 19,
+      "items": [
+        "random:cobblemon:oran_berry|cobblemon:sitrus_berry|cobblemon:lum_berry|cobblemon:pecha_berry|cobblemon:cheri_berry 8"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 20,
+      "items": [
+        "luckblockcobblemon:lucky_block_cobble 2",
+        "cobblemon:ultra_ball 5"
+      ],
+      "card": "",
+      "rarity": "rare"
+    },
+    {
+      "level": 21,
+      "items": [
+        "cobblemon:potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 22,
+      "items": [
+        "cobblemon:exp_candy_s 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 23,
+      "items": [
+        "random:cobblemon:oran_berry|cobblemon:sitrus_berry|cobblemon:lum_berry|cobblemon:pecha_berry|cobblemon:cheri_berry 8"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 24,
+      "items": [
+        "cobblemon:poke_ball 10"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 25,
+      "items": [
+        "cobblemon:exp_candy_l 5"
+      ],
+      "card": "",
+      "rarity": "rare"
+    },
+    {
+      "level": 26,
+      "items": [
+        "cobblemon:exp_candy_s 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 27,
+      "items": [
+        "random:cobblemon:oran_berry|cobblemon:sitrus_berry|cobblemon:lum_berry|cobblemon:pecha_berry|cobblemon:cheri_berry 8"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 28,
+      "items": [
+        "cobblemon:poke_ball 10"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 29,
+      "items": [
+        "cobblemon:potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 30,
+      "items": [
+        "luckblockcobblemon:lucky_block_cobble 2",
+        "cobblemon:ultra_ball 5"
+      ],
+      "card": "",
+      "rarity": "rare"
+    },
+    {
+      "level": 31,
+      "items": [
+        "random:cobblemon:oran_berry|cobblemon:sitrus_berry|cobblemon:lum_berry|cobblemon:pecha_berry|cobblemon:cheri_berry 8"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 32,
+      "items": [
+        "cobblemon:poke_ball 10"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 33,
+      "items": [
+        "cobblemon:potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 34,
+      "items": [
+        "cobblemon:exp_candy_s 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 35,
+      "items": [
+        "cobblemon:rare_candy 2"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 36,
+      "items": [
+        "cobblemon:poke_ball 10"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 37,
+      "items": [
+        "cobblemon:potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 38,
+      "items": [
+        "cobblemon:exp_candy_s 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 39,
+      "items": [
+        "random:cobblemon:oran_berry|cobblemon:sitrus_berry|cobblemon:lum_berry|cobblemon:pecha_berry|cobblemon:cheri_berry 8"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 40,
+      "items": [
+        "luckblockcobblemon:lucky_block_cobble 2",
+        "cobblemon:ultra_ball 5"
+      ],
+      "card": "",
+      "rarity": "rare"
+    },
+    {
+      "level": 41,
+      "items": [
+        "cobblemon:potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 42,
+      "items": [
+        "cobblemon:exp_candy_s 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 43,
+      "items": [
+        "random:cobblemon:oran_berry|cobblemon:sitrus_berry|cobblemon:lum_berry|cobblemon:pecha_berry|cobblemon:cheri_berry 8"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 44,
+      "items": [
+        "cobblemon:poke_ball 10"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 45,
+      "items": [
+        "cobblemon:rare_candy 2"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 46,
+      "items": [
+        "cobblemon:exp_candy_s 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 47,
+      "items": [
+        "random:cobblemon:oran_berry|cobblemon:sitrus_berry|cobblemon:lum_berry|cobblemon:pecha_berry|cobblemon:cheri_berry 8"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 48,
+      "items": [
+        "cobblemon:poke_ball 10"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 49,
+      "items": [
+        "cobblemon:potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 50,
+      "items": [
+        "cobblemon:ability_capsule 1"
+      ],
+      "card": "rare",
+      "rarity": "epique"
+    },
+    {
+      "level": 51,
+      "items": [
+        "cobblemon:relic_coin 2"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 52,
+      "items": [
+        "cobblemon:great_ball 10"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 53,
+      "items": [
+        "cobblemon:super_potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 54,
+      "items": [
+        "cobblemon:exp_candy_m 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 55,
+      "items": [
+        "random:cobblemon:fire_gem|cobblemon:water_gem|cobblemon:grass_gem|cobblemon:electric_gem|cobblemon:ice_gem|cobblemon:fighting_gem|cobblemon:poison_gem|cobblemon:ground_gem|cobblemon:flying_gem|cobblemon:psychic_gem|cobblemon:bug_gem|cobblemon:rock_gem|cobblemon:ghost_gem|cobblemon:dragon_gem|cobblemon:dark_gem|cobblemon:steel_gem|cobblemon:fairy_gem|cobblemon:normal_gem 2"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 56,
+      "items": [
+        "cobblemon:great_ball 10"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 57,
+      "items": [
+        "cobblemon:super_potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 58,
+      "items": [
+        "cobblemon:exp_candy_m 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 59,
+      "items": [
+        "cobblemon:relic_coin 2"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 60,
+      "items": [
+        "cobblemon:relic_coin_pouch 1",
+        "cobblemon:ultra_ball 10"
+      ],
+      "card": "",
+      "rarity": "rare"
+    },
+    {
+      "level": 61,
+      "items": [
+        "cobblemon:super_potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 62,
+      "items": [
+        "cobblemon:exp_candy_m 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 63,
+      "items": [
+        "cobblemon:relic_coin 2"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 64,
+      "items": [
+        "cobblemon:great_ball 10"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 65,
+      "items": [
+        "random:cobblemon:fire_gem|cobblemon:water_gem|cobblemon:grass_gem|cobblemon:electric_gem|cobblemon:ice_gem|cobblemon:fighting_gem|cobblemon:poison_gem|cobblemon:ground_gem|cobblemon:flying_gem|cobblemon:psychic_gem|cobblemon:bug_gem|cobblemon:rock_gem|cobblemon:ghost_gem|cobblemon:dragon_gem|cobblemon:dark_gem|cobblemon:steel_gem|cobblemon:fairy_gem|cobblemon:normal_gem 2"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 66,
+      "items": [
+        "cobblemon:exp_candy_m 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 67,
+      "items": [
+        "cobblemon:relic_coin 2"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 68,
+      "items": [
+        "cobblemon:great_ball 10"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 69,
+      "items": [
+        "cobblemon:super_potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 70,
+      "items": [
+        "cobblemon:relic_coin_pouch 1",
+        "cobblemon:ultra_ball 10"
+      ],
+      "card": "",
+      "rarity": "rare"
+    },
+    {
+      "level": 71,
+      "items": [
+        "cobblemon:relic_coin 2"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 72,
+      "items": [
+        "cobblemon:great_ball 10"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 73,
+      "items": [
+        "cobblemon:super_potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 74,
+      "items": [
+        "cobblemon:exp_candy_m 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 75,
+      "items": [
+        "random:luckblockcobblemon:luck_block_pocket_fire|luckblockcobblemon:luck_block_pocket_water|luckblockcobblemon:luck_block_pocket_grass|luckblockcobblemon:luck_block_pocket_eletric|luckblockcobblemon:luck_block_pocket_fairy|luckblockcobblemon:luck_block_pocket_fly|luckblockcobblemon:luck_block_pocket_ground|luckblockcobblemon:luck_block_pocket_steel 3",
+        "cobblemon:ability_patch 1"
+      ],
+      "card": "",
+      "rarity": "epique"
+    },
+    {
+      "level": 76,
+      "items": [
+        "cobblemon:great_ball 10"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 77,
+      "items": [
+        "cobblemon:super_potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 78,
+      "items": [
+        "cobblemon:exp_candy_m 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 79,
+      "items": [
+        "cobblemon:relic_coin 2"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 80,
+      "items": [
+        "cobblemon:relic_coin_pouch 1",
+        "cobblemon:ultra_ball 10"
+      ],
+      "card": "",
+      "rarity": "rare"
+    },
+    {
+      "level": 81,
+      "items": [
+        "cobblemon:super_potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 82,
+      "items": [
+        "cobblemon:exp_candy_m 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 83,
+      "items": [
+        "cobblemon:relic_coin 2"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 84,
+      "items": [
+        "cobblemon:great_ball 10"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 85,
+      "items": [
+        "random:cobblemon:fire_gem|cobblemon:water_gem|cobblemon:grass_gem|cobblemon:electric_gem|cobblemon:ice_gem|cobblemon:fighting_gem|cobblemon:poison_gem|cobblemon:ground_gem|cobblemon:flying_gem|cobblemon:psychic_gem|cobblemon:bug_gem|cobblemon:rock_gem|cobblemon:ghost_gem|cobblemon:dragon_gem|cobblemon:dark_gem|cobblemon:steel_gem|cobblemon:fairy_gem|cobblemon:normal_gem 2"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 86,
+      "items": [
+        "cobblemon:exp_candy_m 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 87,
+      "items": [
+        "cobblemon:relic_coin 2"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 88,
+      "items": [
+        "cobblemon:great_ball 10"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 89,
+      "items": [
+        "cobblemon:super_potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 90,
+      "items": [
+        "cobblemon:relic_coin_pouch 1",
+        "cobblemon:ultra_ball 10"
+      ],
+      "card": "",
+      "rarity": "rare"
+    },
+    {
+      "level": 91,
+      "items": [
+        "cobblemon:relic_coin 2"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 92,
+      "items": [
+        "cobblemon:great_ball 10"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 93,
+      "items": [
+        "cobblemon:super_potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 94,
+      "items": [
+        "cobblemon:exp_candy_m 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 95,
+      "items": [
+        "random:cobblemon:fire_gem|cobblemon:water_gem|cobblemon:grass_gem|cobblemon:electric_gem|cobblemon:ice_gem|cobblemon:fighting_gem|cobblemon:poison_gem|cobblemon:ground_gem|cobblemon:flying_gem|cobblemon:psychic_gem|cobblemon:bug_gem|cobblemon:rock_gem|cobblemon:ghost_gem|cobblemon:dragon_gem|cobblemon:dark_gem|cobblemon:steel_gem|cobblemon:fairy_gem|cobblemon:normal_gem 2"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 96,
+      "items": [
+        "cobblemon:great_ball 10"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 97,
+      "items": [
+        "cobblemon:super_potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 98,
+      "items": [
+        "cobblemon:exp_candy_m 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 99,
+      "items": [
+        "cobblemon:relic_coin 2"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 100,
+      "items": [
+        "cobblemon:master_ball 1"
+      ],
+      "card": "",
+      "rarity": "legendaire"
+    },
+    {
+      "level": 101,
+      "items": [
+        "cobblemon:hyper_potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 102,
+      "items": [
+        "cobblemon:exp_candy_l 3"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 103,
+      "items": [
+        "luckblockcobblemon:luck_block_vanilla 1"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 104,
+      "items": [
+        "cobblemon:ultra_ball 8"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 105,
+      "items": [
+        "cobblemon:pp_up 3"
+      ],
+      "card": "",
+      "rarity": "rare"
+    },
+    {
+      "level": 106,
+      "items": [
+        "cobblemon:exp_candy_l 3"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 107,
+      "items": [
+        "luckblockcobblemon:luck_block_vanilla 1"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 108,
+      "items": [
+        "cobblemon:ultra_ball 8"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 109,
+      "items": [
+        "cobblemon:hyper_potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 110,
+      "items": [
+        "random:luckblockcobblemon:luck_block_pocket_fire|luckblockcobblemon:luck_block_pocket_water|luckblockcobblemon:luck_block_pocket_grass|luckblockcobblemon:luck_block_pocket_eletric|luckblockcobblemon:luck_block_pocket_fairy|luckblockcobblemon:luck_block_pocket_fly|luckblockcobblemon:luck_block_pocket_ground|luckblockcobblemon:luck_block_pocket_steel 1"
+      ],
+      "card": "rare",
+      "rarity": "epique"
+    },
+    {
+      "level": 111,
+      "items": [
+        "luckblockcobblemon:luck_block_vanilla 1"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 112,
+      "items": [
+        "cobblemon:ultra_ball 8"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 113,
+      "items": [
+        "cobblemon:hyper_potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 114,
+      "items": [
+        "cobblemon:exp_candy_l 3"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 115,
+      "items": [
+        "cobblemon:pp_up 3"
+      ],
+      "card": "",
+      "rarity": "rare"
+    },
+    {
+      "level": 116,
+      "items": [
+        "cobblemon:ultra_ball 8"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 117,
+      "items": [
+        "cobblemon:hyper_potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 118,
+      "items": [
+        "cobblemon:exp_candy_l 3"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 119,
+      "items": [
+        "luckblockcobblemon:luck_block_vanilla 1"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 120,
+      "items": [
+        "random:luckblockcobblemon:luck_block_pocket_fire|luckblockcobblemon:luck_block_pocket_water|luckblockcobblemon:luck_block_pocket_grass|luckblockcobblemon:luck_block_pocket_eletric|luckblockcobblemon:luck_block_pocket_fairy|luckblockcobblemon:luck_block_pocket_fly|luckblockcobblemon:luck_block_pocket_ground|luckblockcobblemon:luck_block_pocket_steel 1"
+      ],
+      "card": "rare",
+      "rarity": "epique"
+    },
+    {
+      "level": 121,
+      "items": [
+        "cobblemon:hyper_potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 122,
+      "items": [
+        "cobblemon:exp_candy_l 3"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 123,
+      "items": [
+        "luckblockcobblemon:luck_block_vanilla 1"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 124,
+      "items": [
+        "cobblemon:ultra_ball 8"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 125,
+      "items": [],
+      "card": "epique",
+      "rarity": "epique"
+    },
+    {
+      "level": 126,
+      "items": [
+        "cobblemon:exp_candy_l 3"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 127,
+      "items": [
+        "luckblockcobblemon:luck_block_vanilla 1"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 128,
+      "items": [
+        "cobblemon:ultra_ball 8"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 129,
+      "items": [
+        "cobblemon:hyper_potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 130,
+      "items": [
+        "random:luckblockcobblemon:luck_block_pocket_fire|luckblockcobblemon:luck_block_pocket_water|luckblockcobblemon:luck_block_pocket_grass|luckblockcobblemon:luck_block_pocket_eletric|luckblockcobblemon:luck_block_pocket_fairy|luckblockcobblemon:luck_block_pocket_fly|luckblockcobblemon:luck_block_pocket_ground|luckblockcobblemon:luck_block_pocket_steel 1"
+      ],
+      "card": "rare",
+      "rarity": "epique"
+    },
+    {
+      "level": 131,
+      "items": [
+        "luckblockcobblemon:luck_block_vanilla 1"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 132,
+      "items": [
+        "cobblemon:ultra_ball 8"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 133,
+      "items": [
+        "cobblemon:hyper_potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 134,
+      "items": [
+        "cobblemon:exp_candy_l 3"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 135,
+      "items": [
+        "cobblemon:pp_up 3"
+      ],
+      "card": "",
+      "rarity": "rare"
+    },
+    {
+      "level": 136,
+      "items": [
+        "cobblemon:ultra_ball 8"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 137,
+      "items": [
+        "cobblemon:hyper_potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 138,
+      "items": [
+        "cobblemon:exp_candy_l 3"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 139,
+      "items": [
+        "luckblockcobblemon:luck_block_vanilla 1"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 140,
+      "items": [
+        "random:luckblockcobblemon:luck_block_pocket_fire|luckblockcobblemon:luck_block_pocket_water|luckblockcobblemon:luck_block_pocket_grass|luckblockcobblemon:luck_block_pocket_eletric|luckblockcobblemon:luck_block_pocket_fairy|luckblockcobblemon:luck_block_pocket_fly|luckblockcobblemon:luck_block_pocket_ground|luckblockcobblemon:luck_block_pocket_steel 1"
+      ],
+      "card": "rare",
+      "rarity": "epique"
+    },
+    {
+      "level": 141,
+      "items": [
+        "cobblemon:hyper_potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 142,
+      "items": [
+        "cobblemon:exp_candy_l 3"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 143,
+      "items": [
+        "luckblockcobblemon:luck_block_vanilla 1"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 144,
+      "items": [
+        "cobblemon:ultra_ball 8"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 145,
+      "items": [
+        "cobblemon:pp_up 3"
+      ],
+      "card": "",
+      "rarity": "rare"
+    },
+    {
+      "level": 146,
+      "items": [
+        "cobblemon:exp_candy_l 3"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 147,
+      "items": [
+        "luckblockcobblemon:luck_block_vanilla 1"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 148,
+      "items": [
+        "cobblemon:ultra_ball 8"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 149,
+      "items": [
+        "cobblemon:hyper_potion 5"
+      ],
+      "card": "",
+      "rarity": "commune"
+    },
+    {
+      "level": 150,
+      "items": [
+        "random:cobblemon:dawn_stone|cobblemon:dusk_stone|cobblemon:shiny_stone 1",
+        "cobblemon:rare_candy 10"
+      ],
+      "card": "",
+      "rarity": "epique"
+    },
+    {
+      "level": 151,
+      "items": [
+        "random:cobblemon:fire_gem|cobblemon:water_gem|cobblemon:grass_gem|cobblemon:electric_gem|cobblemon:ice_gem|cobblemon:fighting_gem|cobblemon:poison_gem|cobblemon:ground_gem|cobblemon:flying_gem|cobblemon:psychic_gem|cobblemon:bug_gem|cobblemon:rock_gem|cobblemon:ghost_gem|cobblemon:dragon_gem|cobblemon:dark_gem|cobblemon:steel_gem|cobblemon:fairy_gem|cobblemon:normal_gem 1"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 152,
+      "items": [
+        "cobblemon:ultra_ball 12"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 153,
+      "items": [
+        "cobblemon:revive 3"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 154,
+      "items": [
+        "cobblemon:exp_candy_xl 2"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 155,
+      "items": [
+        "luckblockcobblemon:lucky_block_cobble 2"
+      ],
+      "card": "",
+      "rarity": "rare"
+    },
+    {
+      "level": 156,
+      "items": [
+        "cobblemon:ultra_ball 12"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 157,
+      "items": [
+        "cobblemon:revive 3"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 158,
+      "items": [
+        "cobblemon:exp_candy_xl 2"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 159,
+      "items": [
+        "random:cobblemon:fire_gem|cobblemon:water_gem|cobblemon:grass_gem|cobblemon:electric_gem|cobblemon:ice_gem|cobblemon:fighting_gem|cobblemon:poison_gem|cobblemon:ground_gem|cobblemon:flying_gem|cobblemon:psychic_gem|cobblemon:bug_gem|cobblemon:rock_gem|cobblemon:ghost_gem|cobblemon:dragon_gem|cobblemon:dark_gem|cobblemon:steel_gem|cobblemon:fairy_gem|cobblemon:normal_gem 1"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 160,
+      "items": [
+        "cobblemon:rare_candy 3"
+      ],
+      "card": "rare",
+      "rarity": "epique"
+    },
+    {
+      "level": 161,
+      "items": [
+        "cobblemon:revive 3"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 162,
+      "items": [
+        "cobblemon:exp_candy_xl 2"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 163,
+      "items": [
+        "random:cobblemon:fire_gem|cobblemon:water_gem|cobblemon:grass_gem|cobblemon:electric_gem|cobblemon:ice_gem|cobblemon:fighting_gem|cobblemon:poison_gem|cobblemon:ground_gem|cobblemon:flying_gem|cobblemon:psychic_gem|cobblemon:bug_gem|cobblemon:rock_gem|cobblemon:ghost_gem|cobblemon:dragon_gem|cobblemon:dark_gem|cobblemon:steel_gem|cobblemon:fairy_gem|cobblemon:normal_gem 1"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 164,
+      "items": [
+        "cobblemon:ultra_ball 12"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 165,
+      "items": [
+        "luckblockcobblemon:lucky_block_cobble 2"
+      ],
+      "card": "",
+      "rarity": "rare"
+    },
+    {
+      "level": 166,
+      "items": [
+        "cobblemon:exp_candy_xl 2"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 167,
+      "items": [
+        "random:cobblemon:fire_gem|cobblemon:water_gem|cobblemon:grass_gem|cobblemon:electric_gem|cobblemon:ice_gem|cobblemon:fighting_gem|cobblemon:poison_gem|cobblemon:ground_gem|cobblemon:flying_gem|cobblemon:psychic_gem|cobblemon:bug_gem|cobblemon:rock_gem|cobblemon:ghost_gem|cobblemon:dragon_gem|cobblemon:dark_gem|cobblemon:steel_gem|cobblemon:fairy_gem|cobblemon:normal_gem 1"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 168,
+      "items": [
+        "cobblemon:ultra_ball 12"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 169,
+      "items": [
+        "cobblemon:revive 3"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 170,
+      "items": [
+        "cobblemon:rare_candy 3"
+      ],
+      "card": "rare",
+      "rarity": "epique"
+    },
+    {
+      "level": 171,
+      "items": [
+        "random:cobblemon:fire_gem|cobblemon:water_gem|cobblemon:grass_gem|cobblemon:electric_gem|cobblemon:ice_gem|cobblemon:fighting_gem|cobblemon:poison_gem|cobblemon:ground_gem|cobblemon:flying_gem|cobblemon:psychic_gem|cobblemon:bug_gem|cobblemon:rock_gem|cobblemon:ghost_gem|cobblemon:dragon_gem|cobblemon:dark_gem|cobblemon:steel_gem|cobblemon:fairy_gem|cobblemon:normal_gem 1"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 172,
+      "items": [
+        "cobblemon:ultra_ball 12"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 173,
+      "items": [
+        "cobblemon:revive 3"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 174,
+      "items": [
+        "cobblemon:exp_candy_xl 2"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 175,
+      "items": [],
+      "card": "epique",
+      "rarity": "epique"
+    },
+    {
+      "level": 176,
+      "items": [
+        "cobblemon:ultra_ball 12"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 177,
+      "items": [
+        "cobblemon:revive 3"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 178,
+      "items": [
+        "cobblemon:exp_candy_xl 2"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 179,
+      "items": [
+        "random:cobblemon:fire_gem|cobblemon:water_gem|cobblemon:grass_gem|cobblemon:electric_gem|cobblemon:ice_gem|cobblemon:fighting_gem|cobblemon:poison_gem|cobblemon:ground_gem|cobblemon:flying_gem|cobblemon:psychic_gem|cobblemon:bug_gem|cobblemon:rock_gem|cobblemon:ghost_gem|cobblemon:dragon_gem|cobblemon:dark_gem|cobblemon:steel_gem|cobblemon:fairy_gem|cobblemon:normal_gem 1"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 180,
+      "items": [
+        "cobblemon:rare_candy 3"
+      ],
+      "card": "rare",
+      "rarity": "epique"
+    },
+    {
+      "level": 181,
+      "items": [
+        "cobblemon:revive 3"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 182,
+      "items": [
+        "cobblemon:exp_candy_xl 2"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 183,
+      "items": [
+        "random:cobblemon:fire_gem|cobblemon:water_gem|cobblemon:grass_gem|cobblemon:electric_gem|cobblemon:ice_gem|cobblemon:fighting_gem|cobblemon:poison_gem|cobblemon:ground_gem|cobblemon:flying_gem|cobblemon:psychic_gem|cobblemon:bug_gem|cobblemon:rock_gem|cobblemon:ghost_gem|cobblemon:dragon_gem|cobblemon:dark_gem|cobblemon:steel_gem|cobblemon:fairy_gem|cobblemon:normal_gem 1"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 184,
+      "items": [
+        "cobblemon:ultra_ball 12"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 185,
+      "items": [
+        "luckblockcobblemon:lucky_block_cobble 2"
+      ],
+      "card": "",
+      "rarity": "rare"
+    },
+    {
+      "level": 186,
+      "items": [
+        "cobblemon:exp_candy_xl 2"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 187,
+      "items": [
+        "random:cobblemon:fire_gem|cobblemon:water_gem|cobblemon:grass_gem|cobblemon:electric_gem|cobblemon:ice_gem|cobblemon:fighting_gem|cobblemon:poison_gem|cobblemon:ground_gem|cobblemon:flying_gem|cobblemon:psychic_gem|cobblemon:bug_gem|cobblemon:rock_gem|cobblemon:ghost_gem|cobblemon:dragon_gem|cobblemon:dark_gem|cobblemon:steel_gem|cobblemon:fairy_gem|cobblemon:normal_gem 1"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 188,
+      "items": [
+        "cobblemon:ultra_ball 12"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 189,
+      "items": [
+        "cobblemon:revive 3"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 190,
+      "items": [
+        "cobblemon:rare_candy 3"
+      ],
+      "card": "rare",
+      "rarity": "epique"
+    },
+    {
+      "level": 191,
+      "items": [
+        "random:cobblemon:fire_gem|cobblemon:water_gem|cobblemon:grass_gem|cobblemon:electric_gem|cobblemon:ice_gem|cobblemon:fighting_gem|cobblemon:poison_gem|cobblemon:ground_gem|cobblemon:flying_gem|cobblemon:psychic_gem|cobblemon:bug_gem|cobblemon:rock_gem|cobblemon:ghost_gem|cobblemon:dragon_gem|cobblemon:dark_gem|cobblemon:steel_gem|cobblemon:fairy_gem|cobblemon:normal_gem 1"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 192,
+      "items": [
+        "cobblemon:ultra_ball 12"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 193,
+      "items": [
+        "cobblemon:revive 3"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 194,
+      "items": [
+        "cobblemon:exp_candy_xl 2"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 195,
+      "items": [
+        "luckblockcobblemon:lucky_block_cobble 2"
+      ],
+      "card": "",
+      "rarity": "rare"
+    },
+    {
+      "level": 196,
+      "items": [
+        "cobblemon:ultra_ball 12"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 197,
+      "items": [
+        "cobblemon:revive 3"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 198,
+      "items": [
+        "cobblemon:exp_candy_xl 2"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 199,
+      "items": [
+        "random:cobblemon:fire_gem|cobblemon:water_gem|cobblemon:grass_gem|cobblemon:electric_gem|cobblemon:ice_gem|cobblemon:fighting_gem|cobblemon:poison_gem|cobblemon:ground_gem|cobblemon:flying_gem|cobblemon:psychic_gem|cobblemon:bug_gem|cobblemon:rock_gem|cobblemon:ghost_gem|cobblemon:dragon_gem|cobblemon:dark_gem|cobblemon:steel_gem|cobblemon:fairy_gem|cobblemon:normal_gem 1"
+      ],
+      "card": "",
+      "rarity": "peu_commune"
+    },
+    {
+      "level": 200,
+      "items": [
+        "cobblemon:master_ball 1"
+      ],
+      "card": "legendaire",
+      "rarity": "legendaire"
+    }
+  ]
+}

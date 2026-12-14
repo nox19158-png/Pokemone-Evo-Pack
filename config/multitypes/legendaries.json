@@ -1,0 +1,10 @@
+{
+  "chance4Types": 0.4,
+  "chance5Types": 0.2,
+  "legendaryHpBonus": 0.3,
+  "mythicalHpBonus": 0.15,
+  "includeUltraBeasts": true,
+  "aurasEnabled": true,
+  "legendaryAuraTurns": 5,
+  "mythicalAuraTurns": 3
+}

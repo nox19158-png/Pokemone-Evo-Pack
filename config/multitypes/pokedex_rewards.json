@@ -1,0 +1,64 @@
+{
+  "enabled": true,
+  "countCaught": true,
+  "showTitle": true,
+  "announceToAll": true,
+  "tiers": [
+    {
+      "percent": 10,
+      "title": "Explorateur",
+      "items": [
+        "cobblemon:ultra_ball 16",
+        "cobblemon:rare_candy 2"
+      ],
+      "card": "peu_commune",
+      "shinyBonus": 0.0,
+      "xpBonus": 0.05
+    },
+    {
+      "percent": 25,
+      "title": "Chercheur",
+      "items": [
+        "cobblemon:exp_candy_l 8",
+        "cobblemon:ability_capsule 1"
+      ],
+      "card": "rare",
+      "shinyBonus": 0.05,
+      "xpBonus": 0.05
+    },
+    {
+      "percent": 50,
+      "title": "Professeur",
+      "items": [
+        "cobblemon:exp_candy_xl 8",
+        "cobblemon:ability_patch 1",
+        "cobblemon:relic_coin_pouch 1"
+      ],
+      "card": "epique",
+      "shinyBonus": 0.1,
+      "xpBonus": 0.05
+    },
+    {
+      "percent": 75,
+      "title": "Maître du Pokédex",
+      "items": [
+        "cobblemon:rare_candy 10",
+        "cobblemon:relic_coin_sack 1"
+      ],
+      "card": "epique",
+      "shinyBonus": 0.1,
+      "xpBonus": 0.1
+    },
+    {
+      "percent": 100,
+      "title": "Légende vivante",
+      "items": [
+        "cobblemon:master_ball 1",
+        "minecraft:nether_star 1"
+      ],
+      "card": "legendaire",
+      "shinyBonus": 0.25,
+      "xpBonus": 0.1
+    }
+  ]
+}

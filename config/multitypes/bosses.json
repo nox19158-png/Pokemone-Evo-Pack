@@ -1,0 +1,337 @@
+{
+  "enabled": true,
+  "checkEveryMinutes": 5.0,
+  "spawnChance": 0.08,
+  "despawnMinutes": 20.0,
+  "cooldownHours": 24.0,
+  "typeCrystals": 3,
+  "bosses": {
+    "red": {
+      "enabled": true,
+      "name": "Red",
+      "skin": "red",
+      "greeting": "...",
+      "winMessage": "...",
+      "loseMessage": "...!",
+      "where": {
+        "minY": 141,
+        "biomes": [
+          "minecraft:stony_peaks",
+          "minecraft:jagged_peaks",
+          "minecraft:frozen_peaks"
+        ],
+        "nearVillage": false
+      },
+      "team": [
+        {
+          "species": "Pikachu",
+          "ability": "Static",
+          "nature": "Jolly",
+          "item": "cobblemon:light_ball",
+          "moves": [
+            "Volt Tackle",
+            "Iron Tail",
+            "Quick Attack",
+            "Brick Break"
+          ]
+        },
+        {
+          "species": "Espeon",
+          "ability": "MagicBounce",
+          "nature": "Timid",
+          "item": "cobblemon:life_orb",
+          "moves": [
+            "Psychic",
+            "Shadow Ball",
+            "Dazzling Gleam",
+            "Calm Mind"
+          ]
+        },
+        {
+          "species": "Snorlax",
+          "ability": "ThickFat",
+          "nature": "Adamant",
+          "item": "cobblemon:leftovers",
+          "moves": [
+            "Body Slam",
+            "Crunch",
+            "Earthquake",
+            "Curse"
+          ]
+        },
+        {
+          "species": "Venusaur",
+          "ability": "Chlorophyll",
+          "nature": "Modest",
+          "item": "cobblemon:leftovers",
+          "moves": [
+            "Giga Drain",
+            "Sludge Bomb",
+            "Earth Power",
+            "Sleep Powder"
+          ]
+        },
+        {
+          "species": "Charizard",
+          "ability": "Blaze",
+          "nature": "Timid",
+          "item": "cobblemon:life_orb",
+          "moves": [
+            "Flamethrower",
+            "Air Slash",
+            "Dragon Pulse",
+            "Focus Blast"
+          ]
+        },
+        {
+          "species": "Blastoise",
+          "ability": "Torrent",
+          "nature": "Modest",
+          "item": "cobblemon:leftovers",
+          "moves": [
+            "Surf",
+            "Ice Beam",
+            "Dark Pulse",
+            "Aura Sphere"
+          ]
+        }
+      ],
+      "rewards": [
+        "cobblemon:master_ball",
+        "cobblemon:rare_candy x5",
+        "cobblemon:relic_coin x40"
+      ],
+      "style": "offensif"
+    },
+    "blue": {
+      "enabled": true,
+      "name": "Blue",
+      "skin": "blue",
+      "greeting": "Hé ! Tu tombes bien, je m'ennuyais. Montre-moi ce que tu vaux !",
+      "winMessage": "Eh oui, je suis le meilleur ! À plus !",
+      "loseMessage": "Quoi ?! J'ai perdu ? Impossible...",
+      "where": {
+        "biomes": [],
+        "nearVillage": true
+      },
+      "team": [
+        {
+          "species": "Pidgeot",
+          "ability": "BigPecks",
+          "nature": "Timid",
+          "item": "cobblemon:life_orb",
+          "moves": [
+            "Hurricane",
+            "Heat Wave",
+            "U-turn",
+            "Roost"
+          ]
+        },
+        {
+          "species": "Alakazam",
+          "ability": "MagicGuard",
+          "nature": "Timid",
+          "item": "cobblemon:focus_sash",
+          "moves": [
+            "Psychic",
+            "Shadow Ball",
+            "Focus Blast",
+            "Nasty Plot"
+          ]
+        },
+        {
+          "species": "Rhydon",
+          "ability": "LightningRod",
+          "nature": "Adamant",
+          "item": "cobblemon:eviolite",
+          "moves": [
+            "Earthquake",
+            "Stone Edge",
+            "Megahorn",
+            "Swords Dance"
+          ]
+        },
+        {
+          "species": "Arcanine",
+          "ability": "Intimidate",
+          "nature": "Jolly",
+          "item": "cobblemon:life_orb",
+          "moves": [
+            "Flare Blitz",
+            "Extreme Speed",
+            "Wild Charge",
+            "Close Combat"
+          ]
+        },
+        {
+          "species": "Exeggutor",
+          "ability": "Harvest",
+          "nature": "Modest",
+          "item": "cobblemon:leftovers",
+          "moves": [
+            "Leaf Storm",
+            "Psychic",
+            "Sludge Bomb",
+            "Sleep Powder"
+          ]
+        },
+        {
+          "species": "Gyarados",
+          "ability": "Intimidate",
+          "nature": "Adamant",
+          "item": "cobblemon:leftovers",
+          "moves": [
+            "Waterfall",
+            "Crunch",
+            "Earthquake",
+            "Dragon Dance"
+          ]
+        }
+      ],
+      "rewards": [
+        "cobblemon:ability_patch",
+        "cobblemon:rare_candy x4",
+        "cobblemon:relic_coin x30"
+      ],
+      "style": "boost"
+    },
+    "sacha": {
+      "enabled": true,
+      "name": "Sacha",
+      "skin": "sacha",
+      "greeting": "Pikachu et moi, on est prêts ! Que le meilleur gagne !",
+      "winMessage": "Super combat ! On recommence quand tu veux !",
+      "loseMessage": "Wow, tes Pokémon sont incroyables ! Bien joué !",
+      "where": {
+        "biomes": [
+          "minecraft:plains",
+          "minecraft:sunflower_plains",
+          "minecraft:meadow"
+        ],
+        "nearVillage": false
+      },
+      "team": [
+        {
+          "species": "Pikachu",
+          "ability": "Static",
+          "nature": "Hasty",
+          "item": "cobblemon:light_ball",
+          "moves": [
+            "Thunderbolt",
+            "Iron Tail",
+            "Thunder Wave",
+            "Volt Tackle"
+          ]
+        },
+        {
+          "species": "Lucario",
+          "ability": "InnerFocus",
+          "nature": "Modest",
+          "item": "cobblemon:life_orb",
+          "moves": [
+            "Aura Sphere",
+            "Flash Cannon",
+            "Dragon Pulse",
+            "Nasty Plot"
+          ]
+        },
+        {
+          "species": "Dracovish",
+          "ability": "StrongJaw",
+          "nature": "Adamant",
+          "item": "cobblemon:mystic_water",
+          "moves": [
+            "Fishious Rend",
+            "Psychic Fangs",
+            "Crunch",
+            "Dragon Rush"
+          ]
+        },
+        {
+          "species": "Gengar",
+          "ability": "CursedBody",
+          "nature": "Timid",
+          "item": "cobblemon:focus_sash",
+          "moves": [
+            "Shadow Ball",
+            "Sludge Bomb",
+            "Thunderbolt",
+            "Will-O-Wisp"
+          ]
+        },
+        {
+          "species": "Sirfetchd",
+          "ability": "Scrappy",
+          "nature": "Adamant",
+          "item": "cobblemon:medicinal_leek",
+          "moves": [
+            "Close Combat",
+            "Brave Bird",
+            "Leaf Blade",
+            "First Impression"
+          ]
+        },
+        {
+          "species": "Dragonite",
+          "ability": "Multiscale",
+          "nature": "Adamant",
+          "item": "cobblemon:leftovers",
+          "moves": [
+            "Dragon Claw",
+            "Extreme Speed",
+            "Earthquake",
+            "Roost"
+          ]
+        }
+      ],
+      "rewards": [
+        "cobblemon:ability_capsule",
+        "cobblemon:rare_candy x4",
+        "cobblemon:relic_coin x30"
+      ],
+      "style": "endurance"
+    },
+    "boss4": {
+      "enabled": false,
+      "name": "",
+      "skin": "trainer",
+      "greeting": "",
+      "winMessage": "",
+      "loseMessage": "",
+      "where": {
+        "biomes": [],
+        "nearVillage": false
+      },
+      "team": [],
+      "rewards": []
+    },
+    "boss5": {
+      "enabled": false,
+      "name": "",
+      "skin": "trainer",
+      "greeting": "",
+      "winMessage": "",
+      "loseMessage": "",
+      "where": {
+        "biomes": [],
+        "nearVillage": false
+      },
+      "team": [],
+      "rewards": []
+    },
+    "boss6": {
+      "enabled": false,
+      "name": "",
+      "skin": "trainer",
+      "greeting": "",
+      "winMessage": "",
+      "loseMessage": "",
+      "where": {
+        "biomes": [],
+        "nearVillage": false
+      },
+      "team": [],
+      "rewards": []
+    }
+  }
+}

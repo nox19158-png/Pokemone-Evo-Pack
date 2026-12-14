@@ -1,0 +1,150 @@
+{
+  "fixedTypes": {
+    "ecuchiot": {
+      "types": [
+        "fighting"
+      ],
+      "fifthChance": 0.0,
+      "fifthTypes": [
+        "light",
+        "dark"
+      ],
+      "line": "zamazenta"
+    },
+    "pavoloup": {
+      "types": [
+        "fighting",
+        "steel"
+      ],
+      "fifthChance": 0.0,
+      "fifthTypes": [
+        "light",
+        "dark"
+      ],
+      "line": "zamazenta"
+    },
+    "lamiot": {
+      "types": [
+        "fairy"
+      ],
+      "fifthChance": 0.0,
+      "fifthTypes": [
+        "light",
+        "dark"
+      ],
+      "line": "zacian"
+    },
+    "rapieloup": {
+      "types": [
+        "fairy",
+        "steel"
+      ],
+      "fifthChance": 0.0,
+      "fifthTypes": [
+        "light",
+        "dark"
+      ],
+      "line": "zacian"
+    },
+    "zamazenta": {
+      "types": [
+        "fighting",
+        "steel",
+        "rock",
+        "dragon"
+      ],
+      "fifthChance": 0.2,
+      "fifthTypes": [
+        "light",
+        "dark"
+      ],
+      "line": "zamazenta"
+    },
+    "zacian": {
+      "types": [
+        "fairy",
+        "steel",
+        "psychic",
+        "flying"
+      ],
+      "fifthChance": 0.2,
+      "fifthTypes": [
+        "light",
+        "dark"
+      ],
+      "line": "zacian"
+    },
+    "crinazur": {
+      "types": [
+        "fairy",
+        "steel",
+        "fire",
+        "psychic"
+      ],
+      "fifthChance": 0.2,
+      "fifthTypes": [
+        "light",
+        "dark"
+      ],
+      "line": ""
+    }
+  },
+  "megaTypes": {
+    "zamazenta:mega_x": [
+      "fighting",
+      "steel",
+      "rock",
+      "dragon",
+      "dark"
+    ],
+    "zamazenta:mega_y": [
+      "fighting",
+      "steel",
+      "flying",
+      "fairy",
+      "light"
+    ],
+    "zacian:mega_x": [
+      "fairy",
+      "steel",
+      "fighting",
+      "dragon",
+      "dark"
+    ],
+    "zacian:mega_y": [
+      "fairy",
+      "steel",
+      "flying",
+      "psychic",
+      "light"
+    ]
+  },
+  "spawnChance": 2.0E-4,
+  "spawnSpecies": [
+    "ecuchiot",
+    "lamiot"
+  ],
+  "spawnBiomeTags": [
+    "minecraft:is_forest",
+    "c:is_plains",
+    "minecraft:is_mountain",
+    "c:is_mountain",
+    "c:is_forest"
+  ],
+  "spawnMinLevel": 5,
+  "spawnMaxLevel": 15,
+  "evolutionItem": "multitypes:coeur_sauvage",
+  "gemChestChance": 0.04,
+  "gemChests": [
+    "ancient_city",
+    "stronghold",
+    "end_city",
+    "bastion",
+    "woodland_mansion",
+    "trial_chambers",
+    "dungeon",
+    "temple",
+    "pyramid",
+    "buried_treasure"
+  ]
+}

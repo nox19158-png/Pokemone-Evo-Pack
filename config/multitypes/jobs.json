@@ -1,0 +1,1222 @@
+{
+  "enabled": true,
+  "maxLevel": 300,
+  "xpCapLevel": 80,
+  "lumberDoubleLog": 0.3,
+  "lumberLeafBonus": 0.08,
+  "minerDouble": 0.35,
+  "minerTriple": 0.1,
+  "minerTripleFrom": 150,
+  "minerXp": 0.5,
+  "trainerPokemonXp": 0.3,
+  "trainerDollars": 0.5,
+  "trainerCatchRate": 0.15,
+  "explorerSpeed": 0.15,
+  "explorerFall": 0.5,
+  "explorerChestItem": 0.3,
+  "fisherDouble": 0.3,
+  "fisherTreasure": 0.1,
+  "fisherShiny": 0.5,
+  "healMinutes": 30,
+  "healMinutesLate": 15,
+  "homeMinutes": 30,
+  "homeMinutesLate": 5,
+  "backMinutes": 30,
+  "structureMinutes": 10,
+  "detectorMinutes": 5,
+  "detectorMinutesLate": 2,
+  "trackMinutes": 5,
+  "rewardEvery": 10,
+  "rewards": {
+    "bucheron": [
+      [
+        "minecraft:apple 8",
+        "minecraft:bone_meal 16",
+        "cobblemon:exp_candy_s 2"
+      ],
+      [
+        "minecraft:golden_apple 2",
+        "cobblemon:exp_candy_m 4",
+        "cobblemon:rare_candy 1"
+      ],
+      [
+        "minecraft:golden_apple 4",
+        "cobblemon:exp_candy_l 4",
+        "cobblemon:rare_candy 2"
+      ]
+    ],
+    "mineur": [
+      [
+        "minecraft:iron_ingot 8",
+        "minecraft:coal 16",
+        "cobblemon:exp_candy_s 2"
+      ],
+      [
+        "minecraft:gold_ingot 8",
+        "minecraft:diamond 2",
+        "cobblemon:exp_candy_m 4"
+      ],
+      [
+        "minecraft:diamond 4",
+        "minecraft:emerald 4",
+        "cobblemon:rare_candy 2"
+      ]
+    ],
+    "dresseur": [
+      [
+        "cobblemon:great_ball 8",
+        "cobblemon:potion 4",
+        "cobblemon:exp_candy_s 2"
+      ],
+      [
+        "cobblemon:ultra_ball 8",
+        "cobblemon:super_potion 4",
+        "cobblemon:exp_candy_m 4"
+      ],
+      [
+        "cobblemon:ultra_ball 16",
+        "cobblemon:hyper_potion 4",
+        "cobblemon:rare_candy 2"
+      ]
+    ],
+    "explorateur": [
+      [
+        "minecraft:bread 16",
+        "minecraft:torch 32",
+        "cobblemon:exp_candy_s 2"
+      ],
+      [
+        "minecraft:ender_pearl 4",
+        "minecraft:golden_carrot 16",
+        "cobblemon:exp_candy_m 4"
+      ],
+      [
+        "minecraft:firework_rocket 32",
+        "minecraft:golden_apple 2",
+        "cobblemon:rare_candy 2"
+      ]
+    ],
+    "pecheur": [
+      [
+        "cobblemon:poke_bait 4",
+        "minecraft:cooked_cod 16",
+        "cobblemon:exp_candy_s 2"
+      ],
+      [
+        "cobblemon:poke_bait 8",
+        "minecraft:prismarine_shard 8",
+        "cobblemon:exp_candy_m 4"
+      ],
+      [
+        "cobblemon:poke_bait 16",
+        "minecraft:nautilus_shell 2",
+        "cobblemon:rare_candy 2"
+      ]
+    ]
+  },
+  "unlocks": [
+    {
+      "id": "replant",
+      "job": "bucheron",
+      "level": 20,
+      "kind": "pouvoir",
+      "text": "Replantage : un arbre coupé replante sa pousse tout seul"
+    },
+    {
+      "id": "honey",
+      "job": "bucheron",
+      "level": 40,
+      "kind": "atelier",
+      "text": "4 pousses + 1 fiole → 1 fiole de miel"
+    },
+    {
+      "id": "fell8",
+      "job": "bucheron",
+      "level": 60,
+      "kind": "pouvoir",
+      "text": "Abattage : couper un tronc coupe 8 bûches avec (accroupi = normal)"
+    },
+    {
+      "id": "apricorns",
+      "job": "bucheron",
+      "level": 80,
+      "kind": "atelier",
+      "text": "16 feuilles + 1 pomme → 2 Noigrumes au hasard"
+    },
+    {
+      "id": "berries",
+      "job": "bucheron",
+      "level": 100,
+      "kind": "pouvoir",
+      "text": "Cueillette : les feuilles donnent parfois des baies Cobblemon"
+    },
+    {
+      "id": "leaf_stone",
+      "job": "bucheron",
+      "level": 120,
+      "kind": "atelier",
+      "text": "32 bûches + 1 diamant → 1 Pierre Plante"
+    },
+    {
+      "id": "fell16",
+      "job": "bucheron",
+      "level": 140,
+      "kind": "pouvoir",
+      "text": "Abattage 16 bûches"
+    },
+    {
+      "id": "apples",
+      "job": "bucheron",
+      "level": 160,
+      "kind": "atelier",
+      "text": "8 pommes + 1 bloc d'or → 1 Pomme Sucrée ou Acidulée"
+    },
+    {
+      "id": "sturdy_axe",
+      "job": "bucheron",
+      "level": 180,
+      "kind": "pouvoir",
+      "text": "Hache solide : la hache s'use 50 % moins vite"
+    },
+    {
+      "id": "pokeballs",
+      "job": "bucheron",
+      "level": 200,
+      "kind": "atelier",
+      "text": "16 bûches + 4 Noigrumes → 16 Poké Balls"
+    },
+    {
+      "id": "fell64",
+      "job": "bucheron",
+      "level": 220,
+      "kind": "pouvoir",
+      "text": "Abattage de l'arbre entier (jusqu'à 64 bûches)"
+    },
+    {
+      "id": "notch_apple",
+      "job": "bucheron",
+      "level": 240,
+      "kind": "atelier",
+      "text": "64 pommes + 8 blocs d'or → 1 Pomme d'or enchantée"
+    },
+    {
+      "id": "sap",
+      "job": "bucheron",
+      "level": 260,
+      "kind": "pouvoir",
+      "text": "Sève : manger une pomme soigne aussi ton équipe de 10 %"
+    },
+    {
+      "id": "patch_wood",
+      "job": "bucheron",
+      "level": 280,
+      "kind": "atelier",
+      "text": "64 bûches + 1 Capsule Talent → 1 Patch Talent"
+    },
+    {
+      "id": "forest_spirit",
+      "job": "bucheron",
+      "level": 300,
+      "kind": "pouvoir",
+      "text": "Esprit de la forêt : bonus du Bûcheron ×1,5 dans les forêts"
+    },
+    {
+      "id": "smelt10",
+      "job": "mineur",
+      "level": 20,
+      "kind": "pouvoir",
+      "text": "Fonte : 10 % de chance qu'un minerai donne directement le lingot"
+    },
+    {
+      "id": "fire_stone",
+      "job": "mineur",
+      "level": 40,
+      "kind": "atelier",
+      "text": "8 charbon + 1 bloc de fer → 1 Pierre Feu"
+    },
+    {
+      "id": "vein8",
+      "job": "mineur",
+      "level": 60,
+      "kind": "pouvoir",
+      "text": "Filon : casser un minerai casse jusqu'à 8 minerais collés (accroupi = normal)"
+    },
+    {
+      "id": "thunder_stone",
+      "job": "mineur",
+      "level": 80,
+      "kind": "atelier",
+      "text": "8 redstone + 1 bloc de cuivre → 1 Pierre Foudre"
+    },
+    {
+      "id": "detector8",
+      "job": "mineur",
+      "level": 100,
+      "kind": "pouvoir",
+      "text": "Détecteur : /detecteur montre les minerais à 8 blocs (toutes les 5 min)"
+    },
+    {
+      "id": "moon_ice",
+      "job": "mineur",
+      "level": 120,
+      "kind": "atelier",
+      "text": "8 lapis + 1 améthyste → Pierre Lune · 8 glace compactée + 1 diamant → Pierre Glace"
+    },
+    {
+      "id": "vein16",
+      "job": "mineur",
+      "level": 140,
+      "kind": "pouvoir",
+      "text": "Filon 16 minerais"
+    },
+    {
+      "id": "rare_stones",
+      "job": "mineur",
+      "level": 160,
+      "kind": "atelier",
+      "text": "4 diamants + 1 émeraude → 1 Pierre Éclat, Nuit ou Aube (au choix)"
+    },
+    {
+      "id": "smelt50",
+      "job": "mineur",
+      "level": 180,
+      "kind": "pouvoir",
+      "text": "Fonte 50 % et l'XP des minerais double"
+    },
+    {
+      "id": "capsule",
+      "job": "mineur",
+      "level": 200,
+      "kind": "atelier",
+      "text": "4 diamants + 1 bloc d'émeraude → 1 Capsule Talent"
+    },
+    {
+      "id": "magnet",
+      "job": "mineur",
+      "level": 220,
+      "kind": "pouvoir",
+      "text": "Pioche aimantée : ce que tu casses à la pioche va direct dans l'inventaire"
+    },
+    {
+      "id": "patch_ore",
+      "job": "mineur",
+      "level": 240,
+      "kind": "atelier",
+      "text": "2 blocs de diamant + 1 lingot de netherite → 1 Patch Talent"
+    },
+    {
+      "id": "detector16",
+      "job": "mineur",
+      "level": 260,
+      "kind": "pouvoir",
+      "text": "Détecteur 16 blocs, toutes les 2 min"
+    },
+    {
+      "id": "mega_stone",
+      "job": "mineur",
+      "level": 280,
+      "kind": "atelier",
+      "text": "4 lingots de netherite + 1 Écaille Prisme → 1 Pierre Méga au hasard"
+    },
+    {
+      "id": "mountain_heart",
+      "job": "mineur",
+      "level": 300,
+      "kind": "pouvoir",
+      "text": "Cœur de la montagne : Fonte 100 %, Filon 32 minerais"
+    },
+    {
+      "id": "candy_s",
+      "job": "dresseur",
+      "level": 20,
+      "kind": "atelier",
+      "text": "4 baies + 1 sucre → 2 Bonbons Exp. S"
+    },
+    {
+      "id": "heal",
+      "job": "dresseur",
+      "level": 40,
+      "kind": "pouvoir",
+      "text": "Soin : /soin soigne ton équipe (toutes les 30 min)"
+    },
+    {
+      "id": "balls",
+      "job": "dresseur",
+      "level": 60,
+      "kind": "atelier",
+      "text": "4 Noigrumes + 2 lingots de fer → 4 Super Balls · + 1 diamant → 4 Hyper Balls"
+    },
+    {
+      "id": "share25",
+      "job": "dresseur",
+      "level": 80,
+      "kind": "pouvoir",
+      "text": "Partage d'XP : 25 % de l'XP gagnée en combat va aussi au reste de l'équipe"
+    },
+    {
+      "id": "candy_l",
+      "job": "dresseur",
+      "level": 100,
+      "kind": "atelier",
+      "text": "8 Bonbons Exp. S → 2 Bonbons Exp. L"
+    },
+    {
+      "id": "crit_capture",
+      "job": "dresseur",
+      "level": 120,
+      "kind": "pouvoir",
+      "text": "Capture critique : +5 % de chance qu'une capture ratée réussisse"
+    },
+    {
+      "id": "rare_candy",
+      "job": "dresseur",
+      "level": 140,
+      "kind": "atelier",
+      "text": "4 Bonbons Exp. L + 1 diamant → 1 Super Bonbon"
+    },
+    {
+      "id": "pc",
+      "job": "dresseur",
+      "level": 160,
+      "kind": "pouvoir",
+      "text": "PC portable : /pc ouvre ton PC partout"
+    },
+    {
+      "id": "mint",
+      "job": "dresseur",
+      "level": 180,
+      "kind": "atelier",
+      "text": "8 baies + 1 émeraude → 1 Aromate de nature (au choix)"
+    },
+    {
+      "id": "share50",
+      "job": "dresseur",
+      "level": 200,
+      "kind": "pouvoir",
+      "text": "Partage d'XP 50 %, /soin toutes les 15 min"
+    },
+    {
+      "id": "evo_item",
+      "job": "dresseur",
+      "level": 220,
+      "kind": "atelier",
+      "text": "4 émeraudes + 1 diamant → 1 objet d'évolution (au choix)"
+    },
+    {
+      "id": "mentor",
+      "job": "dresseur",
+      "level": 240,
+      "kind": "pouvoir",
+      "text": "Mentor : au niveau 100, une stat de ton Pokémon monte à 31 (ou +1 IV+)"
+    },
+    {
+      "id": "exp_share",
+      "job": "dresseur",
+      "level": 260,
+      "kind": "atelier",
+      "text": "8 Super Bonbons + 1 Œuf Chance → 1 Multi Exp"
+    },
+    {
+      "id": "champion",
+      "job": "dresseur",
+      "level": 280,
+      "kind": "pouvoir",
+      "text": "Champion : CobbleDollars des dresseurs ×1,5"
+    },
+    {
+      "id": "master_ball",
+      "job": "dresseur",
+      "level": 300,
+      "kind": "atelier",
+      "text": "1 bloc de netherite + 4 blocs de diamant → 1 Master Ball (même limite : 1 par semaine)"
+    },
+    {
+      "id": "light_step",
+      "job": "explorateur",
+      "level": 20,
+      "kind": "pouvoir",
+      "text": "Pas léger : dégâts de chute −25 % (en plus du bonus)"
+    },
+    {
+      "id": "rockets",
+      "job": "explorateur",
+      "level": 40,
+      "kind": "atelier",
+      "text": "4 papier + 2 poudre à canon → 16 fusées"
+    },
+    {
+      "id": "night_vision",
+      "job": "explorateur",
+      "level": 60,
+      "kind": "pouvoir",
+      "text": "Vision de nuit en surface (bouton dans l'écran Métiers)"
+    },
+    {
+      "id": "pearls",
+      "job": "explorateur",
+      "level": 80,
+      "kind": "atelier",
+      "text": "4 perles de l'Ender + 1 diamant → 8 perles de l'Ender"
+    },
+    {
+      "id": "structure",
+      "job": "explorateur",
+      "level": 100,
+      "kind": "pouvoir",
+      "text": "Boussole : /structure village|monument|manoir|tresor|portail (toutes les 10 min)"
+    },
+    {
+      "id": "speed_potions",
+      "job": "explorateur",
+      "level": 120,
+      "kind": "atelier",
+      "text": "3 sucres + 3 fioles d'eau → 3 potions de vitesse"
+    },
+    {
+      "id": "home",
+      "job": "explorateur",
+      "level": 140,
+      "kind": "pouvoir",
+      "text": "Retour : /maison te ramène à ton lit (toutes les 30 min)"
+    },
+    {
+      "id": "totem",
+      "job": "explorateur",
+      "level": 160,
+      "kind": "atelier",
+      "text": "8 émeraudes + 1 bloc d'or → 1 Totem d'immortalité"
+    },
+    {
+      "id": "glider",
+      "job": "explorateur",
+      "level": 180,
+      "kind": "pouvoir",
+      "text": "Planeur : en l'air, accroupi = chute lente"
+    },
+    {
+      "id": "elytra",
+      "job": "explorateur",
+      "level": 200,
+      "kind": "atelier",
+      "text": "2 carapaces de shulker + 1 étoile du Nether → 1 Élytres (1 par semaine)"
+    },
+    {
+      "id": "back",
+      "job": "explorateur",
+      "level": 220,
+      "kind": "pouvoir",
+      "text": "Dernier souffle : /retour au point de ta dernière mort (toutes les 30 min)"
+    },
+    {
+      "id": "sea_heart",
+      "job": "explorateur",
+      "level": 240,
+      "kind": "atelier",
+      "text": "8 éclats de prismarine + 1 diamant → 1 Cœur de la mer"
+    },
+    {
+      "id": "track",
+      "job": "explorateur",
+      "level": 260,
+      "kind": "pouvoir",
+      "text": "Pistage : /pistage indique le légendaire ou shiny sauvage le plus proche"
+    },
+    {
+      "id": "royal",
+      "job": "explorateur",
+      "level": 280,
+      "kind": "atelier",
+      "text": "1 étoile du Nether + 8 émeraudes → 1 Pierre Ovale + 1 Roche Royale"
+    },
+    {
+      "id": "traveler",
+      "job": "explorateur",
+      "level": 300,
+      "kind": "pouvoir",
+      "text": "Grand voyageur : /maison toutes les 5 min, vitesse +5 % en plus"
+    },
+    {
+      "id": "bait",
+      "job": "pecheur",
+      "level": 20,
+      "kind": "atelier",
+      "text": "4 baies → 2 appâts Poké (pour la canne)"
+    },
+    {
+      "id": "fast20",
+      "job": "pecheur",
+      "level": 40,
+      "kind": "pouvoir",
+      "text": "Pêche rapide : +1 niveau d'Appât sur ta canne (attente plus courte)"
+    },
+    {
+      "id": "great_rod",
+      "job": "pecheur",
+      "level": 60,
+      "kind": "atelier",
+      "text": "1 canne Poké Ball + 2 lingots de fer → 1 canne Super Ball"
+    },
+    {
+      "id": "treasures",
+      "job": "pecheur",
+      "level": 80,
+      "kind": "pouvoir",
+      "text": "Trésors : plus de livres enchantés, selles et coquillages à la pêche"
+    },
+    {
+      "id": "ultra_rod",
+      "job": "pecheur",
+      "level": 100,
+      "kind": "atelier",
+      "text": "1 canne Super Ball + 1 diamant → 1 canne Hyper Ball"
+    },
+    {
+      "id": "fast40",
+      "job": "pecheur",
+      "level": 120,
+      "kind": "pouvoir",
+      "text": "Pêche rapide : +2 niveaux d'Appât"
+    },
+    {
+      "id": "water_stone",
+      "job": "pecheur",
+      "level": 140,
+      "kind": "atelier",
+      "text": "8 poissons + 1 diamant → 1 Pierre Eau"
+    },
+    {
+      "id": "shiny2",
+      "job": "pecheur",
+      "level": 160,
+      "kind": "pouvoir",
+      "text": "Pokémon chromatiques à la pêche ×2"
+    },
+    {
+      "id": "scales",
+      "job": "pecheur",
+      "level": 180,
+      "kind": "atelier",
+      "text": "16 poissons + 1 Pierre Eau → 1 Écaille Prisme ou 1 Écaille Océan (au choix)"
+    },
+    {
+      "id": "big_catch",
+      "job": "pecheur",
+      "level": 200,
+      "kind": "pouvoir",
+      "text": "Gros poisson : les Pokémon pêchés ont +5 niveaux"
+    },
+    {
+      "id": "luxury_rod",
+      "job": "pecheur",
+      "level": 220,
+      "kind": "atelier",
+      "text": "1 canne Hyper Ball + 2 émeraudes → 1 canne Luxe Ball"
+    },
+    {
+      "id": "net",
+      "job": "pecheur",
+      "level": 240,
+      "kind": "pouvoir",
+      "text": "Filet : 10 % de chance que le Pokémon pêché soit capturé directement"
+    },
+    {
+      "id": "master_rod",
+      "job": "pecheur",
+      "level": 260,
+      "kind": "atelier",
+      "text": "4 éclats de prismarine + 1 étoile du Nether → 1 canne Master Ball"
+    },
+    {
+      "id": "shiny3",
+      "job": "pecheur",
+      "level": 280,
+      "kind": "pouvoir",
+      "text": "Pokémon chromatiques à la pêche ×3"
+    },
+    {
+      "id": "legend_bait",
+      "job": "pecheur",
+      "level": 300,
+      "kind": "atelier",
+      "text": "32 poissons + 1 Master Ball → appât légendaire (légendaire d'eau à la prochaine pêche)"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "honey",
+      "inputs": [
+        "#minecraft:saplings 4",
+        "minecraft:glass_bottle 1"
+      ],
+      "outputs": [
+        "minecraft:honey_bottle 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "apricorns",
+      "inputs": [
+        "#minecraft:leaves 16",
+        "minecraft:apple 1"
+      ],
+      "outputs": [
+        "cobblemon:red_apricorn 2",
+        "cobblemon:yellow_apricorn 2",
+        "cobblemon:green_apricorn 2",
+        "cobblemon:blue_apricorn 2",
+        "cobblemon:pink_apricorn 2",
+        "cobblemon:black_apricorn 2",
+        "cobblemon:white_apricorn 2"
+      ],
+      "random": true,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "leaf_stone",
+      "inputs": [
+        "#minecraft:logs 32",
+        "minecraft:diamond 1"
+      ],
+      "outputs": [
+        "cobblemon:leaf_stone 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "apples",
+      "inputs": [
+        "minecraft:apple 8",
+        "minecraft:gold_block 1"
+      ],
+      "outputs": [
+        "cobblemon:sweet_apple 1",
+        "cobblemon:tart_apple 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "pokeballs",
+      "inputs": [
+        "#minecraft:logs 16",
+        "#cobblemon:apricorns 4"
+      ],
+      "outputs": [
+        "cobblemon:poke_ball 16"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "notch_apple",
+      "inputs": [
+        "minecraft:apple 64",
+        "minecraft:gold_block 8"
+      ],
+      "outputs": [
+        "minecraft:enchanted_golden_apple 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "patch_wood",
+      "inputs": [
+        "#minecraft:logs 64",
+        "cobblemon:ability_capsule 1"
+      ],
+      "outputs": [
+        "cobblemon:ability_patch 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "fire_stone",
+      "inputs": [
+        "minecraft:coal 8",
+        "minecraft:iron_block 1"
+      ],
+      "outputs": [
+        "cobblemon:fire_stone 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "thunder_stone",
+      "inputs": [
+        "minecraft:redstone 8",
+        "minecraft:copper_block 1"
+      ],
+      "outputs": [
+        "cobblemon:thunder_stone 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "moon_stone",
+      "inputs": [
+        "minecraft:lapis_lazuli 8",
+        "minecraft:amethyst_shard 1"
+      ],
+      "outputs": [
+        "cobblemon:moon_stone 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "ice_stone",
+      "inputs": [
+        "minecraft:packed_ice 8",
+        "minecraft:diamond 1"
+      ],
+      "outputs": [
+        "cobblemon:ice_stone 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "rare_stones",
+      "inputs": [
+        "minecraft:diamond 4",
+        "minecraft:emerald 1"
+      ],
+      "outputs": [
+        "cobblemon:shiny_stone 1",
+        "cobblemon:dusk_stone 1",
+        "cobblemon:dawn_stone 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "capsule",
+      "inputs": [
+        "minecraft:diamond 4",
+        "minecraft:emerald_block 1"
+      ],
+      "outputs": [
+        "cobblemon:ability_capsule 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "patch_ore",
+      "inputs": [
+        "minecraft:diamond_block 2",
+        "minecraft:netherite_ingot 1"
+      ],
+      "outputs": [
+        "cobblemon:ability_patch 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "mega_stone",
+      "inputs": [
+        "minecraft:netherite_ingot 4",
+        "cobblemon:prism_scale 1"
+      ],
+      "outputs": [
+        "mega_showdown:abomasite 1",
+        "mega_showdown:absolite 1",
+        "mega_showdown:aerodactylite 1",
+        "mega_showdown:aggronite 1",
+        "mega_showdown:alakazite 1",
+        "mega_showdown:altarianite 1",
+        "mega_showdown:ampharosite 1",
+        "mega_showdown:audinite 1",
+        "mega_showdown:banettite 1",
+        "mega_showdown:beedrillite 1",
+        "mega_showdown:blastoisinite 1",
+        "mega_showdown:blazikenite 1",
+        "mega_showdown:cameruptite 1",
+        "mega_showdown:charizardite_x 1",
+        "mega_showdown:charizardite_y 1",
+        "mega_showdown:diancite 1",
+        "mega_showdown:galladite 1",
+        "mega_showdown:garchompite 1",
+        "mega_showdown:gardevoirite 1",
+        "mega_showdown:gengarite 1",
+        "mega_showdown:glalitite 1",
+        "mega_showdown:gyaradosite 1",
+        "mega_showdown:heracronite 1",
+        "mega_showdown:houndoominite 1",
+        "mega_showdown:kangaskhanite 1",
+        "mega_showdown:latiasite 1",
+        "mega_showdown:latiosite 1",
+        "mega_showdown:lopunnite 1",
+        "mega_showdown:lucarionite 1",
+        "mega_showdown:manectite 1",
+        "mega_showdown:mawilite 1",
+        "mega_showdown:medichamite 1",
+        "mega_showdown:metagrossite 1"
+      ],
+      "random": true,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "candy_s",
+      "inputs": [
+        "#cobblemon:berries 4",
+        "minecraft:sugar 1"
+      ],
+      "outputs": [
+        "cobblemon:exp_candy_s 2"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "great_balls",
+      "inputs": [
+        "#cobblemon:apricorns 4",
+        "minecraft:iron_ingot 2"
+      ],
+      "outputs": [
+        "cobblemon:great_ball 4"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "ultra_balls",
+      "inputs": [
+        "#cobblemon:apricorns 4",
+        "minecraft:iron_ingot 2",
+        "minecraft:diamond 1"
+      ],
+      "outputs": [
+        "cobblemon:ultra_ball 4"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "candy_l",
+      "inputs": [
+        "cobblemon:exp_candy_s 8"
+      ],
+      "outputs": [
+        "cobblemon:exp_candy_l 2"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "rare_candy",
+      "inputs": [
+        "cobblemon:exp_candy_l 4",
+        "minecraft:diamond 1"
+      ],
+      "outputs": [
+        "cobblemon:rare_candy 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "mint",
+      "inputs": [
+        "#cobblemon:berries 8",
+        "minecraft:emerald 1"
+      ],
+      "outputs": [
+        "cobblemon:adamant_mint 1",
+        "cobblemon:bold_mint 1",
+        "cobblemon:brave_mint 1",
+        "cobblemon:calm_mint 1",
+        "cobblemon:careful_mint 1",
+        "cobblemon:gentle_mint 1",
+        "cobblemon:hasty_mint 1",
+        "cobblemon:impish_mint 1",
+        "cobblemon:jolly_mint 1",
+        "cobblemon:lax_mint 1",
+        "cobblemon:lonely_mint 1",
+        "cobblemon:mild_mint 1",
+        "cobblemon:modest_mint 1",
+        "cobblemon:naive_mint 1",
+        "cobblemon:naughty_mint 1",
+        "cobblemon:quiet_mint 1",
+        "cobblemon:rash_mint 1",
+        "cobblemon:relaxed_mint 1",
+        "cobblemon:sassy_mint 1",
+        "cobblemon:serious_mint 1",
+        "cobblemon:timid_mint 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "evo_item",
+      "inputs": [
+        "minecraft:emerald 4",
+        "minecraft:diamond 1"
+      ],
+      "outputs": [
+        "cobblemon:link_cable 1",
+        "cobblemon:metal_coat 1",
+        "cobblemon:dragon_scale 1",
+        "cobblemon:kings_rock 1",
+        "cobblemon:upgrade 1",
+        "cobblemon:reaper_cloth 1",
+        "cobblemon:razor_claw 1",
+        "cobblemon:deep_sea_scale 1",
+        "cobblemon:prism_scale 1",
+        "cobblemon:oval_stone 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "exp_share",
+      "inputs": [
+        "cobblemon:rare_candy 8",
+        "cobblemon:lucky_egg 1"
+      ],
+      "outputs": [
+        "cobblemon:exp_share 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "master_ball",
+      "inputs": [
+        "minecraft:netherite_block 1",
+        "minecraft:diamond_block 4"
+      ],
+      "outputs": [
+        "cobblemon:master_ball 1"
+      ],
+      "random": false,
+      "perWeek": 1,
+      "special": ""
+    },
+    {
+      "id": "rockets",
+      "inputs": [
+        "minecraft:paper 4",
+        "minecraft:gunpowder 2"
+      ],
+      "outputs": [
+        "minecraft:firework_rocket 16"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "pearls",
+      "inputs": [
+        "minecraft:ender_pearl 4",
+        "minecraft:diamond 1"
+      ],
+      "outputs": [
+        "minecraft:ender_pearl 8"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "speed_potions",
+      "inputs": [
+        "minecraft:sugar 3",
+        "minecraft:glass_bottle 3"
+      ],
+      "outputs": [
+        "potion:swiftness 3"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "totem",
+      "inputs": [
+        "minecraft:emerald 8",
+        "minecraft:gold_block 1"
+      ],
+      "outputs": [
+        "minecraft:totem_of_undying 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "elytra",
+      "inputs": [
+        "minecraft:shulker_shell 2",
+        "minecraft:nether_star 1"
+      ],
+      "outputs": [
+        "minecraft:elytra 1"
+      ],
+      "random": false,
+      "perWeek": 1,
+      "special": ""
+    },
+    {
+      "id": "sea_heart",
+      "inputs": [
+        "minecraft:prismarine_shard 8",
+        "minecraft:diamond 1"
+      ],
+      "outputs": [
+        "minecraft:heart_of_the_sea 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "royal",
+      "inputs": [
+        "minecraft:nether_star 1",
+        "minecraft:emerald 8"
+      ],
+      "outputs": [
+        "cobblemon:oval_stone 1",
+        "cobblemon:kings_rock 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "bait",
+      "inputs": [
+        "#cobblemon:berries 4"
+      ],
+      "outputs": [
+        "cobblemon:poke_bait 2"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "great_rod",
+      "inputs": [
+        "cobblemon:poke_rod 1",
+        "minecraft:iron_ingot 2"
+      ],
+      "outputs": [
+        "cobblemon:great_rod 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "ultra_rod",
+      "inputs": [
+        "cobblemon:great_rod 1",
+        "minecraft:diamond 1"
+      ],
+      "outputs": [
+        "cobblemon:ultra_rod 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "water_stone",
+      "inputs": [
+        "#minecraft:fishes 8",
+        "minecraft:diamond 1"
+      ],
+      "outputs": [
+        "cobblemon:water_stone 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "scales",
+      "inputs": [
+        "#minecraft:fishes 16",
+        "cobblemon:water_stone 1"
+      ],
+      "outputs": [
+        "cobblemon:prism_scale 1",
+        "cobblemon:deep_sea_scale 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "luxury_rod",
+      "inputs": [
+        "cobblemon:ultra_rod 1",
+        "minecraft:emerald 2"
+      ],
+      "outputs": [
+        "cobblemon:luxury_rod 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "master_rod",
+      "inputs": [
+        "minecraft:prismarine_shard 4",
+        "minecraft:nether_star 1"
+      ],
+      "outputs": [
+        "cobblemon:master_rod 1"
+      ],
+      "random": false,
+      "perWeek": 0,
+      "special": ""
+    },
+    {
+      "id": "legend_bait",
+      "inputs": [
+        "#minecraft:fishes 32",
+        "cobblemon:master_ball 1"
+      ],
+      "outputs": [],
+      "random": false,
+      "perWeek": 0,
+      "special": "legend_bait"
+    }
+  ]
+}

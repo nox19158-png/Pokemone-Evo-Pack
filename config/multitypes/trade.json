@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "maxDistance": 32,
+  "sameDimension": true,
+  "requestSeconds": 60
+}

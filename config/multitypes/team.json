@@ -1,0 +1,7 @@
+{
+  "moveLearnMode": "LEVEL_FREE_TM_PAID",
+  "paymentItem": "cobblemon:relic_coin",
+  "paymentCount": 10,
+  "abilityCooldownHours": 24.0,
+  "maxExtraTypeMoves": 2
+}

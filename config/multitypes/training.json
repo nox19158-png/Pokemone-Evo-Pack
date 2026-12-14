@@ -1,0 +1,9 @@
+{
+  "friendshipMultiplier": 2.0,
+  "ivPlusCap": 50,
+  "costNormal": 1,
+  "costPlus": 2,
+  "costHigh": 3,
+  "radius": 6,
+  "raidPowerCrystals": 1
+}

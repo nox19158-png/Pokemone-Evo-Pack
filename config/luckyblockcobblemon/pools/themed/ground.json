@@ -1,0 +1,365 @@
+{
+  "configVersion": 2,
+  "_comment": "GLOBAL themed Lucky Block pool for type: ground. This is the public/default distribution for the mod and is NOT Kanto-only.",
+  "_note": [
+    "This default file keeps the same active event pattern and chances from the legacy themed config.",
+    "The pokemon/pokemons list controls exactly which species can spawn from this themed block.",
+    "Set chance to 0 to disable an event. If all chances are 0, nothing will run."
+  ],
+  "events": [
+    {
+      "type": "pokemon",
+      "pokemons": [
+        "sandshrew",
+        "sandslash",
+        "diglett",
+        "dugtrio",
+        "geodude",
+        "graveler",
+        "golem",
+        "onix",
+        "cubone",
+        "marowak",
+        "rhyhorn",
+        "rhydon",
+        "wooper",
+        "quagsire",
+        "gligar",
+        "swinub",
+        "piloswine",
+        "phanpy",
+        "donphan",
+        "larvitar",
+        "pupitar",
+        "flygon",
+        "barboach",
+        "whiscash",
+        "baltoy",
+        "claydol",
+        "gible",
+        "gabite",
+        "garchomp",
+        "hippopotas",
+        "hippowdon",
+        "mamoswine",
+        "gliscor",
+        "rhyperior",
+        "gastrodon",
+        "golett",
+        "golurk",
+        "landorus",
+        "sandile",
+        "krokorok",
+        "krookodile",
+        "stunfisk",
+        "palpitoad",
+        "seismitoad",
+        "excadrill",
+        "drilbur",
+        "mudbray",
+        "mudsdale",
+        "silicobra",
+        "sandaconda",
+        "runerigus",
+        "ursaluna",
+        "toedscool",
+        "toedscruel",
+        "great_tusk",
+        "irontreads",
+        "ting_lu",
+        "clodsire",
+        "mankey",
+        "primeape",
+        "machop",
+        "machoke",
+        "machamp",
+        "hitmonlee",
+        "hitmonchan",
+        "poliwrath",
+        "heracross",
+        "tyrogue",
+        "hitmontop",
+        "combusken",
+        "blaziken",
+        "breloom",
+        "makuhita",
+        "hariyama",
+        "meditite",
+        "medicham",
+        "monferno",
+        "infernape",
+        "riolu",
+        "lucario",
+        "gallade",
+        "pignite",
+        "emboar",
+        "throh",
+        "sawk",
+        "scraggy",
+        "scrafty",
+        "mienshao",
+        "cobalion",
+        "terrakion",
+        "virizion",
+        "keldeo",
+        "chesnaught",
+        "hawlucha",
+        "crabrawler",
+        "crabominable",
+        "passimian",
+        "bewear",
+        "sirfetchd",
+        "zamazenta",
+        "kubfu",
+        "urshifu",
+        "zamazentacrowned",
+        "iron_hands",
+        "ironvaliant",
+        "annihilape",
+        "quaquaval",
+        "koraidon"
+      ],
+      "shinyChance": 10,
+      "chance": 85
+    },
+    {
+      "type": "item",
+      "items": [
+        "cobblemon:soft_sand",
+        "cobblemon:smooth_rock",
+        "cobblemon:focus_band",
+        "cobblemon:black_belt",
+        "cobblemon:muscle_band",
+        "cobblemon:ground_gem",
+        "cobblemon:fighting_gem"
+      ],
+      "min": 1,
+      "max": 1,
+      "chance": 15
+    },
+    {
+      "type": "alpha_cobblemonp",
+      "upgradeId": "0.2.0_alpha_awakening",
+      "__note": "Alpha Awakening (Cobblemon 1.8). Spawns an Alpha with a boss bar and a herd of its pre-evolutions. Defeat it for ONE reward (gems, TM, gem block or bonus item, *Chance values used as weights) or capture it for the full loot (gems always + each *Chance rolled as a %). Never runs from locked-tier blocks.",
+      "chance": 1.5,
+      "pokemons": [
+        "golem",
+        "donphan",
+        "flygon",
+        "claydol",
+        "garchomp",
+        "hippowdon",
+        "mamoswine",
+        "gliscor",
+        "rhyperior",
+        "gastrodon",
+        "golurk",
+        "krookodile",
+        "stunfisk",
+        "seismitoad",
+        "excadrill",
+        "mudsdale",
+        "sandaconda",
+        "runerigus",
+        "ursaluna",
+        "toedscruel",
+        "machamp",
+        "poliwrath",
+        "heracross",
+        "blaziken",
+        "hariyama",
+        "infernape",
+        "lucario",
+        "gallade",
+        "emboar",
+        "scrafty",
+        "mienshao",
+        "chesnaught",
+        "hawlucha",
+        "crabominable",
+        "bewear",
+        "sirfetchd",
+        "annihilape",
+        "quaquaval"
+      ],
+      "levelBonus": 5,
+      "scaleWithParty": true,
+      "partyLevelBonus": 3,
+      "maxLevelCap": 100,
+      "shinyChance": 2.0,
+      "announceRadius": 48,
+      "bossBar": true,
+      "bossBarSeconds": 600,
+      "herd": {
+        "min": 2,
+        "max": 4,
+        "levelOffsetMin": -15,
+        "levelOffsetMax": -5
+      },
+      "rewards": {
+        "gemChance": 50,
+        "gemMin": 3,
+        "gemMax": 6,
+        "gemTypes": [],
+        "gemBlockChance": 10,
+        "tmChance": 40,
+        "tmTypes": [],
+        "bonusItems": [
+          "cobblemon:blank_tm",
+          "cobblemon:rare_candy",
+          "cobblemon:exp_candy_l"
+        ],
+        "bonusChance": 30
+      }
+    },
+    {
+      "type": "item",
+      "upgradeId": "0.2.0_type_gems",
+      "__note": "Cobblemon 1.8 Type Gems and Gem Clusters of this block's types (TM crafting).",
+      "items": [
+        "cobblemon:ground_gem",
+        "cobblemon:fighting_gem",
+        "cobblemon:ground_gem_cluster",
+        "cobblemon:fighting_gem_cluster"
+      ],
+      "min": 2,
+      "max": 5,
+      "chance": 4
+    },
+    {
+      "type": "item",
+      "upgradeId": "0.2.0_type_gem_block",
+      "__note": "Rare: Type Gem Block of this block's types.",
+      "items": [
+        "cobblemon:ground_gem_block",
+        "cobblemon:fighting_gem_block"
+      ],
+      "min": 1,
+      "max": 1,
+      "chance": 0.5
+    },
+    {
+      "type": "tm",
+      "upgradeId": "0.2.0_type_tm",
+      "__note": "Random TM of this block's types (Cobblemon 1.8).",
+      "tmTypes": [
+        "ground",
+        "fighting"
+      ],
+      "min": 1,
+      "max": 1,
+      "chance": 2
+    }
+  ],
+  "timeLeveling": [
+    {
+      "minDays": 0,
+      "maxDays": 25,
+      "levels": [
+        {
+          "min": 1,
+          "max": 12,
+          "chance": 90.0
+        },
+        {
+          "min": 13,
+          "max": 16,
+          "chance": 9.0
+        },
+        {
+          "min": 17,
+          "max": 20,
+          "chance": 1.0
+        }
+      ]
+    },
+    {
+      "minDays": 26,
+      "maxDays": 50,
+      "levels": [
+        {
+          "min": 1,
+          "max": 35,
+          "chance": 60.0
+        },
+        {
+          "min": 36,
+          "max": 45,
+          "chance": 30.0
+        },
+        {
+          "min": 46,
+          "max": 55,
+          "chance": 10.0
+        }
+      ]
+    },
+    {
+      "minDays": 51,
+      "maxDays": 100,
+      "levels": [
+        {
+          "min": 30,
+          "max": 60,
+          "chance": 50.0
+        },
+        {
+          "min": 61,
+          "max": 65,
+          "chance": 35.0
+        },
+        {
+          "min": 66,
+          "max": 70,
+          "chance": 15.0
+        }
+      ]
+    },
+    {
+      "minDays": 101,
+      "maxDays": 99999,
+      "levels": [
+        {
+          "min": 40,
+          "max": 80,
+          "chance": 60.0
+        },
+        {
+          "min": 81,
+          "max": 85,
+          "chance": 30.0
+        },
+        {
+          "min": 86,
+          "max": 90,
+          "chance": 10.0
+        }
+      ]
+    }
+  ],
+  "levelWeighting": [
+    {
+      "min": 85,
+      "max": 100,
+      "chance": 5.0
+    },
+    {
+      "min": 60,
+      "max": 84,
+      "chance": 15.0
+    },
+    {
+      "min": 30,
+      "max": 59,
+      "chance": 30.0
+    },
+    {
+      "min": 1,
+      "max": 29,
+      "chance": 50.0
+    }
+  ],
+  "appliedUpgrades": [
+    "0.2.0"
+  ]
+}

@@ -1,0 +1,13 @@
+name = "cobblemonraiddens"
+filename = "cobblemonraiddens-neoforge-0.14.6+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/GebWh45l/versions/9cI6nT0B/cobblemonraiddens-neoforge-0.14.6%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "4048d2ab56baa93934d89979a2d6114614ec5f23"
+
+[update]
+[update.modrinth]
+mod-id = "GebWh45l"
+version = "9cI6nT0B"
