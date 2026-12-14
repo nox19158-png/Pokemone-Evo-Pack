@@ -1,12 +1,12 @@
 name = "Pokemon Evo"
 author = "KaiiGalaxy"
-version = "1.0.1"
+version = "1.0.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "a3bc756b9c61b37758ce7eb81d9a1dff6470359f5f60d785522b1997fa0ab736"
+hash = "57fa2b91cfd31e4b46c493bfd3cea0a333e65ed9c34e28852b2f0be824216f12"
 
 [versions]
 minecraft = "1.21.1"

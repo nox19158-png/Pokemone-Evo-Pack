@@ -671,7 +671,7 @@ metafile = true
 
 [[files]]
 file = "mods/multitypes-cobblemon-1.21.1-1.0.0.jar"
-hash = "855793ce92b61e280e95a6dfd2b6e621041189c1ccdaf7420a228673b73733b4"
+hash = "68c51adea081731b1a5ce70120096808ee9356917eb983bdb98294618107d9fd"
 
 [[files]]
 file = "mods/ore-excavation.pw.toml"
