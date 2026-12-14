@@ -515,6 +515,11 @@ hash = "32119930e8274ba62b295988a1fd478ce4e9518cb2e812474b5fc486a689ca34"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-smartphone.pw.toml"
+hash = "9173d286e3ca6052041505ec9acfc77f7a7dd51c5ff1030a441cda7b233c2941"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-type-table.pw.toml"
 hash = "18124dd648dab6b528575266f3b4411d5e21e2ad2e2566e5e79c54daa73f4980"
 metafile = true

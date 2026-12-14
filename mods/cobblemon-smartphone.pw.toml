@@ -1,0 +1,13 @@
+name = "cobblemon-smartphone"
+filename = "cobblemon_smartphone-neoforge-2.6.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/n2f1HbK8/versions/1fzlhmNY/cobblemon_smartphone-neoforge-2.6.0.jar"
+hash-format = "sha1"
+hash = "68d74e98b2375931e214b00aec21f1189f3f60fe"
+
+[update]
+[update.modrinth]
+mod-id = "n2f1HbK8"
+version = "1fzlhmNY"
