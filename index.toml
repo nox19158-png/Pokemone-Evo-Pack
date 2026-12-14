@@ -42,7 +42,7 @@ hash = "6e3f0ed5aa64ae9843c1bb36c63f2122b726dc884d98f78d70dbbbde38c219f9"
 
 [[files]]
 file = "config/cobblemon-battle-extras.json"
-hash = "73ad10476f95480345bc06efb501bdbe5f7bf04ad6eae089b3c7ef9c3f4fedd6"
+hash = "95a477c1ca8cbb19256a923bd119095691588d2053870590964beb28d58f67a5"
 
 [[files]]
 file = "config/cobblemon/main.json"
@@ -206,35 +206,35 @@ hash = "bb6e0adfcb712ea48e155b105abb144679f856059251600eaeec98f3a412df2d"
 
 [[files]]
 file = "config/luckyblockcobblemon/pools/themed/eletric.json"
-hash = "9757d37fbd79b83828381fd40c12820447973d1eca739ef08d34995b9dda3175"
+hash = "245741976da066deed63c7e0394845e56e095ace973f2f560a75c2f80b003a79"
 
 [[files]]
 file = "config/luckyblockcobblemon/pools/themed/fairy.json"
-hash = "863c8ae670e9a168a4efc8d5bb1475b63f7137f495b8e36a39bee9cba7d56e10"
+hash = "7455fda690d7e19315ce74dc40e9fb2503579d524a9f4da8ac4ff67981534fa4"
 
 [[files]]
 file = "config/luckyblockcobblemon/pools/themed/fire.json"
-hash = "b7a228608cf458e02f949757b00334647fd92500a2c1fab7e845c2a39eebb6e2"
+hash = "1d667e61a1811d5f7aca1be97b0f795588a6c60c633de8d81220e3403d286717"
 
 [[files]]
 file = "config/luckyblockcobblemon/pools/themed/fly.json"
-hash = "caa00258e881f801a7ac5831b7553e329f2be115767eefdf198b0f98c30f7db9"
+hash = "ae0551191f438ffcb584dbb65daa7403de0c9d92d50ebc9b9b53837e4fbc2d0e"
 
 [[files]]
 file = "config/luckyblockcobblemon/pools/themed/grass.json"
-hash = "f9762e52cd04b2a820a21f8d490f94c0df7d8be25d0f94e203e7fc061d1a20e0"
+hash = "c616dc4d640ebb5cfb352a84bc0c586dd06311fdfed68d4273d28e20471c3ad0"
 
 [[files]]
 file = "config/luckyblockcobblemon/pools/themed/ground.json"
-hash = "8615bb0c555d0c8ea2e374db3a0eacb669866543e924db851669865ea744b4d2"
+hash = "024a2a02e6f5d5e99f1a5a40858f4e57134385c318e0c5a88905e296af179798"
 
 [[files]]
 file = "config/luckyblockcobblemon/pools/themed/steel.json"
-hash = "4650d0894cb7c0da706c4a3e979f757f3170ce234d4c31c5f34aae450d49b3ff"
+hash = "ecb80c195ccb9ffecce41696378c12654dc2442c9156a8347dfe23fd3c5a05d6"
 
 [[files]]
 file = "config/luckyblockcobblemon/pools/themed/water.json"
-hash = "377bd8ecb59a689f0f72b61a10830b425af97ab9c1ccd98bafa041980e225494"
+hash = "05fe624af081614573d9481d904dff2838b0ed7fb18ec168a76e9a9daf9a764a"
 
 [[files]]
 file = "config/luckyblockcobblemon/settings.json"
@@ -515,6 +515,11 @@ hash = "32119930e8274ba62b295988a1fd478ce4e9518cb2e812474b5fc486a689ca34"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-pokenav.pw.toml"
+hash = "1966a59b4fde9bb31250f35518df9b447cfa4809b7a392901e5f07aebe90c3b8"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-type-table.pw.toml"
 hash = "18124dd648dab6b528575266f3b4411d5e21e2ad2e2566e5e79c54daa73f4980"
 metafile = true
@@ -666,7 +671,7 @@ metafile = true
 
 [[files]]
 file = "mods/multitypes-cobblemon-1.21.1-1.0.0.jar"
-hash = "5e8121c50a0fe311a35fbe65227e509da05f3137650982d36fdb604428e79405"
+hash = "855793ce92b61e280e95a6dfd2b6e621041189c1ccdaf7420a228673b73733b4"
 
 [[files]]
 file = "mods/ore-excavation.pw.toml"

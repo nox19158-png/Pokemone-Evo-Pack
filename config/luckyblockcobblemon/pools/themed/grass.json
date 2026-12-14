@@ -33,7 +33,6 @@
         "jumpluff",
         "sunkern",
         "sunflora",
-        "celebi",
         "treecko",
         "grovyle",
         "sceptile",
@@ -59,7 +58,6 @@
         "snover",
         "abomasnow",
         "leafeon",
-        "shaymin",
         "snivy",
         "servine",
         "serperior",
@@ -97,7 +95,6 @@
         "applin",
         "flapple",
         "appletun",
-        "zarude",
         "sprigatito",
         "floragato",
         "meowscarada",
@@ -180,7 +177,18 @@
         "spidops"
       ],
       "shinyChance": 10,
-      "chance": 85
+      "chance": 83.482
+    },
+    {
+      "type": "pokemon",
+      "pokemons": [
+        "celebi",
+        "shaymin",
+        "zarude"
+      ],
+      "shinyChance": 10,
+      "chance": 0.759,
+      "__note": "Légendaires à part (MultiTypes) : moitié moins souvent qu'avant."
     },
     {
       "type": "item",

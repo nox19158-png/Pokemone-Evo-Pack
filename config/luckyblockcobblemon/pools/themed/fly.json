@@ -23,9 +23,6 @@
         "scyther",
         "gyarados",
         "aerodactyl",
-        "articuno",
-        "zapdos",
-        "moltres",
         "dragonite",
         "hoothoot",
         "noctowl",
@@ -36,12 +33,9 @@
         "gligar",
         "delibird",
         "skarmory",
-        "lugia",
-        "hooh",
         "tropius",
         "salamence",
         "altaria",
-        "rayquaza",
         "staraptor",
         "drifblim",
         "honchkrow",
@@ -51,7 +45,6 @@
         "braviary",
         "mandibuzz",
         "noivern",
-        "yveltal",
         "corviknight",
         "talonflame",
         "rookidee",
@@ -65,7 +58,22 @@
         "roaringmoon"
       ],
       "shinyChance": 10,
-      "chance": 85
+      "chance": 73.774
+    },
+    {
+      "type": "pokemon",
+      "pokemons": [
+        "articuno",
+        "zapdos",
+        "moltres",
+        "lugia",
+        "hooh",
+        "rayquaza",
+        "yveltal"
+      ],
+      "shinyChance": 10,
+      "chance": 5.613,
+      "__note": "Légendaires à part (MultiTypes) : moitié moins souvent qu'avant."
     },
     {
       "type": "item",

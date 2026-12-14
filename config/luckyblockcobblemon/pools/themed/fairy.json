@@ -27,11 +27,6 @@
         "florges",
         "sylveon",
         "mimikyu",
-        "tapukoko",
-        "tapulele",
-        "tapubulu",
-        "tapufini",
-        "diancie",
         "primarina",
         "hatterene",
         "grimmsnarl",
@@ -56,7 +51,6 @@
         "dhelmise",
         "decidueye",
         "runerigus",
-        "spectrier",
         "basculegion",
         "anihilape",
         "greavard",
@@ -96,7 +90,21 @@
         "glimmora"
       ],
       "shinyChance": 10,
-      "chance": 85
+      "chance": 78.929
+    },
+    {
+      "type": "pokemon",
+      "pokemons": [
+        "tapukoko",
+        "tapulele",
+        "tapubulu",
+        "tapufini",
+        "diancie",
+        "spectrier"
+      ],
+      "shinyChance": 10,
+      "chance": 3.036,
+      "__note": "Légendaires à part (MultiTypes) : moitié moins souvent qu'avant."
     },
     {
       "type": "item",

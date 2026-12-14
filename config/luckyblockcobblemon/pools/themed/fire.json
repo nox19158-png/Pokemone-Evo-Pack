@@ -29,7 +29,6 @@
         "houndour",
         "houndoom",
         "magby",
-        "entei",
         "torchic",
         "combusken",
         "blaziken",
@@ -42,7 +41,6 @@
         "infernape",
         "magmortar",
         "rotom_heat",
-        "victini",
         "tepig",
         "pignite",
         "emboar",
@@ -61,7 +59,6 @@
         "delphox",
         "litleo",
         "pyroar",
-        "volcanion",
         "litten",
         "torracat",
         "incineroar",
@@ -85,7 +82,18 @@
         "chi_yu"
       ],
       "shinyChance": 10,
-      "chance": 85
+      "chance": 81.507
+    },
+    {
+      "type": "pokemon",
+      "pokemons": [
+        "entei",
+        "victini",
+        "volcanion"
+      ],
+      "shinyChance": 10,
+      "chance": 1.747,
+      "__note": "Légendaires à part (MultiTypes) : moitié moins souvent qu'avant."
     },
     {
       "type": "item",
